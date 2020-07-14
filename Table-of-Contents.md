@@ -8,9 +8,9 @@
 5. [Ethical 'Pataphysics](CHAPTER-FIVE-Ethical-Pataphysics)
 6. [Levinas, Perverter](CHAPTER-SIX-Levinas,-Perverter) 
 7. [The Anarchism of the Other Person](CHAPTER-SEVEN-The-Anarchism-of-the-Other-Person)
-8  [Anarchism as a Practice of Care](CHAPTER-EIGHT-Anarchism-as-a-Practice-of-Care)
-9  [Re-ligare -- To walk in the way of the Juggalo](CHAPTER-NINE-Re-ligare)
-10 [A guide for exceptional guttersnipes](CHAPTER-TEN-A-guide-for-exceptional-guttersnipes:)
+8.  [Anarchism as a Practice of Care](CHAPTER-EIGHT-Anarchism-as-a-Practice-of-Care)
+9.  [Re-ligare -- To walk in the way of the Juggalo](CHAPTER-NINE-Re-ligare)
+10. [A guide for exceptional guttersnipes](CHAPTER-TEN-A-guide-for-exceptional-guttersnipes)
 
 ## Unsorted Chapters:
 * [Levinas/Heraclitus/Nagarjuna](CHAPTER--Levinas,-Heraclitus,-Nagarjuna)
