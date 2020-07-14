@@ -1,1 +1,1 @@
-[Click to return to Table of Contents](Table-of-Contents)
+[Click to go to Table of Contents](Table-of-Contents)
