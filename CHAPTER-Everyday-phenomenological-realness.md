@@ -1,7 +1,7 @@
-# Everyday phenomenological realness – 
+# Everyday phenomenological realness
 
-perhaps a continuation of ‘pataphysics.
-"Exception" as miraculous reality of the everyday
+* perhaps a continuation of ‘pataphysics.
+* "Exception" as miraculous reality of the everyday
 
 Ethics/responsibility is constitutive of our existence as such.  It is not an exceptional event that occurs in certain situations – or rather all situations are exceptional events (this is ‘pataphysics.  Maybe it belongs in the ‘pataphysical section?)
 
