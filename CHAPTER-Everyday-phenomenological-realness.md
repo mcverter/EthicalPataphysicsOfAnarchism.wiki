@@ -17,5 +17,5 @@ NU FONE – WHO DIS???  Explores ethical connection of responsibility in our eve
 Explore digital identity in this context of responsibility.  Our Levinasian exploration of ethical digital identity with a discussion of the Turing Test, in which intelligence is measured by the probability that the interlocutor is a human and not a robot.  This is exactly why computer scientists have authorization protocols (OAuth), why you have a reusable Google or Facebook identity, why you have to prove you are not a robot, etc.
 
 ## BUDDHIST MEDITATION
-	Deferral of response as the ethical engagement of Buddhist meditation. Meditation/anapanasati/sati teaches you that you do not have to react right away, that responses can be deferred
+Deferral of response as the ethical engagement of Buddhist meditation. Meditation/anapanasati/sati teaches you that you do not have to react right away, that responses can be deferred
 
