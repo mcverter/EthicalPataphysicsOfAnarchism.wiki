@@ -1,4 +1,4 @@
-# Chapter Five: Levinas, Perverter 
+# Chapter Six: Levinas, Perverter 
 ## (On the Perversion of Ethics and the Ethics of Perversion)
        
 1. In this article, I suggested a heretical reading of Levinas, of subverting the gender system by pointing out that, in his system, both Self and Other are feminized and masculinized.  For Self and Other, the subject position is always masculinized (Levinas refers to the Other as “Master”), but the Self also become “receptive” and even a “mother” .  
