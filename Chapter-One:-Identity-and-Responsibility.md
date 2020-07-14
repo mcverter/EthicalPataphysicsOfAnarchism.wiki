@@ -1,0 +1,6 @@
+# Chapter One: Identity and Responsibility
+
+## Summary
+ Discusses my (Mitchell Cowen Verter’s) identity, the concept of identity itself, and contrasts this model of self-identity with a model of identity as a type of responsiveness.  Nagarjuna is used to illustrate the idea that there is no-self being, that individuality arises from a flux of time.  The model of philosophy as critique is criticized. Use Nancy Hartsock’s article “The Barracks Myth” to move away from the model of philosophical discussion as “argument”.  Similarly against the idea of the “agora” as a site of struggle (Arendt?  Greek source?).  Look at what Kant means by critique.  Maybe check whether Nietzsche uses word, especially his comment about how he has multiple eyes as opposed to mono-ocular critique of Kant. (This passage is important for later too). We choose to approach the study as a series of conversations.  We illustrate the everydayness of this by exploring the existential phenomenology of relating to self-as-other over time and temporality of electronic communication:  you are obligated to respond, even if you don’t.  Discuss the problem of identity as it occurs in the Turing Test and how online identity works to ensure you are human because you are capable of human response.  Simon Critchley is discovered as our first interlocutor
+
+## Sections
