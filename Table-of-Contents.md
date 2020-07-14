@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Identity and Responsibility](CHAPTER-ONE-Identity-and-Responsibility)
-2. [Violence and Metaphorics]('Chapter-Two:-Violence-and-Metaphorics')
+2. [Violence and Metaphorics](CHAPTER-TWO-Violence-and-Metaphorics)
 
 
 Unsorted:
