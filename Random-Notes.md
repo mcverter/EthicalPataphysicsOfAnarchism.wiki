@@ -108,3 +108,8 @@ Mitchell Verter
 https://www.waste.org/~roadrunner/writing/Levinas/AnarchismOfOtherMan_WEB.old.htm#_ftn82
 
 no soy un robot gif
+
+
+
+diachronous reappearance of a posting 
+self reappears as other -- did i really write that?
