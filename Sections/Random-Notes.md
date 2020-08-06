@@ -113,3 +113,55 @@ no soy un robot gif
 
 diachronous reappearance of a posting 
 self reappears as other -- did i really write that?
+
+
+
+Uncategorized
+                (1) Deferral of response
+                (2) This a good and valid question and one that should remain open
+                (3) Deferral and conversational responsibility
+                (4) Did Critchley write about this in “Ethics of Deconstruction?
+                (5) HERE BRING OUT “IDENTITY IS A RESPONSE”  “EXISTENCE IS A CONVERSATION, AND THE COPULA OF COPULATION, CONTINOUS FISSURE OF IDENTITY
+                (6) FIRST INTERLOCUTOR HAS TO BE SIMON
+                (7) Maybe introduce “conversation as a motif throughout the work
+                (8) Metaphorics of “responsibility” as responding in a conversation 
+                (9) Make the phenomenological example clear before abstraction The temporality and ethics of texting
+                (10) Urgent phone call  you are viscerally summoned by the ringing of your phone or the chiming of a text message
+                (11) Why haven’t they written back yet?
+                (12) How am I supposed to reply?
+                (13) Periodicity of checking to see if they wrote back – Heraclitus
+                (14) Maybe continue this below in discussion of Metaphorics
+                (15) Derrida/Levinas on infinite conversation  T&I W&D
+
+
+Whatever language allowed one person to talk to another about salmon
+    2) Marx 
+        a) Genesis of Matter is death of Other (Marx)
+        b) Vampirism in Marx
+    3) IDENTITY
+    4) Levinas Perverter’s reading of gender and my understanding of my own positionality.  namely the Self and Other transition between different states of masculinity/femininity in their interaction
+        a) Start out with gender and Critchley.
+            i) “Can never view oneself from the outside and the asymmetry of ethical space” = Levinasian perspectivism  (see Viewing Power)
+            ii) Also why the idea of intellectual property ownership of ideas is ridiculous we are in a conversation
+
+    7) Methodological questions
+    8) Start with Critchley/gender/temporality
+    10) contrast this with Cohen on Derrida  https://www.waste.org/~roadrunner/writing/Levinas/LevinasPerverter_20_1.htm
+            i) Elevations and Subversion
+            ii) As distressing as it can be when anger is directed against a thinker one admires, it seems even worse when someone defends his thought with hostility and even employs it as a weapon of attack.  As writers who have taken responsibility for the thought of Emmanuel Levinas, we have already committed to responding to the protest that his writings have engendered.  For this reason, it seems inappropriate for Richard A. Cohen to dismiss the feminist analysis of Tina Chanter’s “Antigone’s Dilemma” with so much brutality and condescension in his first book Elevations, characterizing her thoughtful and temperate article as “a hatchet job.  Levinas is once more made to play the tired role of the male fall guy … So why even bother with Levinas, one wonders, that sophisticated intellectual male chauvinist pig?” (EHG 196)  It is hard for me to understand how a scholar of Levinas--a philosopher of politeness if nothing else--could be so rude and patronizing to one of our sisters.  However, Cohen dismisses Levinas’s critical questioners--feminist and otherwise--as “attackers” (EHG 195) none of whom is given the individuated respect for separated Otherness, but who are instead defined collectively as enemies who “demonstrate loyalty to a party or school.” (EHG 196)
+            iii) Elevations opens upon an ominous note. Cohen recounts, “I remember distinctly to this day the impression Levinas made on me. 'This is true', I thought, in contrast to all the philosophers and philosophies which are fascinating or provocative” (EHG xi). Although anyone who has read Levinas can certainly appreciate Cohen’s “naïve” (EHG xi) sense of wonder, Cohen makes the dangerous move of proclaiming Levinas’s thought to be “true,” momentarily overlooking Levinas’s crucial “elevation” of the Good over the True.  Practically canonizing Levinas as a saint or prophet, such an orthodox  interpretation verges on dogmatism.  We can already hear in Cohen’s contempt for thinkers who are merely “fascinating or provocative” an effort to reduce the ethical height of Levinas’s phenomenological ethics to a belligerent morality of ressentiment.
+            iv) Although Cohen is an astute phenomenologist, he makes the mistake of placing the normative over the phenomenological without fully appreciating how Levinas’s phenomenology is already ethics.  Cohen states that “the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (EHG 183).  Nevertheless, he reduces Levinas’s thought to a set of moral platitudes:  “It is quite simple:  it is better to be good than anything else.  It is better to help others than to help ourselves” (EEP 11).  Contrary to Cohen’s interpretation, however, Levinas does not issue prescriptive commands, but instead demonstrates how the prescriptive is already embedded in the existential. Levinas’s project is closely akin to Husserl’s quest to determine the eidetic essences that structure experience (Ideas 7-8), and even more similar to Heidegger’s demonstration that our “everydayness” actually reflects a more fundamental ontology (BT 380-82).  That is, Levinas demonstrates how all of our experiences, even the most “commonplace” (TI 53), are already bent eccentrically by our moral orientation towards the Other, already penetrated from the rear by obligation.  For example, Levinas does not simply argue that “violence is bad,” but rather demonstrates that, thanks to the ethical relationship, our wills and our bodies are always exposed to violence (TI 229) yet this violence is always postponed (TI 236).
+            v) Cohen equates Levinas’s motif of height with a “moral force” that justifies hierarchical judgments of “better” and “worse” (EEP 140).  Without properly articulating what the terms “good” and “evil” mean in Levinas’s writing, Cohen expresses this contrast with astonishing violence, arguing that Levinas’s “battle cry would be ‘Against evil, for the good!’” (EEP 104) Such a polemical cry could not possibly come from Levinas, but rather from Nietzsche’s man of ressentiment.  According to Nietzsche, ressentiment arises from two inversions: (a) horizontally, ressentiment, the “sanctification of revenge under the name of justice” (52), looks outwards for an enemy rather than looking inwards for virtue; (b) vertically, ressentiment expresses the hatred of lowly people for the high born, and their jealous effort to revalue moral height.  This attitude of ressentiment is most apparent in Cohen’s description of Levinas as “teaching morality to the intellectual elite who … think themselves too intelligent, too sophisticated, too cultured for ordinary morality” (EEP 1)
+            vi) To avoid confusing Levinas’s moral height with ressentiment, we must oppose the hierarchical logic of dogmatic orthodoxy by becoming subverters, overturning thought from below. [3]  Judaism has always been a religion for subversion, for radical ruptures of thought that express both supreme disobedience and supreme piety. As Susan Handelman claims, Judaism contains within it a “heretic hermeneutic [that] can be part of tradition while simultaneously rebelling against it” (201).  Our first patriarch, Abraham, became such an iconoclast when he smashed the idols revered and sold by his own father.[4]  Similarly, modern Judaism stands in the shadow of Sabbatai Sevi, the 17th century apostate Messiah who consummated the Jewish Law by violating it.[5]  
+    230) Random Notes to Self
+        a) Juggalos as “Community Who Have Nothing in Common” (Lingis).  Read their stuff. 
+        b) Kropotkin -- opposition to Darwinism and Social Darwinism
+            i) Social Darwinism as a program of the right
+        c) Trans stuff
+            i) Not sure what Identity is 
+            ii) Identity as violence
+            iii) Hegel
+            iv) Levinas
+Note to self: (can also do “drama” and Greek tragedy here)
+        w. Why read Levinas for his familial metaphors?
+        x. See Levinas, Perverter

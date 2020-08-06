@@ -1,4 +1,11 @@
 SECTION:  What is a metaphorical reading?
+Why?
+        b) SECTION TWO:  Metaphorics
+Why is a metaphorical analysis important of interesting
+Metaphorics of militarism
+Metaphorics of familiarity
+
+
 Why is a metaphorical reading interesting or important?
         e)  “Metaphors We Live By”,  George Lakoff
             i) Use “Metaphors we live by” to demonstrate the existential/phenomenological nature of metaphors

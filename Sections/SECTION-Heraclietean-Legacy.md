@@ -12,3 +12,16 @@ S       e) Early Empiricism
             ii) Maybe the Bergson book?
             iii) Nietzsche essay in The New Nietzsche
             iv) War Machine
+
+
+        e) REMOVE:
+        f) Against Heractitean tradition that understands Becoming as POLEMOS
+            i) Nietzsche
+            ii) Deleuze on Nietzsche
+            iii) Foucault’s field of forces
+            iv) Heidegger in Introduction to Metaphysics – I wrote about this for Simon but lost the paper
+
+
+                    (a) Contra Deleuze/desirants
+                        (i) Sexuality itself is about “need” as much as “desire
+                        (ii) Priority of “need” over desire
