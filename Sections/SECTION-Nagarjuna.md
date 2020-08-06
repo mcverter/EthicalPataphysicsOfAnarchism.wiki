@@ -1,4 +1,7 @@
 SECTION:  Levinas and Nagarjuna
+Nagarjuna:  let’s get a close etymology of dependant-co-arising and svabhava
+
+
                     (a) 
 Similar to Nagarjuna rather than any Western thinker 
                     (b) Non-Western
