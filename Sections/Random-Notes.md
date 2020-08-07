@@ -165,3 +165,9 @@ Whatever language allowed one person to talk to another about salmon
 Note to self: (can also do “drama” and Greek tragedy here)
         w. Why read Levinas for his familial metaphors?
         x. See Levinas, Perverter
+
+
+    xv) Not in the empiricist sense 
+Random
+Paul Lafolley:  Phenomenology of Revalation as pataphysicial
+Advanced Magick for Beginners – Chaos Magick
