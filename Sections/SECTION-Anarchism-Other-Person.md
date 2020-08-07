@@ -1,2 +1,3 @@
 CHAPTER: Anarchism of the Other Person
-Entire Paper (See Appendix)
+* Entire Paper (See Appendix)
+* 
