@@ -80,8 +80,8 @@
 
 
 # NALS Notes
-* [Georges Hansel](UnsortedNotes/NALS2020/Georges-Hansel)  
-* [Katherine Kirby](UnsortedNotes/NALS2020/Katherine-Kirby)  
-* [Rebecca Scott](UnsortedNotes/NALS2020/rebecca-scott)  
-* [Second Day](UnsortedNotes/NALS2020/Second-Day-Notes)  
-* [Turing](UnsortedNotes/NALS2020/Turing)
+* [Georges Hansel](SECTION-Georges-Hansel)  
+* [Katherine Kirby](SECTION-Katherine-Kirby)  
+* [Rebecca Scott](SECTION-rebecca-scott)  
+* [Second Day](SECTION-Second-Day-Notes)  
+* [Turing](SECTION-Turing)
