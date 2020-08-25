@@ -1,5 +1,6 @@
 # Ethical 'Pataphysics of Anarchism
 ## A guide for exceptional guttersnipes (Traité du savoir-vivre à l'usage des guttersnipes exceptionelles) 
+[Click here for the Table of Contents](Table-of-Contents)
 
 ## PRIMARY CLAIMS
 1. The standard dogmatic interpretation of Levinas as a moralist is inaccurate and falls easy prey to the Nietzcshean accusation that “we are lied to by morality.”
