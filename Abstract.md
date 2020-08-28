@@ -33,3 +33,9 @@ These writings have been published on the web on
 
 (2) I need to observe more closely where and how Levinas uses these two terms. They each have a technical meaning in Levinas's system of wordplay which can be understood by examining their etymological roots: (1) "Metaphor", "carrying over" signal moments of phenomenological "giving birth" (2) "trope", turning, to describe the inversion of this child into a newly created Other/Self.  
 "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitu­tion."
+
+# FOR AL LINGIS
+
+![Alphonso Lingis](al.jpg)
+
+Alphonso Lingis at Baltimore Bus Station Summer June 2007
