@@ -38,4 +38,4 @@ These writings have been published on the web on
 
 ![Alphonso Lingis](al.jpg)
 
-Alphonso Lingis at Baltimore Bus Station Summer June 2007
+Alphonso Lingis at Baltimore Travel Plaza, June 2007
