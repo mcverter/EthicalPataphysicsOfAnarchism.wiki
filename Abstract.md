@@ -38,4 +38,4 @@ These writings have been published on the web on
 
 ![Alphonso Lingis](al.jpg)
 
-Alphonso Lingis at Baltimore Travel Plaza, June 2007
+Alphonso Lingis seeing me off at Baltimore Travel Plaza, June 2007
