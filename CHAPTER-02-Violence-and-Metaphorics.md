@@ -21,3 +21,5 @@ After Derrida's close reading of the metaphors Levinas uses in his first book, L
 After this reading of Levinas's usage of metaphors in general, I would like to investigate Nietzsche's famous quotation that "truth is an army of metaphors", which is itself a metaphor and a military one as well. I would like to again return to Nancy Hartsock's observation that the metaphoric of militarism is omnipresent in our thinking.
 
 ## Sections
+
+[SECTION-Sandor-Goodhart-Derash.md](SECTION-Sandor-Goodhart-Derash.md)
