@@ -5,7 +5,7 @@ Introduction: The Dancers
 
 We must imagine Levinas and Nietzsche as friends, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin, dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, the many colored coat of Joseph.  How could they sing this eulogy together as the inverter subverter and perverter of metaphors?
 
-"Metaphor" as Geneologies of Thought
+The Gynecology of "Metaphor" 
 ====================================
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality", the primary interlocutor is always Hegel, he is not only interrogating an entire metaphorical/conceptual structure implicit throughout the history of Western philosophy since its Greek beginning;  although Levinas widens the scope of Hegel's term too widely to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair.   
@@ -16,59 +16,71 @@ Before we take up the matter, the materiality, of metaphor, we must first discus
 
 However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, langauage as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the ethmologyical terminonlog, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to nazism  In Reflections on Philsophpy of Hitlerism, this enchangment of the poetical vortices that are the enticement to pagan violecne. 
 
+A geneology, history, maternity, gynecology.
+
 Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Niezsche, through his discussion and usage of metaphor
 
 
 The following paper will trace our itinerary in the folowing steps: (1) Considerign a contemprary reading of metaphor in Levinas to address violence of metaphor and violence as metaphor (2) Reading Levinas's comments on Heidegger's prefixes in the 40s and Blanchot's commentary on Levinas's prefixes (3) Read metaphor in French thought including Kofman and particularly Derrida, and with Derrida's engagement with Levinas.  An explanation of the Jewish meaning of the jewish meaning of metaphor by a study of the pardes.  
 
-Part One:  Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor 
+Metaphors of *Polemos*
+=======================
 
-
-
-Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor
+Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor  [Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor] 
 
 "In his published work, Levinas only mentions metaphor for the sake of dismissing its relevance to his ethics of transcendence. Metaphor is aligned with the poetic imagery and the rhetorical devices that weave together an ontology of immanence, whereas transcendence is said to occur through an immediate encounter with the other. But Levinas’s unpublished lecture “La Métaphore” is of interest precisely because it troubles this distinction through the notion of a “metaphorical transcendence.” Although Levinas abandons this terminology after his lecture, this article suggests that an implicit, but unavowed, operation of metaphor persists in the guise of his ethics of substitution. "
 
 Here already let us remark on certain motifs that crop up in such scholarship.  THe article begins with *polemos*, all thought is war, all truth is violence.  A competition immediately ensues between our hero Levinas and that of the poetic, "only for the sake of dismissing it", discarded stinky trash  in which the destitute sleep.  The dynamic flux of immanence is dismissed in the bright optics of transcendecne, the mediacy of materiality is contrasted with the immediacy, the now, the hic et nunc, of the presence of the Other's transcendence.  Gone silent in this abstract is that metaphor literally is the metaphor of substitution.  
 
-Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.
-Schematically, philosophical treatments of metaphor could be divided into two camps: there are advocates who regard it as indispensable and the critics who want to unmask it. Proponents 
- Levinas’s stance, as a result, is at once aligned with and against metaphor, in a sense.7 To better understand how this position gets staked out, I propose to examine each of his two claims more closely.
+THe most constant metaphorics throughout the Davidson's artice are those of war.  The most constant references are to constructing friend/eneumy distincitons: "Levinas aligns metaphor with disclosure"  "philosophical treatments of metaphor could be divided into two camps"   A question of stance, of substance of being, is that of alignment, alliance, and also a perspectivism, a standpoint and a posilitionality "Levinas’s stance, as a result, is at once aligned with and against metaphor." THe polemical "against" is already insribed" within the "with and against" "this position gets staked out"
 
- And provided that metaphor can only provide a false or distorted mode of transcendence, this raises the question: Is another form of meaning than that of language possib
+Most concerning is the violence attributed to Levinas himself "This move, in Levinas’s lecture, resembles the critique of metaphor that rejects it as the superficial play of words and insists, instead, on returning to an undistorted, univocal reality. "  And a fight with Derrida "Derrida famously challenges the claim to step outside of metaphor:"
 
- Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
+Anti-Nietzche.  Seriosness  He could only displace one set of metaphors (of light, disclosure, horizon, ontology) through the use of another set of metaphorical terms (of the invisible, revelation, height, ethics). But to read him in such a way would undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors.22 
 
-DOESN"T READ THE QHOLE SENTENCE
- Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.2
-" And later, in Otherwise than Being, he goes on to insist that “the suffering of constriction in one’s skin” describes the ethical encounter in a way that is “better than metaphors.”
+
+
+Davidson ignores the constant usage of metaphor in the examples he uses
+(1) Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.2  Metaphor of straigntheness and immediatcy
+(2) " And later, in Otherwise than Being, he goes on to insist that “the suffering of constriction in one’s skin” describes the ethical encounter in a way that is “better than metaphors.”
 THIS IS A METAPHOR
-
-17 This possibility is opened up by the other as an interlocutor. And it is in the passage of speech from one interlocutor to another that we can discover what Levinas calls “the absolute meaning of metaphor.”18 The interlocutor’s speech passes beyond itself and moves toward the other. And Levinas goes on to identify this speech that is carried beyond (literally speaking, a “meta-phor”) with the idea of the infinite as the “metaphor par excellence.”19 A transcendent metaphor does not simply expand thought by leading it to think more; instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. 
-
-This move, in Levinas’s lecture, resembles the critique of metaphor that rejects it as the superficial play of words and insists, instead, on returning to an undistorted, univocal reality. This is in fact the route that Levinas typically follows in his work.
-
-There are, of course, good reasons to resist Levinas’s argument. Noting that Levinas himself employs many rhetorical devices (exclamations, hyperboles, metaphors, images) in his account of the ethical, Derrida famously challenges the claim to step outside of metaphor: 
-
-UNDERCUT SERIOSNESS
- He could only displace one set of metaphors (of light, disclosure, horizon, ontology) through the use of another set of metaphorical terms (of the invisible, revelation, height, ethics). But to read him in such a way would undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors.22 
-
-THIS IS LITERALLY SUBSTITUION as birth not carrying
-
- Borrowing from Derrida, my suspicion is that this can be traced back to what might be called the antinomy of “the plus de metaphor.”20
+(3) Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
 
 
-his metaphorical substitution— in which one term stands for another term—is associated with the language of the Saying.23 It takes on an ethical meaning in what Levinas calls substitution. In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other. 
-W
+Metaphor as Birth
+=================
 
-The point is to observe that a particular quality, such as “greed,” does not belong primarily to either “man” or “wolf” alone; instead it emerges out of the metaphorical intersection between them.14 This would constitute the generative or productive dimension of metaphor. 
+Davidson gets this 
+"In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other." accidentally mentions generative or productive but does not recognize birth   "his would constitute the generative or productive dimension of metaphor. "  "And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense "  carry to term, baby , child birth, also death, also a word meaning of the said.  
 
-Metaphor, of course, is a good candidate for a project such as Levinas’s, which is concerned with the question of transcendence. According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). By transporting a word beyond what is proper to itself, would not the metaphorical operation exemplify how transcendence is at work within language? And more broadly, if the meaning of each word could be said to point toward something other than itself, would not all language be metaphorical and, as such, a mode of transcendence? These are the types of questions that naturally might lead Levinas to look to metaphor as a resource for developing the language of transcendence.
+
+But it's not carrying. It's givng birth.  Not Atlas but his mom. 
+As is well knwn Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+
+Davidson mentions this but does not notice "instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. "  Metaphor of birth, midwifery etc
+
+THe "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
+
+
+
+WMetaphor, of course, is a good candidate for a project such as Levinas’s, which is concerned with the question of transcendence. According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). By transporting a word beyond what is proper to itself, would not the metaphorical operation exemplify how transcendence is at work within language? And more broadly, if the meaning of each word could be said to point toward something other than itself, would not all language be metaphorical and, as such, a mode of transcendence? These are the types of questions that naturally might lead Levinas to look to metaphor as a resource for developing the language of transcendence.
 
 
 
 PaRDeS not Antimony
 ====================
+
+
+[SECTION-Sandor-Goodhart-Derash.md](SECTION-Sandor-Goodhart-Derash.md)
+
+
+
+
+
+
+=======
+unsorted
+=======
 
 yYet
 
