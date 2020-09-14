@@ -1,6 +1,43 @@
 # Chapter Two: Violence and Metaphorics
 
+Introduction: The Dancers
+==========================
+
+We must imagine Levinas and Nietzsche as friends, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin, dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, the many colored coat of Joseph.  How could they sing this eulogy together as the inverter subverter and perverter of metaphors?
+
+"Metaphor" as Geneologies of Thought
+====================================
+
+Levinas uses philosophical terms to indicate a certain genealogy of metaphorics.  For example, the slogan "ethics is first philspohy" immediately evokes the memory of Aristotle's prote philosophe and Descartes prima philospohia.  Similarly, whenever Levinas uses the term "Totality", the primary interlocutor is always Hegel, he is not only interrogating an entire metaphorical/conceptual structure implicit throughout the history of Western philosphy since its Greek beginning;  although Levinas widens the scope of Hegel's term too widely to encompass a broad metaphorics within the text of philosphy, the the point that his polemic against Hegel becomes demonstrably unfair.   
+
+
+Levinas calls out to Nietzsche through various metaphorics throughout his texts, most obviously in the "vortices of laughter" but also in the laughter of the madman and MacBeths witches.  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Neitsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
+
+Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philospohy. But perhaps the first *arche*, the materiality of water is the first metaphor for the first philosopher Thales?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
+
+However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, langauage as a materiality.
+and evidenced in Heidegger's intense attention to the poetry of language, including the ethmologyical terminonlog, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to plato, but maybe so.  Also the condemnatin of Heidegger, the poetic ecstasy that lead to nazism  In Reflections on Philsophpy of Hitlerism, this enchangment of the poetical vortices that are the enticement to pagan violecne.
+
+Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Niezsche, through his discussion and usage of metaphor
+
+
+The following paper will trace our itinerary in the folowing steps: (1) Considerign a contemprary reading of metaphor in Levinas (2) Reading Levinas's comments on Heidegger's prefixes in the 40s and Blanchot's commentary on Levinas's prefixes (3) Read metaphor in French thought including Kofman and particularly Derrida, and with Derrida's engagement with Levinas.  An explanation of the Jewish meaning of the jewish meaning of metaphor by a study of the pardes.  
+
+Part One:  Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor 
+
+
+EX 
+
+
+
+yYet
+
+Metaphor
+
+As is well knwn Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+
 ## Summary
+
 
 I propose to proceed with discussion by doing a metaphorical analysis of Levinas’s work.
 
@@ -21,5 +58,5 @@ After Derrida's close reading of the metaphors Levinas uses in his first book, L
 After this reading of Levinas's usage of metaphors in general, I would like to investigate Nietzsche's famous quotation that "truth is an army of metaphors", which is itself a metaphor and a military one as well. I would like to again return to Nancy Hartsock's observation that the metaphoric of militarism is omnipresent in our thinking.
 
 ## Sections
-
+[SECTION-Derrida]
 [SECTION-Sandor-Goodhart-Derash.md](SECTION-Sandor-Goodhart-Derash.md)
