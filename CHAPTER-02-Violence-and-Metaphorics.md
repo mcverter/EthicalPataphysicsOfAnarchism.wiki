@@ -246,8 +246,9 @@ Levinas, Perverter
 
 
 # 27
+Kant, _Critique of Pure Reason_, "Antinomies", 384
 http://staffweb.hkbu.edu.hk/ppp/cpr/antin.html
-For in this domain, however it may endeavour to establish its principle of unconditioned unity, and though it indeed does so with great though illusory appearance of success, it soon falls into such contradictions that it is constrained, in this cosmological field, to desist from any such pretensions. 
+* For in this domain, however it may endeavour to establish its principle of unconditioned unity, and though it indeed does so with great though illusory appearance of success, it soon falls into such contradictions that it is constrained, in this cosmological field, to desist from any such pretensions. 
 
 # 28
 Sandor Goodhart, "Back to the Garden", 48-49.  In _The King James Bible across Borders and Centuries_, edited by Angelica Duran. Duquesne University Press, 2014
