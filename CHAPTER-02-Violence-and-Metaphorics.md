@@ -199,36 +199,49 @@ The history of philosophy, during some flashes, has known this subjectivity that
 End notes
 ========
 
-[^0] Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.  Every single Levinas scholar I have ever met has embodied such a performance, a self-parody of their serious self, some like Brian Bergen-Aurand regaling us with jokes, and some like Sol Neely calling out as Trickster.
+# 0
+Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.  Every single Levinas scholar I have ever met has embodied such a performance, a self-parody of their serious self, some like Brian Bergen-Aurand regaling us with jokes, and some like Sol Neely calling out as Trickster.
 
-[^1] Simon Critchley "Five Problems in Levinas" p 176. As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
+# 1
+Simon Critchley "Five Problems in Levinas" p 176. As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
 
 # 2
-[^2] "Gentleman" Joe Strummer, "Straight to Hell", Clash, Combat Rock 1980
+"Gentleman" Joe Strummer, "Straight to Hell", Clash, Combat Rock 1980
 
-[^3] Jay Bernstein
 
-[^4] Nietzsche: Everyone will readily agree that it is of the highest importance to know whether we are not duped by morality.
+# 3
+Jay Bernstein
 
-[^5] Heraclitus's "fragments", Junger and Heidegger's "mobilization", Nietzsche's "illusion", holocaust: Does not lucidity, the mind’s openness upon the true, consist in catching sight of the permanent possibility of war? The state of war suspends morality; it divests the eternal institutions and obligations of their eternity and rescinds ad interim the unconditional imperatives. In advance its shadow falls over the actions of men. War is not only one of the ordeals — the greatest — of which morality lives; it renders morality derisory. The art of foreseeing war and of winning it by every means — politics — is henceforth enjoined as the very exercise of reason. Politics is opposed to morality, as philosophy to naivete. We do not need obscure fragments of Heraclitus to prove that being reveals itself as war to philosophical thought, that war does not only affect it as the most patent fact, but as the very patency, or the truth, of the real. In war reality rends the words and images that dissimulate it, to obtrude in its nudity and in its harshness. Harsh reality ( this sounds like a pleonasm!), harsh object-lesson, at the very moment of its figuration when the drapings of illusion burn war is produced as the pure experience of pure being. The ontological event that takes form in this black light is a casting into movement of beings hitherto anchored in their identity, a mobilization of absolutes, by an objective order from which there is no escape. The trial by force is the test of the real. But violence does not consist so much in injuring and annihilating persons as in interrupting their continuity, making them play roles in which they no longer recognize themselves, making them betray not only commitments but their own substance, making them carry out actions that will destroy every possibility for action. Not only modern war but every war employs arms that turn against those who wield them. It establishes an order from which no one can keep his distance; nothing henceforth is exterior. War does not manifest exteriority and the other as other; it destroys the identity of the same.
+# 4
+Nietzsche: Everyone will readily agree that it is of the highest importance to know whether we are not duped by morality.
+
+# 5
+Heraclitus's "fragments", Junger and Heidegger's "mobilization", Nietzsche's "illusion", holocaust: Does not lucidity, the mind’s openness upon the true, consist in catching sight of the permanent possibility of war? The state of war suspends morality; it divests the eternal institutions and obligations of their eternity and rescinds ad interim the unconditional imperatives. In advance its shadow falls over the actions of men. War is not only one of the ordeals — the greatest — of which morality lives; it renders morality derisory. The art of foreseeing war and of winning it by every means — politics — is henceforth enjoined as the very exercise of reason. Politics is opposed to morality, as philosophy to naivete. We do not need obscure fragments of Heraclitus to prove that being reveals itself as war to philosophical thought, that war does not only affect it as the most patent fact, but as the very patency, or the truth, of the real. In war reality rends the words and images that dissimulate it, to obtrude in its nudity and in its harshness. Harsh reality ( this sounds like a pleonasm!), harsh object-lesson, at the very moment of its figuration when the drapings of illusion burn war is produced as the pure experience of pure being. The ontological event that takes form in this black light is a casting into movement of beings hitherto anchored in their identity, a mobilization of absolutes, by an objective order from which there is no escape. The trial by force is the test of the real. But violence does not consist so much in injuring and annihilating persons as in interrupting their continuity, making them play roles in which they no longer recognize themselves, making them betray not only commitments but their own substance, making them carry out actions that will destroy every possibility for action. Not only modern war but every war employs arms that turn against those who wield them. It establishes an order from which no one can keep his distance; nothing henceforth is exterior. War does not manifest exteriority and the other as other; it destroys the identity of the same.
 
 These metaphorics were already announced in Reflections on the Philosophy of Hitlerism.
 
 
-[^6] Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
+# 6
+Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
 
 
-[^7] Nietzsche's "mocking gaze", Marx's alienation: The moral consciousness can sustain the mocking gaze of the political man only if the certitude of peace dominates the evidence of war. Such a certitude is not obtained by a simple play of antitheses. The peace of empires issued from war rests on war. It does not restore to the alienated beings their lost identity. For that a primordial and original relation with being is needed.
+# 7
+Nietzsche's "mocking gaze", Marx's alienation: The moral consciousness can sustain the mocking gaze of the political man only if the certitude of peace dominates the evidence of war. Such a certitude is not obtained by a simple play of antitheses. The peace of empires issued from war rests on war. It does not restore to the alienated beings their lost identity. For that a primordial and original relation with being is needed.
 
-[^8] "The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being, 8.
+# 8
+"The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being, 8.
 
-[^9] Totality and Infinity
+# 9
+Totality and Infinity
 
-[^10] William Shakespeare Macbeth
+# 10
+William Shakespeare Macbeth
 
-[^11] Levinas, Perverter
+# 11
+Levinas, Perverter
 
-[^15]  "Thales, the founder of this school of philosophy, says the permanent entity is water (which is why he also propounded that the earth floats on water). Presumably he derived this assumption from seeing that the nutriment of everything is moist, and that heat itself is generated from moisture and depends upon it for its existence (and that from which a thing is generated is always its first principle). He derived his assumption from this; and also from the fact that the seeds of everything have a moist nature, whereas water is the first principle of the nature of moist things."[5]  Aristotle. Metaphysics, Book I 983b". Aristotle, Metaphysics. Perseus Project.
+# 15
+"Thales, the founder of this school of philosophy, says the permanent entity is water (which is why he also propounded that the earth floats on water). Presumably he derived this assumption from seeing that the nutriment of everything is moist, and that heat itself is generated from moisture and depends upon it for its existence (and that from which a thing is generated is always its first principle). He derived his assumption from this; and also from the fact that the seeds of everything have a moist nature, whereas water is the first principle of the nature of moist things."[5]  Aristotle. Metaphysics, Book I 983b". Aristotle, Metaphysics. Perseus Project.
 
 Bibliography
 ============
