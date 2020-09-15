@@ -3,15 +3,14 @@
 0. [Introduction: The Dancers](#Introduction:-The-Dancers)
 1. [ The Gynecology of "Metaphor"](##The-Gynecology-of-"Metaphor")
 2. [ Metaphors of *Polemos*](##Metaphors-of-*Polemos*)
-3. [ Metaphor as Birth](##Metaphor-as-Birth)
-4. [ Sandy PaRDeS](##Sandy-PaRDeS) 
-5. [ Tropologies ](##Tropologies) 
-6. [ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
-7. [ Radical Empiricism](##Radical-Empiricism)
-8. [ Exceptional Exodus](##Exceptional-Exodus)
-9. [ Metaphor as Childbirth Two ](##Metaphor as Childbirth)
-10. [ Pregnant Tropes ](##Pregnant-Tropes)
-11. [ Eternal Recurrence ](##Eternal-Recurrence)
+3. [ Sandy PaRDeS](##Sandy-PaRDeS) 
+4. [ Tropologies ](##Tropologies) 
+5. [ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
+6. [ Radical Empiricism](##Radical-Empiricism)
+7. [ Exceptional Exodus](##Exceptional-Exodus)
+8. [ Metaphor as Childbirth ](##Metaphor-as-Childbirth)
+9. [ Pregnant Tropes ](##Pregnant-Tropes)
+10. [ Eternal Recurrence ](##Eternal-Recurrence)
 
 
 
