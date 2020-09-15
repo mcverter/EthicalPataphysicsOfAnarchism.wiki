@@ -191,7 +191,7 @@ For example he states "Or do the being encumbered with oneself and the suffering
 New Self is Nietzsche
 ====================
 
-Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.
+Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.  Conatus essendi -- a breath (esse), inspiration.   Bergson creative evolution, newness.  vital dynamism of elan vital.
 
 The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice a type of writing, of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language.
 
