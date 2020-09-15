@@ -16,7 +16,6 @@
 
 
 # Introduction: The Dancers
-==========================
 
 We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were each other, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud and Blanchot; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [[1](#1)] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [[2](#2)]
 
@@ -25,7 +24,6 @@ Unlike traditional Judaism, which provides a set of detailed guidelines called "
 
 
 ## The Gynecology of "Metaphor" 
-====================================
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
@@ -63,7 +61,6 @@ This moment is the emergence of the thought of Being itself, the very movement o
 
 
 ## Metaphors of *Polemos*
-=======================
 
 Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor  [Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor] 
 
@@ -91,7 +88,6 @@ THIS IS A METAPHOR
 
 
 ## Metaphor as Birth
-=================
 
 Davidson gets this 
 " According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). " "In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other."
@@ -110,7 +106,6 @@ The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" 
 
 
 ## Sandy PaRDeS 
-====================
 
 The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.  Antinomies are predicated upon a relationship of war, war of the Said, a thesis is contradicted by an antithesis, a contra-diction, a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.[[27](#27)]
 
@@ -142,7 +137,6 @@ hen Torah exposes her-self fully to her lover, he comes to realize that the secr
 
 
 ## Tropologies 
-===========
 
 Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work.  Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  Derrida slyly indicates this problem when he explains that “everything which Levinas designates as ‘formal logic’ is contested in its root.  This root would not only be the root of our language, but the root of all western philosophy” (WD 91).
 
@@ -158,7 +152,6 @@ In addition to these morphological considerations, we must attend to the semanti
 Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
 
 ## Water, Water:  The Fourfold Verter
-======================================================
 
 Fourfold Hermeneutic
 can look like a dual tension, the saying of the Other as opposed to the representation in the said of metaphor, as Davidson as others would have it.
@@ -180,7 +173,6 @@ As Hegel indicated and Levinas reiterated, the Self can only see itself from the
 
 
 ## Radical Empiricism
-==================
 
 Look at etymological roots
 
@@ -191,7 +183,6 @@ The semantics of these metaphors are mapped directly to etymological wordplay. F
 
 
 ## Exceptional Exodus
-===================
 
 According to Chungsoo J. Lee, Levinas always wanted to be a poet.  
 "Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " Disappearance of the poet into the philosophical, a marrano writing, a mbwakela, hiding in plain sight.  
@@ -219,7 +210,6 @@ Exception 'pataphysical
 
 
 ## Justify Use of Metaphor
-=======================
 
 Analytic / Neurolinguistic Basis
 My discussion of metaphor in general will draw on three primary sources: Derrida's White Mythology: Metaphor in the Text of Philosophy, Lakoff and Johnson's "Metaphors we Live By", and one of the essays by Elisabeth Camp. This work will ground in general what a metaphorical analysis is and why it is a legitimate subject for philosophical and political inquiry.
@@ -238,13 +228,11 @@ Violence and Metaphysics
 
 
 ## OTB
-=======
 
 For example he states "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution." Whatever else is going on in this statement -- quite a lot, actually -- it should be noted that even here Levinas is engaging in etymological wordplay, with "metaphor" indicating "carrying over" and thus signalling the phenomenology of "giving birth" and "trope" indicating turning and thus signaling a newly created Other/Self.
 
 
 ## New Self is Nietzsche
-====================
 
 Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.  Conatus essendi -- a breath (esse), inspiration.   Bergson creative evolution, newness.  vital dynamism of elan vital.
 
@@ -252,7 +240,6 @@ The history of philosophy, during some flashes, has known this subjectivity that
 
 
 # End notes
-========
 
 # 0
 Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.  Every single Levinas scholar I have ever met has embodied such a performance, a self-parody of their serious self, some like Brian Bergen-Aurand regaling us with jokes, and some like Sol Neely calling out as Trickster.
@@ -470,7 +457,6 @@ Sandor Goodhart, "Back to the Garden", 48-49.  In _The King James Bible across B
 
 
 Bibliography
-============
 
 
 # FOR AL LINGIS
