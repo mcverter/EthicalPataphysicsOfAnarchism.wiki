@@ -1,7 +1,7 @@
 # Chapter Two: Violence and Metaphorics
 
-0. [Introduction: The Dancers](#introduction:-the-dancers)
-1. [ The Gynecology of "Metaphor"](#the-gynecology-of-"metaphor")
+0. [The Dancers](#the-dancers)
+1. [ The Gynecology of Metaphor](#the-gynecology-of-metaphor)
 2. [ Metaphor as Polemic](#metaphor-as-polemic)
 3. [ Sandy PaRDeS](#sandy-pardeS) 
 4. [ Tropologies ](#tropologies) 
@@ -14,7 +14,7 @@
 
 
 
-# Introduction: The Dancers
+## Introduction: The Dancers
 
 We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were each other, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [[1](#1)] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [[2](#2)]
 
@@ -22,7 +22,7 @@ Unlike traditional Judaism, which provides a set of detailed guidelines called "
 
 
 
-## The Gynecology of "Metaphor" 
+## The Gynecology of Metaphor 
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
