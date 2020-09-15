@@ -4,7 +4,7 @@ Introduction: The Dancers
 ==========================
 
 We must imagine Levinas and Nietzsche as friends -- our friends, tricksters all, have been friends of theirs [^0] --  laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [^1] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [^2][^2]
-
+[2](#2)
 
 The Gynecology of "Metaphor" 
 ====================================
@@ -203,6 +203,7 @@ End notes
 
 [^1] Simon Critchley "Five Problems in Levinas" p 176. As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
 
+# 2
 [^2] "Gentleman" Joe Strummer, "Straight to Hell", Clash, Combat Rock 1980
 
 [^3] Jay Bernstein
