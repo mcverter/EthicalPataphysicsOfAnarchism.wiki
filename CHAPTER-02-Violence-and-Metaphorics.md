@@ -21,6 +21,8 @@ Levinas calls out to Nietzsche through various metaphorics throughout his texts.
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But perhaps the first *arche*, the materiality of water is the first metaphor for the first philosopher Thales?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
 
+
+The moral anger agains the violence of the holocaust.  Reflections on the Philosophy of Hitlerism.
 However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, language as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the etymological terminology, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to Plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to Nazism  In Reflections on Philosophy of Hitlerism, this enchantment of the poetical vortices that are the enticement to pagan Violence. 
 
 A genealogy, history, maternity, gynecology.
