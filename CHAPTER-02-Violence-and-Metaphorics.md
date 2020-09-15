@@ -2,7 +2,7 @@
 
 0. [Introduction: The Dancers](#introduction:-the-dancers)
 1. [ The Gynecology of "Metaphor"](#the-gynecology-of-"metaphor")
-2. [ Metaphors of *Polemos*](#metaphors-of-*polemos*)
+2. [ Metaphor as Polemic](#metaphor-as-polemic)
 3. [ Sandy PaRDeS](#sandy-pardeS) 
 4. [ Tropologies ](#tropologies) 
 5. [ Water, Water: The Fourfold Verter](#water,-water:-the-fourfold-verter)
@@ -59,7 +59,7 @@ This moment is the emergence of the thought of Being itself, the very movement o
 
 
 
-## Metaphors of *Polemos*
+## Metaphor as Polemic
 
 Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor  [Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor] 
 
