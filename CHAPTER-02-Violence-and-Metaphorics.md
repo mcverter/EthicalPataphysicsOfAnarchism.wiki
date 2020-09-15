@@ -18,20 +18,13 @@ Levinas uses philosophical terms to indicate a certain genealogy of metaphorics,
 Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the very beginning of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [^4], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [^5], followed by protests against Hegel's totality and Aristotelian plastic[^6], followed by the cries to justice of Marx and Nietzsche [^7].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida)[^8]  but also in the laughter of the madman and the witches of Macbeth [^9], "not of woman born"[^10], from *mac*: son in Scottish and *beth*: house in Hebrew [^11].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
 
-
-Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But perhaps the first *arche*, the materiality of water is the first metaphor for the first philosophe
-
-
-r Thales?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
+Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first *arche*[15]?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
 
 
-The moral anger agains the violence of the holocaust.  Reflections on the Philosophy of Hitlerism.
-However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, language as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the etymological terminology, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to Plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to Nazism  In Reflections on Philosophy of Hitlerism, this enchantment of the poetical vortices that are the enticement to pagan Violence. 
+EDIT THIS SECTION ON D RPH
+The moral anger against the violence of the holocaust.  Reflections on the Philosophy of Hitlerism.  However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, language as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the etymological terminology, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to Plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to Nazism  In Reflections on Philosophy of Hitlerism, this enchantment of the poetical vortices that are the enticement to pagan Violence. 
 
-A genealogy, history, maternity, gynecology.
-
-Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Nietzsche, through his discussion and usage of metaphor
-
+Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Nietzsche, this genealogy, this story, this history, this maternity, this gynecology, through his discussion and usage of metaphor
 
 The following paper will trace our itinerary in the following steps: (1) Considering a contemporary reading of metaphor in Levinas to address violence of metaphor and violence as metaphor (2) Reading Levinas's comments on Heidegger's prefixes in the 40s and Blanchot's commentary on Levinas's prefixes (3) Read metaphor in French thought including Kofman and particularly Derrida, and with Derrida's engagement with Levinas.  An explanation of the Jewish meaning of the Jewish meaning of metaphor by a study of the pardes.  
 
@@ -84,7 +77,7 @@ The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" 
 
 PaRDeS not Antimony
 ====================
-The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of Antimonies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antimony is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles. 
+The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of Antimony's.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antimony is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles. 
 
 We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneutics uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (*peshat*) from the symbolic or contextual level (*remez*),and the further separation of these two from the moral or ethical level (*derash*), and from the mystical or secret level (*sod*), the literal opposed to a threefold allegorical of symbolic, moral, and esoteric.
 
@@ -207,7 +200,7 @@ Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empir
 The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice a type of writing, of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language.
 
 
-Endnotes
+End notes
 ========
 
 
@@ -227,7 +220,7 @@ These metaphorics were already announced in Reflections on the Philosophy of Hit
 
 [^7] Nietzsche's "mocking gaze", Marx's alienation: The moral consciousness can sustain the mocking gaze of the political man only if the certitude of peace dominates the evidence of war. Such a certitude is not obtained by a simple play of antitheses. The peace of empires issued from war rests on war. It does not restore to the alienated beings their lost identity. For that a primordial and original relation with being is needed.
 
-[^8] "The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of commiting oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being, 8.
+[^8] "The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being, 8.
 
 [^9] Totality and Infinity
 
@@ -235,7 +228,7 @@ These metaphorics were already announced in Reflections on the Philosophy of Hit
 
 [^11] Levinas, Perverter
 
-
+[^15]  "Thales, the founder of this school of philosophy, says the permanent entity is water (which is why he also propounded that the earth floats on water). Presumably he derived this assumption from seeing that the nutriment of everything is moist, and that heat itself is generated from moisture and depends upon it for its existence (and that from which a thing is generated is always its first principle). He derived his assumption from this; and also from the fact that the seeds of everything have a moist nature, whereas water is the first principle of the nature of moist things."[5]  Aristotle. Metaphysics, Book I 983b". Aristotle, Metaphysics. Perseus Project.
 
 Bibliography
 ============
