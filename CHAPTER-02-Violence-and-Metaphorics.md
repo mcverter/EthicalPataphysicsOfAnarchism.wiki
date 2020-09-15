@@ -344,6 +344,7 @@ Frigo na yo tango nyonso bapanne
  https://afropop.org/articles/feature-hidden-meanings-in-congo-music
 
 #33
+Arthur Rimbaud, Premier Sang.  https://fr.wikisource.org/wiki/Une_saison_en_enfer/Mauvais_sang
 Oui, j’ai les yeux fermés à votre lumière. Je suis une bête, un nègre. Mais je puis être sauvé. Vous êtes de faux nègres, vous maniaques, féroces, avares. Marchand, tu es nègre ; magistrat, tu es nègre ; général, tu es nègre ; empereur, vieille démangeaison, tu es nègre : tu as bu d’une liqueur non taxée, de la fabrique de Satan. — Ce peuple est inspiré par la fièvre et le cancer. Infirmes et vieillards sont tellement respectables qu’ils demandent à être bouillis. — Le plus malin est de quitter ce continent, où la folie rôde pour pourvoir d’otages ces misérables. J’entre au vrai royaume des enfants de Cham.
 
 # 4
