@@ -1,6 +1,6 @@
 # Chapter Two: Violence and Metaphorics
 
-0.  [Introduction: The Dancers](#Introduction:-The-Dancers)
+0. [Introduction: The Dancers](#Introduction:-The-Dancers)
 1. [ The Gynecology of "Metaphor"](##The-Gynecology-of-"Metaphor")
 2. [ Metaphors of *Polemos*](##Metaphors-of-*Polemos*)
 3. [ Metaphor as Birth](##Metaphor-as-Birth)
@@ -111,6 +111,7 @@ The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" 
 
 ## Sandy PaRDeS 
 ====================
+
 The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.  Antinomies are predicated upon a relationship of war, war of the Said, a thesis is contradicted by an antithesis, a contra-diction, a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.[[27](#27)]
 
 
@@ -158,6 +159,7 @@ Now that we have proposed an immanent hermeneutical strategy, we are bold enough
 
 ## Water, Water:  The Fourfold Verter
 ======================================================
+
 Fourfold Hermeneutic
 can look like a dual tension, the saying of the Other as opposed to the representation in the said of metaphor, as Davidson as others would have it.
 One can see the same fourfold structure within the economy of metaphor within Levinas's. We can construct this as the literal as opposed to terminology that acts as the inverters, subverters, perverters of the literal, or we can recognize that the literal is already a reverter, and thus we have four verters. threefold inversion, subversion, and perversion; or we can recognize that the literal is already a reversion, so we have four -verters
@@ -179,6 +181,7 @@ As Hegel indicated and Levinas reiterated, the Self can only see itself from the
 
 ## Radical Empiricism
 ==================
+
 Look at etymological roots
 
 After Derrida's close reading of the metaphors Levinas uses in his first book, Levinas's second major work Otherwise Than Being displays a new level of self-awareness towards his use of language. Throughout the text, Levinas repeatedly meditates on linguistic parts of speech and seems to be dropping hints about "radical empiricism", the empiricism of word roots, which seemingly winks back to Derrida's discussion of "etymological empiricism". In this text, Levinas largely abandons the almost biblical storytelling of creation and resurrection but the narrative is always implicit in everything he writes and the same metaphorics reoccur under new transformations -- as mentioned above "hypostasis" reoccurs as "substitution". Additionally, Levinas explicitly refers to both metaphors and tropes in this work and uses each in a metaphorical or tropological manner. 
@@ -217,6 +220,7 @@ Exception 'pataphysical
 
 ## Justify Use of Metaphor
 =======================
+
 Analytic / Neurolinguistic Basis
 My discussion of metaphor in general will draw on three primary sources: Derrida's White Mythology: Metaphor in the Text of Philosophy, Lakoff and Johnson's "Metaphors we Live By", and one of the essays by Elisabeth Camp. This work will ground in general what a metaphorical analysis is and why it is a legitimate subject for philosophical and political inquiry.
 
@@ -235,6 +239,7 @@ Violence and Metaphysics
 
 ## OTB
 =======
+
 For example he states "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution." Whatever else is going on in this statement -- quite a lot, actually -- it should be noted that even here Levinas is engaging in etymological wordplay, with "metaphor" indicating "carrying over" and thus signalling the phenomenology of "giving birth" and "trope" indicating turning and thus signaling a newly created Other/Self.
 
 
