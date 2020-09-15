@@ -10,7 +10,16 @@ The Gynecology of "Metaphor"
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
-mbwakela, names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela.  Also this is why we call people names, as insults.  Consider not "Moreno" but "nigger" and all of the different possible meanings in all of the different voices coming from all of the different bodies.
+
+
+
+
+
+names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, the coded language of It is coded language, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "The Tailor", understanding his critique of  Mobutu Sese Seko.[[6.1](#6.1)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "nigger" and all of the different possible meanings in all of the different voices coming from all of the different bodies.
+
+Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences (of mbwakela).” Mbwakela is central to understanding Congolese culture. It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood. 
+
+
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)]  but also in the laughter of the madman and the witches of Macbeth [[9](#9)], "not of woman born"[10](#10), from *mac*: son in Scottish and *beth*: house in Hebrew [[11](#11)].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
@@ -235,6 +244,9 @@ Ibid, 21-2
 Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  
 >The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
 
+# 6.1
+ Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
+ https://afropop.org/articles/feature-hidden-meanings-in-congo-music
 
 # 7
 Ibid, 22-3
