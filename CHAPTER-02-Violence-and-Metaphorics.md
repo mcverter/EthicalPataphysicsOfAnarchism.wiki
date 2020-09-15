@@ -15,7 +15,7 @@ Levinas uses philosophical terms to indicate a certain genealogy of metaphorics,
 
 
 
-names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, the coded language of It is coded language, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "The Tailor", understanding his critique of  Mobutu Sese Seko.[[61](#61)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "nigger" and all of the different possible meanings in all of the different voices coming from all of the different bodies.
+names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, the coded language of It is coded language, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "The Tailor", understanding his critique of  Mobutu Sese Seko.[[31](#31)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "nigger" and all of the different possible meanings in all of the different voices coming from all of the different bodies.
 
 Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences (of mbwakela).” Mbwakela is central to understanding Congolese culture. It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood. 
 
@@ -161,7 +161,7 @@ Exceptional Exodus
 ===================
 
 According to Chungsoo J. Lee, Levinas always wanted to be a poet.  
-"Levinas’s literary endeavors to write novels and poems5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " Disappearance of the poet into the philosophical, a marrano writing, a mbwakela, hiding in plain sight.  
+"Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " Disappearance of the poet into the philosophical, a marrano writing, a mbwakela, hiding in plain sight.  
 
 
 Levinas demonstrates explicit awareness to language in the 40s
@@ -244,7 +244,7 @@ Ibid, 21-2
 Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  
 >The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
 
-# 61
+# 31
  Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
  https://afropop.org/articles/feature-hidden-meanings-in-congo-music
 
