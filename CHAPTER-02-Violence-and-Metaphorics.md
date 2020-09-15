@@ -183,6 +183,7 @@ Levinas demonstrates explicit awareness to language in the 40s
 In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl  50).  Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
 
 Look at Blanchot on the "ex" in exodus, cites Jewish anticolonialists Albert Memmi and Jean-Paul Satre 
+Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
 "To speak, in a word, is to seek the source of meaning in the prefix that the words exile, exodus, existence, exteriority, and estrangement are committed to unfolding in various modes of experience; a prefix that for us designates distance and separation as the origin of all “positive value.”" [[41](#41)](128)
 
 
@@ -382,7 +383,8 @@ Metonym of Nietzsche, of Oedipus and the Sphinx:
 
 
 # 41
-Blanchot, 128 
+Maurice Blanchot, _The Infinite Conversation_, (Minneapolis: Unversity of Minnesota Press, 1993), 128
+ 
 Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
 
 Blanchot, 125-7
