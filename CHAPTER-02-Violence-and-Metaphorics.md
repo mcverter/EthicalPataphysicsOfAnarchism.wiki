@@ -199,7 +199,7 @@ The history of philosophy, during some flashes, has known this subjectivity that
 End notes
 ========
 
-[^0] Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.
+[^0] Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.  Every single Levinas scholar I have ever met has embodied such a performance, a self-parody of their serious self, some like Brian Bergen-Aurand regaling us with jokes, and some like Sol Neely calling out as Trickster.
 
 [^1] Simon Critchley "Five Problems in Levinas" p 176. As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
 
