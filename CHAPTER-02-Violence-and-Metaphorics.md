@@ -9,9 +9,9 @@
 6. [ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
 7. [ Radical Empiricism](##Radical-Empiricism)
 8. [ Exceptional Exodus](##Exceptional-Exodus)
-9. [ Justify Use of Metaphor](##Justify-Use-of-Metaphor)
+9. [ Metaphor as Childbirth Two ](##Metaphor as Childbirth)
 10. [ Pregnant Tropes ](##Pregnant-Tropes)
-11. [ New Self is Nietzsche](##New-Self-is-Nietzsche)
+11. [ Eternal Recurrence ](##Eternal-Recurrence)
 
 
 
@@ -86,23 +86,6 @@ Davidson ignores the constant usage of metaphor in the examples he uses
 THIS IS A METAPHOR
 (3) Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
 
-
-## Metaphor as Birth
-
-Davidson gets this 
-" According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). " "In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other."
-
-As is well known, metaphor already means etymologically meta-phor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
-But it's not carrying. It's giving birth.  Not Atlas but his mom. 
-As is well known Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
-
-Doesn't recognize the birth
-   "his would constitute the generative or productive dimension of metaphor. "  "And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense "  
-   Davidson mentions this but does not notice "instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. "  Metaphor of birth, midwifery etc
- accidentally mentions generative or productive but does not recognize birth
-carry to term, baby , child birth, also death, also a word meaning of the said.
-
-The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
 
 
 ## Sandy PaRDeS 
@@ -202,11 +185,25 @@ Exception 'pataphysical
 
 
 
+## Metaphor as Childbirth
 
-## Justify Use of Metaphor
+Analytic / Neurolinguistic Basis My discussion of metaphor in general will draw on three primary sources: Derrida's White Mythology: Metaphor in the Text of Philosophy, Lakoff and Johnson's "Metaphors we Live By", and one of the essays by Elisabeth Camp. This work will ground in general what a metaphorical analysis is and why it is a legitimate subject for philosophical and political inquiry.
 
-Analytic / Neurolinguistic Basis
-My discussion of metaphor in general will draw on three primary sources: Derrida's White Mythology: Metaphor in the Text of Philosophy, Lakoff and Johnson's "Metaphors we Live By", and one of the essays by Elisabeth Camp. This work will ground in general what a metaphorical analysis is and why it is a legitimate subject for philosophical and political inquiry.
+Davidson gets this 
+" According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). " "In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other."
+
+As is well known, metaphor already means etymologically meta-phor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+But it's not carrying. It's giving birth.  Not Atlas but his mom. 
+As is well known Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+
+Doesn't recognize the birth
+   "his would constitute the generative or productive dimension of metaphor. "  "And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense "  
+   Davidson mentions this but does not notice "instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. "  Metaphor of birth, midwifery etc
+ accidentally mentions generative or productive but does not recognize birth
+carry to term, baby , child birth, also death, also a word meaning of the said.
+
+The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
+
 
 Nietzschean
 Also, Kofman and a few different Derrida articles, really. And Violence and Metaphysics
@@ -226,7 +223,9 @@ Violence and Metaphysics
 For example he states "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution." Whatever else is going on in this statement -- quite a lot, actually -- it should be noted that even here Levinas is engaging in etymological wordplay, with "metaphor" indicating "carrying over" and thus signalling the phenomenology of "giving birth" and "trope" indicating turning and thus signaling a newly created Other/Self.
 
 
-## New Self is Nietzsche
+## Eternal Recurrence
+
+New Self is Nietzsche
 
 Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.  Conatus essendi -- a breath (esse), inspiration.   Bergson creative evolution, newness.  vital dynamism of elan vital.
 
