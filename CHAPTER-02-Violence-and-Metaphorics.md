@@ -15,7 +15,7 @@ Levinas uses philosophical terms to indicate a certain genealogy of metaphorics,
 
 
 
-names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood, the coded language of resistance, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "Le Tailleur" [https://youtu.be/mI2_rvPFO_M](https://youtu.be/mI2_rvPFO_M), understanding his critique of  Mobutu Sese Seko.[[31](#31)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "nigger" and all of the different possible meanings in all of the different voices coming from all of the different bodies.
+names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood, the coded language of resistance, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "Le Tailleur" [https://youtu.be/mI2_rvPFO_M](https://youtu.be/mI2_rvPFO_M)[[31](#31)], understanding his critique of  Mobutu Sese Seko.[[32](#32)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "le negre" of the colonialist fantastic in Rimbaud's "Mauvais Sang"[[33](#33)], "nigger" in beatniks like Norman Mailer and poets like Patti Smith, and all of the different possible meanings in all of the different voices coming from all of the different bodies.
 
 Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences (of mbwakela).” Mbwakela is central to understanding Congolese culture. 
 
@@ -225,9 +225,126 @@ As someone who has gone drinking with Professor Critchley, a man with many frien
 # 3
 Jay Bernstein
 
-# 31
+#31
+https://www.facebook.com/francotpokjazz/posts/tailleur-mokolo-tongatailor-the-needle-is-the-boss-what-matters-is-the-needlepo-/1022192621290826/
+Tailleur - Mokolo Tonga
+(Tailor - The Needle is the boss
+/ What matters is the needle)
+Po na nini likambo soki balobi na yo, olingaka kobeta tembe moninga?
+(Why do you always discuss and think you're right any time when one says something?) 
+Po na nini likambo soki bapekisi yo, olingaka kobeta tembe moninga?
+(Why do you always discuss and think youre right if they forbid you to do something?)
+Ba oyo bapekisa basuka boye, mama (bis)
+(Those who wouldnt respect a ban end up in misery (bis))
+Mwana babota na tembe awumelaka te, kuna babenda singa, kuna babenda singa, mama
+(A kid born under discord doesnt live long, as the thread is pulling to opposite direction)
+Likambo nalobaki lobi, munoko na ngai nganga; mokolo ya tonga, abotoli tonga
+(What I said for a few days shows I was right (hindsight); the owner of the needle has impounded it)
+Okotonga na nini? (bis)
+(How will you sew now?)
+Lobi lobi ozalaki kobeta tolo, olobi akokoka te kobotela yo tonga
+(For a while ago you were boasting saying hed never take back the needle)
+Lelo bayebisi ye manso osalaka, abotoli tonga
+(But theyve told him about everything you do and have done)
+Masini etikeli polele
+(He has impounded the needle. Your sewing-machine is useless now)
+Okotonga na nini?
+(So how will sew now?)
+Chorus:
+Olobaki trop na esika yango bati yo pembeni
+(You were talking and boasting too much when you had power. You are sacked now)
+Loba lisusu, mama
+(So talk and boast again then!)
+Kata ndeke okataka
+(And go on being a tailor like before!)
+Loba lisusu, mama
+(So talk and boast again then!)
+Tokokani
+(You see, we are sitting in the same boat now)
+1.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Likambu ezali na mabako ya bato, mama
+(People know what Im talking about)
+Soki nalobi bokokanga ngai ndoki
+(If I reveal it all, youd call me a sorcerer)
+2.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Baboteli yo video, mama (tseleka)
+(Theyve taken back your video (its true!))
+Soki nalobi bokokanga bulusu
+(If I reveal it all, youd call me a bad man)
+3.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Likambo ezali na tina, mama
+(Theres reason as for why Im speaking)
+Soki nalobi bokokanga ngai ndoki
+(If I reveal it all, youd call me a witch)
+4.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Bokanga ngai ndoki, mama
+(Im considered as being a sorcerer)
+Soki nalobi bokokanga ngai bulusu
+(If I reveal it all, youd call me a bad man)
+5.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Tokomi match nul, mama
+(Its a void between you and me)
+Soki nalobi okotomboka na yo, bandeko
+(If I reveal it all, youd get upset, my friends)
+6.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Ozongeli ventilateur, mama
+(You are using a fan now)
+Baboteli yo malili
+(Theyve taken back the air conditioner)
+7.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Okomono pasi bangungi, mama
+(Youll be bitten by mosquitoes)
+Okomibeta mbata na nzoto
+(And would chase them hitting yourself)
+8.
+Naloba loba pamba te, mama (ah mama ya mono!)
+(I speak and speak, but what I say isnt rubbish)
+Baboteli video, mama
+(Theyve taken back the video (oh yeah!) (mama is kinda like oh yeah!)) 
+Ndenge nini okomitala lisusu
+(How are you going to look at yourself now?)
+9.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Lakisa ngai fungula, mama
+(So show me the key) 
+Oyo ozalaki kopepa
+(Which opens the door of the power (you were using)!)
+10.
+Naloba loba pamba te, mama (ah mama ya mono!)
+(I speak and speak, but what I say isnt rubbish)
+Yaka tomela baprimus, mama
+(Let us drink primus (local brewed beer, instead of imported beer for rich people))
+Soki nalobi okokanga ngai ndoki
+(If I reveal it all, youd call me a witch)
+11.
+Naloba loba pamba te, mama
+(I speak and speak, but what I say isnt rubbish)
+Ozongeli mayi ya moto, mama
+(From now on, you are back having access only to warm water)
+Frigo na yo tango nyonso bapanne
+(Your refrigerator will be constantly out of function)
+
+# 32
  Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
  https://afropop.org/articles/feature-hidden-meanings-in-congo-music
+
+#33
+Oui, j’ai les yeux fermés à votre lumière. Je suis une bête, un nègre. Mais je puis être sauvé. Vous êtes de faux nègres, vous maniaques, féroces, avares. Marchand, tu es nègre ; magistrat, tu es nègre ; général, tu es nègre ; empereur, vieille démangeaison, tu es nègre : tu as bu d’une liqueur non taxée, de la fabrique de Satan. — Ce peuple est inspiré par la fièvre et le cancer. Infirmes et vieillards sont tellement respectables qu’ils demandent à être bouillis. — Le plus malin est de quitter ce continent, où la folie rôde pour pourvoir d’otages ces misérables. J’entre au vrai royaume des enfants de Cham.
 
 # 4
 Emmanuel Levinas, Totality and Infinity, translated by Alphonso Lingis (Duquense University Press: 1969), 21.
