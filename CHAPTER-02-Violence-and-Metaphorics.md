@@ -21,7 +21,7 @@ Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences 
 
 
 
-Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)]  but also in the laughter of the madman and the witches of Macbeth [[9](#9)], "not of woman born"[10](#10), from *mac*: son in Scottish and *beth*: house in Hebrew [[11](#11)].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
+Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)]  but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from *mac*: son in Scottish and *beth*: house in Hebrew [[11](#11)].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first *arche*[[15](#15)]?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
@@ -376,11 +376,19 @@ Emmanuel Levinas, Otherwise than Being, translated by Alphonso Lingis (Martinus 
 > The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being.
 
 # 9
-Totality and Infinity
+Totality and Infinity, 91-2
+
+The inverse of language is like a laughter that seeks to destroy language, a laughter infinitely reverberated where mystification interlocks in mystification without ever resting on a real speech, without ever commencing. The spectacle of the silent world of facts is bewitched: every phenomenon masks, mystifies ad infinitum, making actuality impossible. It is the situation created by those derisive beings communicating across a labyrinth of innuendos which Shakespeare and Goethe have appear in their scenes of sorcerers where speech is antilanguage and where to respond
+would be to cover oneself with riditule.
 
 # 10
-William Shakespeare Macbeth
+William Shakespeare Macbeth, (4.1.90–92) https://shakespeare.folger.edu/shakespeares-works/macbeth/act-4-scene-1/  
+Be bloody, bold, and resolute. Laugh to scorn
+The power of man, for none of woman born
+Shall harm Macbeth.
 
+"The power of man, for none of woman born / Shall harm Macbeth"
+ 
 # 11
 Levinas, Perverter
 
