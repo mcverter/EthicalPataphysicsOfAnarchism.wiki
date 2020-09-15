@@ -70,7 +70,7 @@ carry to term, baby , child birth, also death, also a word meaning of the said.
 The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
 
 
-PaRDeS not Antinomy
+Sandy PaRDeS 
 ====================
 The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.  Antinomies are predicated upon a relationship of war, war of the Said, a thesis is contradicted by an antithesis, a contra-diction, a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.[[27](#27)]
 
