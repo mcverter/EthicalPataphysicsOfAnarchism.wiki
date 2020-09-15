@@ -1,17 +1,17 @@
 # Chapter Two: Violence and Metaphorics
 
-[[##Introduction:-The-Dancers](##Introduction:-The-Dancers)]
-## The Gynecology of "Metaphor" 
-## Metaphors of *Polemos*
-## Metaphor as Birth
-## Sandy PaRDeS 
-## Tropologies 
-## Water, Water:  The Fourfold Verter
-## Radical Empiricism
-## Exceptional Exodus
-## Justify Use of Metaphor
-## OTB
-## New Self is Nietzsche
+[Introduction: The Dancers](##Introduction:-The-Dancers)
+[ The Gynecology of "Metaphor"](##The-Gynecology-of-"Metaphor")
+[ Metaphors of *Polemos*](##Metaphors-of-*Polemos*)
+[ Metaphor as Birth](##Metaphor-as-Birth)
+[ Sandy PaRDeS](##Sandy-PaRDeS) 
+[ Tropologies ](##Tropologies) 
+[ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
+[ Radical Empiricism](##Radical-Empiricism)
+[ Exceptional Exodus](##Exceptional-Exodus)
+[ Justify Use of Metaphor](##Justify-Use-of-Metaphor)
+[ OTB](##OTB)
+[ New Self is Nietzsche](##New-Self-is-Nietzsche)
 
 
 #Ch0
