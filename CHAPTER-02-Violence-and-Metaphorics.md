@@ -10,7 +10,7 @@
 7. [ Exceptional Exodus](##Exceptional-Exodus)
 8. [ Metaphor as Childbirth ](##Metaphor-as-Childbirth)
 9. [ Pregnant Tropes ](##Pregnant-Tropes)
-10. [ Eternal Recurrence ](##Eternal-Recurrence)
+10. [ Eternal Recurrence of the Other ](##Eternal-Recurrence-of-the-Other)
 
 
 
@@ -222,7 +222,7 @@ Violence and Metaphysics
 For example he states "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution." Whatever else is going on in this statement -- quite a lot, actually -- it should be noted that even here Levinas is engaging in etymological wordplay, with "metaphor" indicating "carrying over" and thus signalling the phenomenology of "giving birth" and "trope" indicating turning and thus signaling a newly created Other/Self.
 
 
-## Eternal Recurrence
+## Eternal Recurrence of the Other
 
 New Self is Nietzsche
 
