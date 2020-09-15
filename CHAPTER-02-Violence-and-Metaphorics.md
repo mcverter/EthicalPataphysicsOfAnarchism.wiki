@@ -21,18 +21,18 @@ The Gynecology of "Metaphor"
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality", the primary interlocutor is always Hegel, he is not only interrogating an entire metaphorical/conceptual structure implicit throughout the history of Western philosophy since its Greek beginning;  although Levinas widens the scope of Hegel's term too widely to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair.   
 
-Levinas calls out to Nietzsche through various metaphorics throughout his texts, most obviously in the "vortices of laughter" but also in the laughter of the madman and MacBeths witches.  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Neitzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
+Levinas calls out to Nietzsche through various metaphorics throughout his texts, most obviously in the "vortices of laughter" but also in the laughter of the madman and Mac-Beth's (*mac*: son in Scottish, *beth*: house in Hebrew) witches.  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Neitzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But perhaps the first *arche*, the materiality of water is the first metaphor for the first philosopher Thales?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
 
-However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, langauage as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the ethmologyical terminonlog, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to nazism  In Reflections on Philsophpy of Hitlerism, this enchangment of the poetical vortices that are the enticement to pagan violecne. 
+However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, language as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the ethmological terminonology, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to Plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to Nazism  In Reflections on Philsophpy of Hitlerism, this enchangment of the poetical vortices that are the enticement to pagan Violence. 
 
 A geneology, history, maternity, gynecology.
 
 Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Niezsche, through his discussion and usage of metaphor
 
 
-The following paper will trace our itinerary in the folowing steps: (1) Considerign a contemprary reading of metaphor in Levinas to address violence of metaphor and violence as metaphor (2) Reading Levinas's comments on Heidegger's prefixes in the 40s and Blanchot's commentary on Levinas's prefixes (3) Read metaphor in French thought including Kofman and particularly Derrida, and with Derrida's engagement with Levinas.  An explanation of the Jewish meaning of the jewish meaning of metaphor by a study of the pardes.  
+The following paper will trace our itinerary in the following steps: (1) Considering a contemporary reading of metaphor in Levinas to address violence of metaphor and violence as metaphor (2) Reading Levinas's comments on Heidegger's prefixes in the 40s and Blanchot's commentary on Levinas's prefixes (3) Read metaphor in French thought including Kofman and particularly Derrida, and with Derrida's engagement with Levinas.  An explanation of the Jewish meaning of the jewish meaning of metaphor by a study of the pardes.  
 
 Metaphors of *Polemos*
 =======================
@@ -41,18 +41,18 @@ Let us begin by reading closely the abstract of a recent paper on Levinas's conc
 
 "In his published work, Levinas only mentions metaphor for the sake of dismissing its relevance to his ethics of transcendence. Metaphor is aligned with the poetic imagery and the rhetorical devices that weave together an ontology of immanence, whereas transcendence is said to occur through an immediate encounter with the other. But Levinas’s unpublished lecture “La Métaphore” is of interest precisely because it troubles this distinction through the notion of a “metaphorical transcendence.” Although Levinas abandons this terminology after his lecture, this article suggests that an implicit, but unavowed, operation of metaphor persists in the guise of his ethics of substitution. "
 
-Here already let us remark on certain motifs that crop up in such scholarship.  THe article begins with *polemos*, all thought is war, all truth is violence.  A competition immediately ensues between our hero Levinas and that of the poetic, "only for the sake of dismissing it", discarded stinky trash  in which the destitute sleep.  The dynamic flux of immanence is dismissed in the bright optics of transcendecne, the mediacy of materiality is contrasted with the immediacy, the now, the hic et nunc, of the presence of the Other's transcendence.  Gone silent in this abstract is that metaphor literally is the metaphor of substitution.  
+Here already let us remark on certain motifs that crop up in such scholarship.  The article begins with *polemos*, all thought is war, all truth is violence.  A competition immediately ensues between our hero Levinas and that of the poetic, "only for the sake of dismissing it", discarded stinky trash  in which the destitute sleep.  The dynamic flux of immanence is dismissed in the bright optics of transcendacne, the mediacy of materiality is contrasted with the immediacy, the now, the hic et nunc, of the presence of the Other's transcendence.  Gone silent in this abstract is that metaphor literally is the metaphor of substitution.  
 
-THe most constant metaphorics throughout the Davidson's artice are those of war.  The most constant references are to constructing friend/eneumy distincitons: "Levinas aligns metaphor with disclosure"  "philosophical treatments of metaphor could be divided into two camps"   A question of stance, of substance of being, is that of alignment, alliance, and also a perspectivism, a standpoint and a posilitionality "Levinas’s stance, as a result, is at once aligned with and against metaphor." THe polemical "against" is already insribed" within the "with and against" "this position gets staked out"
+THe most constant metaphorics throughout the Davidson's article are those of war.  The most constant references are to constructing friend/enemy distincitons: "Levinas aligns metaphor with disclosure"  "philosophical treatments of metaphor could be divided into two camps"   A question of stance, of substance of being, is that of alignment, alliance, and also a perspectivism, a standpoint and a positionality "Levinas’s stance, as a result, is at once aligned with and against metaphor." THe polemical "against" is already inscribed" within the "with and against" "this position gets staked out"
 
 Most concerning is the violence attributed to Levinas himself "This move, in Levinas’s lecture, resembles the critique of metaphor that rejects it as the superficial play of words and insists, instead, on returning to an undistorted, univocal reality. "  And a fight with Derrida "Derrida famously challenges the claim to step outside of metaphor:"
 
-Anti-Nietzche.  Seriosness  He could only displace one set of metaphors (of light, disclosure, horizon, ontology) through the use of another set of metaphorical terms (of the invisible, revelation, height, ethics). But to read him in such a way would undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors.22 
+Anti-Nietzche.  Seriousness and Gravity.  He could only displace one set of metaphors (of light, disclosure, horizon, ontology) through the use of another set of metaphorical terms (of the invisible, revelation, height, ethics). But to read him in such a way would undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors.22 
 
 
 
 Davidson ignores the constant usage of metaphor in the examples he uses
-(1) Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.2  Metaphor of straigntheness and immediatcy
+(1) Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.2  Metaphor of straightness and immediacy
 (2) " And later, in Otherwise than Being, he goes on to insist that “the suffering of constriction in one’s skin” describes the ethical encounter in a way that is “better than metaphors.”
 THIS IS A METAPHOR
 (3) Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
@@ -62,65 +62,51 @@ Metaphor as Birth
 =================
 
 Davidson gets this 
-"In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other." accidentally mentions generative or productive but does not recognize birth   "his would constitute the generative or productive dimension of metaphor. "  "And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense "  carry to term, baby , child birth, also death, also a word meaning of the said.  
+" According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). " "In ethical substitution, the self becomes a metaphor in the true sense; the self stands in for another person and substitutes for the other. In short, one becomes the other."
 
-
+As is well known, metaphor already means etymologically meta-phor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
 But it's not carrying. It's givng birth.  Not Atlas but his mom. 
-As is well knwn Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+As is well known Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
 
-Davidson mentions this but does not notice "instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. "  Metaphor of birth, midwifery etc
+Doesn't recognize the birth
+   "his would constitute the generative or productive dimension of metaphor. "  "And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense "  
+   Davidson mentions this but does not notice "instead it brings about the possibility for thought to go beyond what it can think. By leading thought beyond itself, metaphor opens onto what is absolutely other. "  Metaphor of birth, midwifery etc
+ accidentally mentions generative or productive but does not recognize birth
+carry to term, baby , child birth, also death, also a word meaning of the said.
 
-THe "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
+The "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" indicates the carrying over, that the "plus" is the person of the other, birthed out of the metaphor.  
 
-
-
-WMetaphor, of course, is a good candidate for a project such as Levinas’s, which is concerned with the question of transcendence. According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). By transporting a word beyond what is proper to itself, would not the metaphorical operation exemplify how transcendence is at work within language? And more broadly, if the meaning of each word could be said to point toward something other than itself, would not all language be metaphorical and, as such, a mode of transcendence? These are the types of questions that naturally might lead Levinas to look to metaphor as a resource for developing the language of transcendence.
-
-CHungsoo
-Ethics is not poetics and
-cannot be reduced to or stem from poetics.7 Rather, one must move beyond poetics to hear the
-Metaphoricity of
-metaphor must be destroyed in order for the ethical to be produced in the text of Levinas
-
-
-superlative is a joke, guys
-ultramateriality better
 
 PaRDeS not Antimony
 ====================
-The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of Antimonies.  However, even as generous of a soul as Kant was in his earnest serach for perpetual peace, even an antimony is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinciton, as a the physical force of tension or electromagnetic force betewewn two poles. 
+The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of Antimonies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antimony is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles. 
 
-We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneucs uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (peshat) from the symbolic or contextual level (remez),and the further separation of these two from the moral or ethi-cal level (derash), and from the mystical or secret level (sod), the literal opposed to a threefold allegorical of symblic, moral, and esoteric.
+We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneutics uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (*peshat*) from the symbolic or contextual level (*remez*),and the further separation of these two from the moral or ethical level (*derash*), and from the mystical or secret level (*sod*), the literal opposed to a threefold allegorical of symbolic, moral, and esoteric.
 
-
-
-
-
-
-
-"Derash is the third level of interpretative understanding. The word "midrash" derives from it, as numerous commentators point out, adding on the preposition mi- to the word derash. It refers to inquiry, an inquiring into or, conversely, a drawing out of or extracting from text that is perhaps somewhat obscure. Derash institutes a comparison or outlines implications so that a remezed peshat, so to speak, may be more effectively understood,
-and knowledge about it may be acquired. Fishbane notes that derash also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash." It is also sometimes identified with the homiletic, with the moral and/or ethical obligations imposed upon us as a result of a text, the ways in which the story relates to the real lives we lead. In contrast to remez (which is always to some extent hidden), derash takes place on the surface (like peshat) rather than within a context and expresses the function of a meaningful sentence outside the expected context, in rela-tion to a moral agent perhaps, or in relation to an evident rhetor-ical structure. Derash answers the questions: To what may this meaningful statement be compared? What are its implications, morally or ethically, for me personally or for us as a group? What need I do as a result of it? How shall I understand its implica-tions from a comparable context or for us as a group?"
+"*Derash* is the third level of interpretative understanding. The word "midrash" derives from it, as numerous commentators point out, adding on the preposition mi- to the word *derash*. It refers to inquiry, an inquiring into or, conversely, a drawing out of or extracting from text that is perhaps somewhat obscure. *Derash* institutes a comparison or outlines implications so that a *remez*ed *peshat*, so to speak, may be more effectively understood, and knowledge about it may be acquired. Fishbane notes that *derash* also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash." It is also sometimes identified with the homiletic, with the moral and/or ethical obligations imposed upon us as a result of a text, the ways in which the story relates to the real lives we lead. In contrast to *remez* (which is always to some extent hidden), *derash* takes place on the surface (like *peshat*) rather than within a context and expresses the function of a meaningful sentence outside the expected context, in relation to a moral agent perhaps, or in relation to an evident rhetorical structure. *Derash* answers the questions: To what may this meaningful statement be compared? What are its implications, morally or ethically, for me personally or for us as a group? What need I do as a result of it? How shall I understand its implica-tions from a comparable context or for us as a group?"
 
 
 , the midrashic or tropological or ethical,  
 
-"Fishbane notes that derash also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash.""  A code, a metaphors, a system of tropes. 
+"Fishbane notes that *derash* also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash.""  A code, a metaphors, a system of tropes. 
 Drawing out the obscure -- the text of the metaphors is on the surface but it is somehow hidden by the literal text.  The slogan that "Ethics is First Philosopy" or "Ethics is better than Ontology" or "THe Other is the Most Sigh" without enquiring what is meant by each of the words "first" "High" and what is the function of the superlatives like "better" and "more".
 The metaphorical is also the "moral and/or ethical" , deep connection between this level and the ethical 
 What is this meaningful statement to be compared -- echoes with other metaphorics.  Like a system of waves on the same shore.  the repetitive structure of TI
 
 NOT OPPOSED
-You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is mean-ingfiil insofar as it is specifically not the scriptural, the ethi-cal, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
+You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is meaningfiil insofar as it is specifically not the scriptural, the ethical, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
 
 ORDERD
 opposition is bad
-But we see already that there is a second principle to be derived from what we have just said. If the text is self-gloss-ing׳ it also means that each of the terms is mutually implicative, that each is defined, in part at least, by not being any of the others in a synchronic whole. The second principle is that although these four levels are distinguishable—the scriptural from the symbolic from the ethical from the prophetic—they are not, in fact, strictly speaking, separable. One refers inevita-bly to the other. You cannot consider one independently of the context of the other three. You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is mean-ingfiil insofar as it is specifically not the scriptural, the ethi-cal, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
+But we see already that there is a second principle to be derived from what we have just said. If the text is self-glossing׳ it also means that each of the terms is mutually implicative, that each is defined, in part at least, by not being any of the others in a synchronic whole. The second principle is that although these four levels are distinguishable — the scriptural from the symbolic from the ethical from the prophetic — they are not, in fact, strictly speaking, separable. One refers inevitably to the other. You cannot consider one independently of the context of the other three. You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is meaningfiil insofar as it is specifically not the scriptural, the ethical, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
 
-These four principles—descriptive, implicative, continuous, concentric—are less ״singularities,״ we may say, to borrow a term from astronomy, than nodes or orientations on or under or within or outside of or before or after all of the others. They are not monolithic, either conceptually or factually. We come to understand how these synchronic and diachronic and endemic qualities render the system unstable from a whole-to-part or part-to-whole relationship. Any part can contain the whole, and the relation between the inside and the outside is one of con-tinuity. The four form a ״Möbian" relationship with regard to each other (to borrow a term from mathematical topology), or to expand dimensions, a ״Klein bottle.״
+These four principles — descriptive, implicative, continuous, concentric — are less ״singularities,״ we may say, to borrow a term from astronomy, than nodes or orientations on or under or within or outside of or before or after all of the others. They are not monolithic, either conceptually or factually. We come to understand how these synchronic and diachronic and endemic qualities render the system unstable from a whole-to-part or part-to-whole relationship. Any part can contain the whole, and the relation between the inside and the outside is one of continuity. The four form a ״Möbian" relationship with regard to each other (to borrow a term from mathematical topology), or to expand dimensions, a ״Klein bottle.״
 
-hen Torah exposes her-self fully to her lover, he comes to realize that the secret was already present in the first stage when the initial hint was offered, and at that moment of enlightenment he understands that peshatei di-qera, the ״literal" text—the text in its literal embodiment, the mien of letters, must be as it is, with no word added or subtracted. The linear progression from peshat to sod, the exoteric to the esoteric, turns out in fact to be a circular excursion, as one learns that the mystical meaning disclosed at the end is that same as the literal sense revealed at the beginning.35
+hen Torah exposes her-self fully to her lover, he comes to realize that the secret was already present in the first stage when the initial hint was offered, and at that moment of enlightenment he understands that *peshat*ei di-qera, the ״literal" text — the text in its literal embodiment, the mien of letters, must be as it is, with no word added or subtracted. The linear progression from *peshat* to *sod*, the exoteric to the esoteric, turns out in fact to be a circular excursion, as one learns that the mystical meaning disclosed at the end is that same as the literal sense revealed at the beginning.35
 
 
+TROPOLOGIES 
+===========
 
 Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work.  Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  Derrida slyly indicates this problem when he explains that “everything which Levinas designates as ‘formal logic’ is contested in its root.  This root would not only be the root of our language, but the root of all western philosophy” (WD 91).
 
@@ -137,31 +123,35 @@ Now that we have proposed an immanent hermeneutical strategy, we are bold enough
 Water, Water:  The Fourfold Verter
 ======================================================
 Fourfold Hermeneutic
-can look like a dual tension, the saying of the Other as opposed to the represenation in the said of metaphor, as Davdidson as others would have it.
-One can see the same fourfold structure within the economy of metaphor wihtin Levinas's. We can cosntruct this as the literal as opposed to terminology that acts as the inverters, subverters, perverters of the literal, or we can recognize that the literal is already a reverter, and thus we have four verters. threefold inversion, subversion, and perversion; or we can recognize that the literal is already a reversion, so we have four -verters
+can look like a dual tension, the saying of the Other as opposed to the representation in the said of metaphor, as Davidson as others would have it.
+One can see the same fourfold structure within the economy of metaphor wihtin Levinas's. We can construct this as the literal as opposed to terminology that acts as the inverters, subverters, perverters of the literal, or we can recognize that the literal is already a reverter, and thus we have four verters. threefold inversion, subversion, and perversion; or we can recognize that the literal is already a reversion, so we have four -verters
 
-One of the most common motifs Levinas employs is that of the superlative, utilizing phrases such as "more" and "btter" and nouns like "excess" to describe various relationships.  Perhaps the most simple place to understand this is through the description of height.  To be is already to stand.  *stā-, Proto-Indo-European root meaning "to stand, set down, make or be firm," with derivatives meaning "place or thing that is standing.", the root of the word to stand to exist to be homo erectus, to be virile and strong and masculine.  Thus the model of self-assertive subjectivity can be understood as a standing up for oneslef, a simple reflexivity.
+One of the most common motifs Levinas employs is that of the superlative, utilizing phrases such as "more" and "better" and nouns like "excess" to describe various relationships.  Perhaps the most simple place to understand this is through the description of height.  To be is already to stand.  *stā-*, Proto-Indo-European root meaning "to stand, set down, make or be firm,"  The root of the word to stand to exist to be *homo erectus*, to be virile and strong and masculine.  Thus the model of self-assertive subjectivity can be understood as a standing up for oneslef, a simple reflexivity.
 
 What animates Levinas’s corpus is that each new analysis gives us a new perspective on this singular situation.  I would in fact argue that the notion of “perspectivism” is as important for understanding Levinas’s work as it is for Nietzsche’s.[10]   Although the dialogical relation of speech surmounts the theoretical stance of vision, Levinas still retains the notion of perspective, explaining that “ethics itself is an optics” (TI 23).  He does not abandon visuality, but instead warps it, perverts it.[11]  “The differences between the Other and me … are due to the I-Other conjuncture, to the inevitable orientation of being ‘starting from oneself’ towards ‘the Other.’  The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work” (TI 215).[12] 
-Hegel had mentioned the Self-Constiousness as a struggle between two independent egos, but Levinas questions the warping of interpersonal space which ensures the spectacular reciprocity of the dieal relationship"
+Hegel had mentioned the Self-Consciousness as a struggle between two independent egos, but Levinas questions the warping of interpersonal space which ensures the spectacular reciprocity of the Ideal relationship"
 
 Metaphorics give us Four different optic lenses on this philosophical idea of subjectivity. 
 
-(1) Inversion:  The Other is understood as the "Most High" and as the "Master", in a dominating perspective towards the self, capable of kiling me, capable of teaching
-(2) Subversion:  The aquistion of selfhood in the Self occurs as a "hypostasis"  Greek word meaning "substance; subsistence;" from hypo "under, beneath" (see hypo-) + stasis "a standing, a position" (see stasis). Used
+(1) Inversion:  The Other is understood as the "Most High" and as the "Master", in a dominating perspective towards the self, capable of killing me, capable of teaching
+(2) Subversion:  The acquistion of selfhood in the Self occurs as a "hypostasis"  Greek word meaning "substance; subsistence;" from hypo "under, beneath" (see hypo-) + stasis "a standing, a position" (see stasis). Used
 (3) Perversion:  The Other takes an amphibological, appearing not only as the 'most high", but also the most abjuect, the miserable, the destitute.
 
-Once we understand these three verters of subjectivity, we can now understand a fourth: the reverter.
-As hegel indicated and Levinas reiterated, the Self can ony see itself from the outside.  Thus it appears as itself in Hegel's murderous struggle for self-consicousness and as the Lord, murderous dominating and imperial
+Once we understand these three verters of subjectivity, we can now understand a fourth: the reverter.  superlative is a joke, a parody of self-assertive subjectivity.
+As Hegel indicated and Levinas reiterated, the Self can ony see itself from the outside.  Thus it appears as itself in Hegel's murderous struggle for self-consciousness and as the Lord, murderous dominating and imperial
+
+
+
+Exceptional Exodus
+===================
+
+
+
 
 
 =======
 
-yYet
-
-Metaphor
-
-As is well knwn Metaphor already means metaphor, a carrying over.  Atlas bearing on his shoulders, a Hermes Thoth stealing away in the 
+# ORIGINAL CHAPTER OUTLINE
 
 ## Summary
 
@@ -186,4 +176,4 @@ After this reading of Levinas's usage of metaphors in general, I would like to i
 
 ## Sections
 [SECTION-Derrida]
-[SECTION-Sandor-Goodhart-Derash.md](SECTION-Sandor-Goodhart-Derash.md)
+[SECTION-Sandor-Goodhart-*Derash*.md](SECTION-Sandor-Goodhart-*Derash*.md)
