@@ -225,6 +225,10 @@ As someone who has gone drinking with Professor Critchley, a man with many frien
 # 3
 Jay Bernstein
 
+# 31
+ Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
+ https://afropop.org/articles/feature-hidden-meanings-in-congo-music
+
 # 4
 Emmanuel Levinas, Totality and Infinity, translated by Alphonso Lingis (Duquense University Press: 1969), 21.
 
@@ -243,10 +247,6 @@ These metaphorics were already announced in Reflections on the Philosophy of Hit
 Ibid, 21-2
 Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  
 >The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
-
-# 31
- Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
- https://afropop.org/articles/feature-hidden-meanings-in-congo-music
 
 # 7
 Ibid, 22-3
