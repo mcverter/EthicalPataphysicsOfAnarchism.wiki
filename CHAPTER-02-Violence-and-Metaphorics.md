@@ -1,5 +1,16 @@
 # Chapter Two: Violence and Metaphorics
 
+"Can you cough it up loud and strong
+The immigrants
+They wanna sing all night long
+It could be anywhere
+Most likely could be any frontier
+Any hemisphere
+No man's land
+There ain't no asylum here
+King Solomon he never lived 'round here"
+-- Straight to Hell, Clash, Combat Rock 1980
+
 Introduction: The Dancers
 ==========================
 
@@ -65,21 +76,85 @@ THe "borrowing from Derrida" is a similar act of midwifery.  "Plus de metaphor" 
 
 WMetaphor, of course, is a good candidate for a project such as Levinas’s, which is concerned with the question of transcendence. According to its Greek etymology, metaphor literally signifies a “carrying over.” And indeed, on the traditional understanding, metaphor is considered to carry a term beyond its original, literal meaning and toward a new, figurative sense (as when we say, for instance, that an idea is over your head). By transporting a word beyond what is proper to itself, would not the metaphorical operation exemplify how transcendence is at work within language? And more broadly, if the meaning of each word could be said to point toward something other than itself, would not all language be metaphorical and, as such, a mode of transcendence? These are the types of questions that naturally might lead Levinas to look to metaphor as a resource for developing the language of transcendence.
 
+CHungsoo
+Ethics is not poetics and
+cannot be reduced to or stem from poetics.7 Rather, one must move beyond poetics to hear the
+Metaphoricity of
+metaphor must be destroyed in order for the ethical to be produced in the text of Levinas
 
+
+superlative is a joke, guys
+ultramateriality better
 
 PaRDeS not Antimony
 ====================
+The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of Antimonies.  However, even as generous of a soul as Kant was in his earnest serach for perpetual peace, even an antimony is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinciton, as a the physical force of tension or electromagnetic force betewewn two poles. 
 
-
-[SECTION-Sandor-Goodhart-Derash.md](SECTION-Sandor-Goodhart-Derash.md)
-
-
-
+We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneucs uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (peshat) from the symbolic or contextual level (remez),and the further separation of these two from the moral or ethi-cal level (derash), and from the mystical or secret level (sod), the literal opposed to a threefold allegorical of symblic, moral, and esoteric.
 
 
 
-=======
-unsorted
+
+
+
+
+"Derash is the third level of interpretative understanding. The word "midrash" derives from it, as numerous commentators point out, adding on the preposition mi- to the word derash. It refers to inquiry, an inquiring into or, conversely, a drawing out of or extracting from text that is perhaps somewhat obscure. Derash institutes a comparison or outlines implications so that a remezed peshat, so to speak, may be more effectively understood,
+and knowledge about it may be acquired. Fishbane notes that derash also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash." It is also sometimes identified with the homiletic, with the moral and/or ethical obligations imposed upon us as a result of a text, the ways in which the story relates to the real lives we lead. In contrast to remez (which is always to some extent hidden), derash takes place on the surface (like peshat) rather than within a context and expresses the function of a meaningful sentence outside the expected context, in rela-tion to a moral agent perhaps, or in relation to an evident rhetor-ical structure. Derash answers the questions: To what may this meaningful statement be compared? What are its implications, morally or ethically, for me personally or for us as a group? What need I do as a result of it? How shall I understand its implica-tions from a comparable context or for us as a group?"
+
+
+, the midrashic or tropological or ethical,  
+
+"Fishbane notes that derash also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash.""  A code, a metaphors, a system of tropes. 
+Drawing out the obscure -- the text of the metaphors is on the surface but it is somehow hidden by the literal text.  The slogan that "Ethics is First Philosopy" or "Ethics is better than Ontology" or "THe Other is the Most Sigh" without enquiring what is meant by each of the words "first" "High" and what is the function of the superlatives like "better" and "more".
+The metaphorical is also the "moral and/or ethical" , deep connection between this level and the ethical 
+What is this meaningful statement to be compared -- echoes with other metaphorics.  Like a system of waves on the same shore.  the repetitive structure of TI
+
+NOT OPPOSED
+You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is mean-ingfiil insofar as it is specifically not the scriptural, the ethi-cal, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
+
+ORDERD
+opposition is bad
+But we see already that there is a second principle to be derived from what we have just said. If the text is self-gloss-ing׳ it also means that each of the terms is mutually implicative, that each is defined, in part at least, by not being any of the others in a synchronic whole. The second principle is that although these four levels are distinguishable—the scriptural from the symbolic from the ethical from the prophetic—they are not, in fact, strictly speaking, separable. One refers inevita-bly to the other. You cannot consider one independently of the context of the other three. You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is mean-ingfiil insofar as it is specifically not the scriptural, the ethi-cal, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
+
+These four principles—descriptive, implicative, continuous, concentric—are less ״singularities,״ we may say, to borrow a term from astronomy, than nodes or orientations on or under or within or outside of or before or after all of the others. They are not monolithic, either conceptually or factually. We come to understand how these synchronic and diachronic and endemic qualities render the system unstable from a whole-to-part or part-to-whole relationship. Any part can contain the whole, and the relation between the inside and the outside is one of con-tinuity. The four form a ״Möbian" relationship with regard to each other (to borrow a term from mathematical topology), or to expand dimensions, a ״Klein bottle.״
+
+hen Torah exposes her-self fully to her lover, he comes to realize that the secret was already present in the first stage when the initial hint was offered, and at that moment of enlightenment he understands that peshatei di-qera, the ״literal" text—the text in its literal embodiment, the mien of letters, must be as it is, with no word added or subtracted. The linear progression from peshat to sod, the exoteric to the esoteric, turns out in fact to be a circular excursion, as one learns that the mystical meaning disclosed at the end is that same as the literal sense revealed at the beginning.35
+
+
+
+Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work.  Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  Derrida slyly indicates this problem when he explains that “everything which Levinas designates as ‘formal logic’ is contested in its root.  This root would not only be the root of our language, but the root of all western philosophy” (WD 91).
+
+Derrida’s hint suggests that the easiest place to begin looking at Levinas’s immanent wordplay would be in his etymological roots.  For example, the Indo-European root “STA” has a long tradition in philosophy.  Greek thought articulates it as “hypoSTAsis,” which is transformed into Latin as “subSTAntia.” In “The Origin of the Work of Art,” Heidegger considers this translation of philosophical terms to be one of the primordial stages in the forgetting of Being (BW 153). He redeploys this root using terms common to the German philosophical tradition such as “VerSTAnd” (understand), “GegenSTAnd” (represent) and “VorSTEllung” (notion), and he coins new terms such as “GeSTEll” (enframing) (BW 301).  Almost parodying Heidegger, Levinas retranslates this German lexicon back into a Latin tongue, “romancing” the words back into a Romance language.[8]  Not only does Levinas reclaim the term “hypostasis,” he transmutes this root into terms such as “deSTItution,” “subSTItution,” and “inSTItution.” 
+
+Derrida warns against the temptations of etymological thinking (MP 210), so I would not make the strong claim that Levinas puts his faith in the French language the same way Heidegger considers German to be the “House of Being” (BW 193).  Whatever the ultimate ontological status of language, it seems clear that Levinas carefully picks each word in his texts with attention to its etymological and morphological resonances.  In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl  50).  Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
+
+In addition to these morphological considerations, we must attend to the semantic connections between various etymological networks.  For example, words rooted in “STA” (e.g. stand), must be correlated with other etymological networks connoting position and proximity, as well as those connoting height and depth.  The very word “origin” comes from oriri, to rise:  for Levinas, man has “overcome” the “destitution” of his “animal needs” (TI 116-17) to become homo erectus, already erect and masterful and virile.
+
+
+Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
+
+
+Water, Water:  The Fourfold Verter
+======================================================
+Fourfold Hermeneutic
+can look like a dual tension, the saying of the Other as opposed to the represenation in the said of metaphor, as Davdidson as others would have it.
+One can see the same fourfold structure within the economy of metaphor wihtin Levinas's. We can cosntruct this as the literal as opposed to terminology that acts as the inverters, subverters, perverters of the literal, or we can recognize that the literal is already a reverter, and thus we have four verters. threefold inversion, subversion, and perversion; or we can recognize that the literal is already a reversion, so we have four -verters
+
+One of the most common motifs Levinas employs is that of the superlative, utilizing phrases such as "more" and "btter" and nouns like "excess" to describe various relationships.  Perhaps the most simple place to understand this is through the description of height.  To be is already to stand.  *stā-, Proto-Indo-European root meaning "to stand, set down, make or be firm," with derivatives meaning "place or thing that is standing.", the root of the word to stand to exist to be homo erectus, to be virile and strong and masculine.  Thus the model of self-assertive subjectivity can be understood as a standing up for oneslef, a simple reflexivity.
+
+What animates Levinas’s corpus is that each new analysis gives us a new perspective on this singular situation.  I would in fact argue that the notion of “perspectivism” is as important for understanding Levinas’s work as it is for Nietzsche’s.[10]   Although the dialogical relation of speech surmounts the theoretical stance of vision, Levinas still retains the notion of perspective, explaining that “ethics itself is an optics” (TI 23).  He does not abandon visuality, but instead warps it, perverts it.[11]  “The differences between the Other and me … are due to the I-Other conjuncture, to the inevitable orientation of being ‘starting from oneself’ towards ‘the Other.’  The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work” (TI 215).[12] 
+Hegel had mentioned the Self-Constiousness as a struggle between two independent egos, but Levinas questions the warping of interpersonal space which ensures the spectacular reciprocity of the dieal relationship"
+
+Metaphorics give us Four different optic lenses on this philosophical idea of subjectivity. 
+
+(1) Inversion:  The Other is understood as the "Most High" and as the "Master", in a dominating perspective towards the self, capable of kiling me, capable of teaching
+(2) Subversion:  The aquistion of selfhood in the Self occurs as a "hypostasis"  Greek word meaning "substance; subsistence;" from hypo "under, beneath" (see hypo-) + stasis "a standing, a position" (see stasis). Used
+(3) Perversion:  The Other takes an amphibological, appearing not only as the 'most high", but also the most abjuect, the miserable, the destitute.
+
+Once we understand these three verters of subjectivity, we can now understand a fourth: the reverter.
+As hegel indicated and Levinas reiterated, the Self can ony see itself from the outside.  Thus it appears as itself in Hegel's murderous struggle for self-consicousness and as the Lord, murderous dominating and imperial
+
+
 =======
 
 yYet
