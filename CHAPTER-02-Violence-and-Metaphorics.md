@@ -1,6 +1,6 @@
 # Chapter Two: Violence and Metaphorics
 
-[[## Introduction: The Dancers](## Introduction: The Dancers)]
+[[## Introduction:-The-Dancers](## Introduction:-The-Dancers)]
 ## The Gynecology of "Metaphor" 
 ## Metaphors of *Polemos*
 ## Metaphor as Birth
