@@ -2,24 +2,22 @@
 
 "Can you cough it up loud and strong
 The immigrants
-They wanna sing all night long
-It could be anywhere
-Most likely could be any frontier
-Any hemisphere
-No man's land
-There ain't no asylum here
-King Solomon he never lived 'round here"
+They wanna sing all night long"
 -- Straight to Hell, Clash, Combat Rock 1980
 
 Introduction: The Dancers
 ==========================
 
-We must imagine Levinas and Nietzsche as friends, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin, dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, the many colored coat of Joseph.  How could they sing this eulogy together as the inverter subverter and perverter of metaphors?
+We must imagine Levinas and Nietzsche as friends, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [2] sing this eulogy together as the inverters subverters and perverters of metaphors?
+
+[2] Simon Critchley "Five Problems in Levinas" p 176. As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
 
 The Gynecology of "Metaphor" 
 ====================================
 
-Levinas uses philosophical terms to indicate a certain genealogy of metaphorics.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality", the primary interlocutor is always Hegel, he is not only interrogating an entire metaphorical/conceptual structure implicit throughout the history of Western philosophy since its Greek beginning;  although Levinas widens the scope of Hegel's term too widely to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair.   
+Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality", the primary interlocutor is always Hegel, beyond simply interrogating an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning -- although Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [3]
+
+[3] Jay Bernstein
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts, most obviously in the "vortices of laughter" but also in the laughter of the madman and the witches of Macbeth, "not of woman born", from *mac*: son in Scottish and *beth*: house in Hebrew.  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
