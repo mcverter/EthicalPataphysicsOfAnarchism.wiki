@@ -111,7 +111,7 @@ These four principles — descriptive, implicative, continuous, concentric — a
 hen Torah exposes her-self fully to her lover, he comes to realize that the secret was already present in the first stage when the initial hint was offered, and at that moment of enlightenment he understands that *peshat*ei di-qera, the ״literal" text — the text in its literal embodiment, the mien of letters, must be as it is, with no word added or subtracted. The linear progression from *peshat* to *sod*, the exoteric to the esoteric, turns out in fact to be a circular excursion, as one learns that the mystical meaning disclosed at the end is that same as the literal sense revealed at the beginning.35
 
 
-TROPOLOGIES 
+Tropologies 
 ===========
 
 Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work.  Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  Derrida slyly indicates this problem when he explains that “everything which Levinas designates as ‘formal logic’ is contested in its root.  This root would not only be the root of our language, but the root of all western philosophy” (WD 91).
@@ -197,6 +197,8 @@ For example he states "Or do the being encumbered with oneself and the suffering
 
 New Self is Nietzsche
 ====================
+
+Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.
 
 The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice a type of writing, of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language.
 
