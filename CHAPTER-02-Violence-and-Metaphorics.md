@@ -1,16 +1,16 @@
 # Chapter Two: Violence and Metaphorics
 
 0. [Introduction: The Dancers](#introduction:-the-dancers)
-1. [ The Gynecology of "Metaphor"](##the-gynecology-of-"metaphor")
-2. [ Metaphors of *Polemos*](##metaphors-of-*polemos*)
-3. [ Sandy PaRDeS](##sandy-pardeS) 
+1. [ The Gynecology of "Metaphor"](#the-gynecology-of-"metaphor")
+2. [ Metaphors of *Polemos*](#metaphors-of-*polemos*)
+3. [ Sandy PaRDeS](#sandy-pardeS) 
 4. [ Tropologies ](#tropologies) 
-5. [ Water, Water: The Fourfold Verter](##water,-water:-the-fourfold-verter)
-6. [ Radical Empiricism](##radical-empiricism)
-7. [ Exceptional Exodus](##Exceptional-Exodus)
-8. [ Metaphor as Childbirth ](##Metaphor-as-Childbirth)
-9. [ Pregnant Tropes ](##Pregnant-Tropes)
-10. [ Eternal Recurrence of the Other ](##Eternal-Recurrence-of-the-Other)
+5. [ Water, Water: The Fourfold Verter](#water,-water:-the-fourfold-verter)
+6. [ Radical Empiricism](#radical-empiricism)
+7. [ Exceptional Exodus](#Exceptional-Exodus)
+8. [ Metaphor as Childbirth ](#Metaphor-as-Childbirth)
+9. [ Pregnant Tropes ](#Pregnant-Tropes)
+10. [ Eternal Recurrence of the Other ](#Eternal-Recurrence-of-the-Other)
 
 
 
