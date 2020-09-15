@@ -5,7 +5,7 @@
 2. [ Metaphor as Polemic](#metaphor-as-polemic)
 3. [ Sandy PaRDeS](#sandy-pardeS) 
 4. [ Tropologies ](#tropologies) 
-5. [ Water, Water: The Fourfold Verter](#water,-water:-the-fourfold-verter)
+5. [ Water, Water (The Fourfold Verter)](#water,-water-(the-fourfold-verter))
 6. [ Radical Empiricism](#radical-empiricism)
 7. [ Exceptional Exodus](#Exceptional-Exodus)
 8. [ Metaphor as Childbirth ](#Metaphor-as-Childbirth)
@@ -14,7 +14,7 @@
 
 
 
-## Introduction: The Dancers
+## The Dancers
 
 We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were each other, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [[1](#1)] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [[2](#2)]
 
@@ -133,7 +133,7 @@ In addition to these morphological considerations, we must attend to the semanti
 
 Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
 
-## Water, Water: The Fourfold Verter
+## Water, Water (The Fourfold Verter)
 
 Fourfold Hermeneutic
 can look like a dual tension, the saying of the Other as opposed to the representation in the said of metaphor, as Davidson as others would have it.
