@@ -1,21 +1,21 @@
 # Chapter Two: Violence and Metaphorics
 
-   [Introduction: The Dancers](##Introduction:-The-Dancers)
+   [Introduction: The Dancers](#Introduction:-The-Dancers)
 1. [ The Gynecology of "Metaphor"](##The-Gynecology-of-"Metaphor")
-2. [ Metaphors of *Polemos*](##Metaphors-of-*Polemos*)
-3. [ Metaphor as Birth](##Metaphor-as-Birth)
-4. [ Sandy PaRDeS](##Sandy-PaRDeS) 
-5. [ Tropologies ](##Tropologies) 
-6. [ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
-7. [ Radical Empiricism](##Radical-Empiricism)
-8. [ Exceptional Exodus](##Exceptional-Exodus)
-9. [ Justify Use of Metaphor](##Justify-Use-of-Metaphor)
-10. [ OTB](##OTB)
-11. [ New Self is Nietzsche](##New-Self-is-Nietzsche)
+2[ Metaphors of *Polemos*](##Metaphors-of-*Polemos*)
+1. [ Metaphor as Birth](##Metaphor-as-Birth)
+2. [ Sandy PaRDeS](##Sandy-PaRDeS) 
+3. [ Tropologies ](##Tropologies) 
+4. [ Water, Water:  The Fourfold Verter](##Water,-Water:--The-Fourfold-Verter)
+5. [ Radical Empiricism](##Radical-Empiricism)
+6. [ Exceptional Exodus](##Exceptional-Exodus)
+7. [ Justify Use of Metaphor](##Justify-Use-of-Metaphor)
+8.  [ OTB](##OTB)
+9.  [ New Self is Nietzsche](##New-Self-is-Nietzsche)
 
 
 
-## Introduction: The Dancers
+# Introduction: The Dancers
 ==========================
 
 We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were each other, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud and Blanchot; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [[1](#1)] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [[2](#2)]
