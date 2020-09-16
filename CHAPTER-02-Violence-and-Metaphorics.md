@@ -1,16 +1,17 @@
 # Chapter Two: Violence and Metaphorics
 
 0. [The Dancers](#the-dancers)
-1. [ The Gynecology of Metaphor](#the-gynecology-of-metaphor)
-2. [ Metaphor as Polemic](#metaphor-as-polemic)
-3. [ Sandy PaRDeS](#sandy-pardeS) 
-4. [ Tropologies ](#tropologies) 
-5. [ Water, Water (The Fourfold Verter)](#water-water-the-fourfold-verter)
-6. [ Radical Empiricism](#radical-empiricism)
-7. [ Exceptional Exodus](#Exceptional-Exodus)
-8. [ Metaphor as Childbirth ](#Metaphor-as-Childbirth)
-9. [ Pregnant Tropes ](#Pregnant-Tropes)
-10. [ Eternal Recurrence of the Other ](#Eternal-Recurrence-of-the-Other)
+1. [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
+2. [Metaphor as Polemic](#metaphor-as-polemic)
+3. [Sandy PaRDeS](#sandy-pardeS) 
+4. [Tropologies ](#tropologies) 
+5. [Water, Water (The Fourfold Verter)](#water-water-the-fourfold-verter)
+6. [Radical Empiricism](#radical-empiricism)
+7. [Exceptional Exodus](#Exceptional-Exodus)
+80. [The Gynecology of Metaphor](#the-gynecology-of-metaphor)
+8. [Metaphor as Childbirth ](#Metaphor-as-Childbirth)
+9. [Pregnant Tropes ](#Pregnant-Tropes)
+10. [Eternal Recurrence of the Other ](#Eternal-Recurrence-of-the-Other)
 
 
 
@@ -39,7 +40,7 @@ Carl Schmitt understands duality as the friend/enemy distinciton, and uses this 
 
 Instead of accepting this, let us consider these opponets
 
-## The Gynecology of Metaphor 
+## Soki nalobi bokokanga ngai ndoki
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
@@ -52,7 +53,7 @@ the adjectival, epithet An epithet (from Greek: ἐπίθετον epitheton, neu
 
 
 
-names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela, It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood, the coded language of resistance, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "Le Tailleur" [https://youtu.be/mI2_rvPFO_M](https://youtu.be/mI2_rvPFO_M)[[31](#31)], understanding his critique of  Mobutu Sese Seko.[[32](#32)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "le negre" of the colonialist fantastic in Rimbaud's "Mauvais Sang"[[33](#33)], "nigger" in beatniks like Norman Mailer and poets like Patti Smith, and all of the different possible meanings in all of the different voices coming from all of the different bodies.
+names, calling someone a name, why disguise a name, name as an insult, in mexico it is common to call someone "Chaparro" (shorty) or "Moreno" (dark-skinned)? Identificaiton under a proper name or as a category is already a violence because of the way it calls them out in speech, summarizes their lived experince under a singular designation.  thus, in congo to register their opposition to Seso and other leaders, Franco Lumba sang in mbwakela. mbwakela (Soki nalobi bokokanga ngai ndoki), It’s a phrase, a couple of sentences, even a whole song where you say something insulting or critical without its being easily understood, the coded language of resistance, a secret discourse that goes on under the noses of tyrants and oppressors, such as when *soukous* pioneer Franco Luambo Makiadi sang about "Le Tailleur" [https://youtu.be/mI2_rvPFO_M](https://youtu.be/mI2_rvPFO_M)[[31](#31)], understanding his critique of  Mobutu Sese Seko.[[32](#32)]  Also this is why we call people names, as insults.  Consider not "Moreno" but "le negre" of the colonialist fantastic in Rimbaud's "Mauvais Sang"[[33](#33)], "nigger" in beatniks like Norman Mailer and poets like Patti Smith, and all of the different possible meanings in all of the different voices coming from all of the different bodies.
 
 Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences (of mbwakela).” Mbwakela is central to understanding Congolese culture. 
 
@@ -120,7 +121,15 @@ THIS IS A METAPHOR
 
 ## Sandy PaRDeS 
 
-The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.  However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.  Antinomies are predicated upon a relationship of war, war of the Said, a thesis is contradicted by an antithesis, a contra-diction, a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.[[27](#27)]
+The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.
+
+However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.
+Contradctions [[27](#27)] between thesis and antithesis, contra-diction, opposition between two Saids, can be read as war and speech as violence,
+
+la violence, both murder and rape.  
+
+antinomies are predicated upon a relationship of war, a thesis is contradicted by an antithesis, a contra-diction, is read as being a relationship a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.
+
 
 
 We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneutics uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (*peshat*) from the symbolic or contextual level (*remez*),and the further separation of these two from the moral or ethical level (*derash*), and from the mystical or secret level (*sod*), the literal opposed to a threefold allegorical of symbolic, moral, and esoteric.
