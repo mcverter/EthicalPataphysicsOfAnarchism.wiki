@@ -16,7 +16,10 @@
 
 ## The Dancers
 
-We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were each other, laughing with one another, drunkenly carousing madmen at night of pagan bacchanal, of drunken orgy, erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either Abraham or Zarathustra alone in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat.  How could they "party hardy" [[1](#1)] sing this eulogy together as the inverters subverters and perverters of metaphors? "Can you cough it up loud and strong? The immigrants: They wanna sing all night long" [[2](#2)]
+We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat. Even in their opposition, they never fall into the friend/enemy distinction of war; if anything they become frenemies in the way their dialogue, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends. How could they "party hardy" [[1](#1)] and sing this eulogy together as the inverters subverters and perverters of metaphors?
+> Can you cough it up loud and strong?
+> .. The immigrants:
+> .. They wanna sing all night long
 
 Unlike traditional Judaism, which provides a set of detailed guidelines called "halakha" that are scrupulously followed by observant Jews and regulate many aspects of life,[4] Frank claimed that "all laws and teachings will fall"[5] and – following antinomianism – asserted that the most important obligation of every person was the transgression of every boundary.[6]
 
@@ -48,6 +51,15 @@ Before we take up the matter, the materiality, of metaphor, we must first discus
 
 
 EDIT THIS SECTION ON D RPH
+RPH is an important part of this, the relationship between materiality and ideality.  Same basic idea of it thorughout his works and even the exact same metaphorics, so it is useful to trace out their intersection of materiality and ideality.  Levinas uses the same verbiage and essentially the same concepts 
+(1) Jewish/Chrisian: materiality afflicts the body as a physical suffering and as remorse
+(2) Western/Christian and Western idealism -- body is separable from the mind
+(3) Marxist -- bodily suffering politics to liberate spirit
+(4) Fascist -- enrootedness in the body is authentic.
+Never says that materiality is bad and idealism is good, and in fact proposes the Jewish conception of reconciling body and spirit,through remorse as a good one, remorse a metaphorics of eating thorughout his work and will use explicitly in Otherwise than Being
+
+Indicates "Zarathustra" as their prophet within the text
+
 The moral anger against the violence of the holocaust.  Reflections on the Philosophy of Hitlerism.  However, Levinas also warns about the pagan hypnotism of poetry, a pagan enrootedness in language, language as a materiality.  and evidenced in Heidegger's intense attention to the poetry of language, including the etymological terminology, and the Language as the House of Being, and then ultimately turning to the nationalist poetic of Holderlin and Trakl into a poetic, pagan.  But Levinas is anything but a typical philosopher and it is unclear to assimilate him exactly to Plato, but maybe so.  Also the condemnation of Heidegger, the poetic ecstasy that lead to Nazism  In Reflections on Philosophy of Hitlerism, this enchantment of the poetical vortices that are the enticement to pagan Violence. 
 
 Despite Levinas's concerns about the violence of pagan poetic violence, we can still trace a constant dialogue with Nietzsche, this genealogy, this story, this history, this maternity, this gynecology, through his discussion and usage of metaphor
@@ -58,6 +70,11 @@ Writing and Difference
 This moment is the emergence of the thought of Being itself, the very movement of metaphoricity. For this emergence still, and always, occurs beneath an other metaphor. As Hegel says somewhere, empiricism always forgets, at very least, that it employs the words to be. Empiricism is thinking by metaphor without thinking the metaphor as such.
 
 
+
+## Prophetic Voice
+
+* Voice of social justice
+* 
 
 ## Metaphor as Polemic
 
@@ -218,6 +235,9 @@ Violence and Metaphysics
 
 
 ## Pregnant Tropes
+
+recurrence of thinking -- eg remorse in RPH, rethinking of metaphorics of eating
+
 
 For example he states "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, BETTER than METAPHORS, follow the exact TROPE of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution." Whatever else is going on in this statement -- quite a lot, actually -- it should be noted that even here Levinas is engaging in etymological wordplay, with "metaphor" indicating "carrying over" and thus signalling the phenomenology of "giving birth" and "trope" indicating turning and thus signaling a newly created Other/Self.
 
