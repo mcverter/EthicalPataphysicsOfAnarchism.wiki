@@ -16,14 +16,21 @@
 
 ## The Dancers
 
-We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat. Even in their opposition, they never fall into the friend/enemy distinction of war; if anything they become frenemies in the way their dialogue, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends. How could they "party hardy" [[1](#1)] and sing this eulogy together as the inverters subverters and perverters of metaphors?
+You're in the first paragraph!
+
+We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, their shattering of graven images, their fracturing of the Lurianic Tiqqun, their shattering the vessels again in an apostasy of Sabateanism; celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat. Even in their opposition, they never fall into the friend/enemy distinction of war; if anything they become frenemies as they wrestle in the Coliseums of Sophistry, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends. How could they "party hardy" [[1](#1)] and sing this eulogy together as the inverters subverters and perverters of metaphors?
 > Can you cough it up loud and strong?
 > .. The immigrants:
 > .. They wanna sing all night long
 
+
 Unlike traditional Judaism, which provides a set of detailed guidelines called "halakha" that are scrupulously followed by observant Jews and regulate many aspects of life,[4] Frank claimed that "all laws and teachings will fall"[5] and – following antinomianism – asserted that the most important obligation of every person was the transgression of every boundary.[6]
 
 
+## Frenemy Logic
+Carl Schmitt understands duality as the friend/enemy distinciton, and uses this to found the logic of war, the logic of the authoritarian State.
+
+Instead of accepting this, let us consider these opponets
 
 ## The Gynecology of Metaphor 
 
