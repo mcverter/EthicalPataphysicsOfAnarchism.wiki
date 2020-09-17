@@ -206,8 +206,12 @@ The semantics of these metaphors are mapped directly to etymological wordplay. F
 
 ## 시
 
-According to Chungsoo J. Lee, a scholar of Levinas
-(not a "Levinasian" -- not a collective noun, a patronym, not the brand name of a school or any other product they buy;  not on a soccer the team with "Levinas" written on their backs across their journey on the football field against the sons of other derided paternities: "Derridian" "Heideggerean" "Nietzschean", but a true member of the Levinas Talumidim), Levinas always wanted to be a poet.  "Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " The poet dissapeared fully into the philosopher, and began a marrano writing, a mbwakela, a Jew hiding in plain sight.  *Il n’ya de trace que dans le desert*
+According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet.
+"Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
+
+Is Chungsoo J Lee a "Levinasian"?  Certainly not.  He loves Blanchot as well.   What does it mean to affix a collective noun, a label or deisgnation or signification, upon such a unique individual?  A collective noun as patronym, indicating one's inheritance from The Father?  What does "Levinasian" mean?  It is a team.   For play or for war?   How do they contest against the sons of other derided paternities:  "Derridian" "Heideggerean" "Nietzschean"? One invisions the label "Levinasian" written black fire upon white fire, upon a sweatshirt advertising the college they are affiliated with, either as hopeful, undergraduate, masters, phd, adjunct, associate, assistant, full, chair, honorary, emeritus. After they wrestle in the Collesium of Discourse, do they shake hands?  Do they shake hands beforehand?
+
+But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom.  Did not Levinas begin a  marrano writing, a mbwakela, a Jew hiding in plain sight.  Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert"  (Book of Margins, Edmond Jabes).  Already the sand ruins the garden.
 
 
 Levinas demonstrates explicit awareness to language in the 40s
