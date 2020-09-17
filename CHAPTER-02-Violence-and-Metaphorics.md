@@ -203,13 +203,13 @@ After Derrida's close reading of the metaphors Levinas uses in his first book, L
 
 The semantics of these metaphors are mapped directly to etymological wordplay. For example the Indo-European etymological root "STA", to stand or set in place, has played a fundamental role in philosophy, rooting fundamental concepts such as "substance" and "existence" as well as "VorSTEllung" and specialized Hedgerows terminology such as "GeSTEll". Levinas employs these etymological roots in a deliberate manner, describing the Self in its material concreteness as a "hypostasis" but shifting towards "destitution" when describing the Other's materiality (NB: After inspecting the original, I see that "destitution" is the translator's rendering of "miser", so I will have to rework this example); in his later work Levinas refers to this same moment as a "substitution". It would be worthwhile to index within the work of Levinas (1) The etymological roots; (2) The morphological transformation of these roots; (3) The correspondence between semantic groupings (egg: metaphors of the family) and etymological roots; (4) the coordination of various constellations of terms. Most obviously Levinas arrays terms "amphibological" in the sense that each term is paired with its opposite, such that the Other is described both in terms of its Height and its Destitution. Beyond this, terms seem to be coordinated in specific ways that should be indexed. (5) I am currently developing a software project to map some of these interrelations. I could actually use some help with the envisioning of it. (https://github.com/mcverter/EthicalPataphysicsOfAnarchism/tree/master/RadicalEmpiricism)
 
-
 ## 시
+## 시인
 
 According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet.
 "Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
 
-Is Chungsoo J Lee a "Levinasian"?  Certainly not.  He loves Blanchot as well. He is a 시.
+Is Chungsoo J Lee a "Levinasian"?  Certainly not.  He loves Blanchot as well. 그는 시인이다.
 
 What does it mean to affix a collective noun, a label or deisgnation or signification, upon such a unique individual?  A collective noun as patronym, indicating one's inheritance from The Father?  What does "Levinasian" mean?  It is a team.   For play or for war?   How do they contest against the sons of other derided paternities:  "Derridian" "Heideggerean" "Nietzschean"? One invisions the label "Levinasian" written black fire upon white fire, upon a sweatshirt advertising the college they are affiliated with, either as hopeful, undergraduate, masters, phd, adjunct, associate, assistant, full, chair, honorary, emeritus. After they wrestle in the Collesium of Discourse, do they shake hands?  Do they shake hands beforehand?
 
