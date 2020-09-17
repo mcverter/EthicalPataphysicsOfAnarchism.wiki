@@ -206,7 +206,7 @@ The semantics of these metaphors are mapped directly to etymological wordplay. F
 
 ## 시
 
-According to Chungsoo J. Lee,  (not a "Levinasian" -- not a collective noun, a patronym, not on a soccer the team with "Levinas" written on their backs across their journey on the football field against the sons of other derided paternities: "Derridian" "Heideggerean" "Nietzschean", but a true scholar of Levinas, a member of the Levinas Talumidim), Levinas always wanted to be a poet.  
+According to Chungsoo J. Lee,  (not a "Levinasian" -- not a collective noun, a patronym, not the brand name of a school or any other product they buy;  not on a soccer the team with "Levinas" written on their backs across their journey on the football field against the sons of other derided paternities: "Derridian" "Heideggerean" "Nietzschean", but a true scholar of Levinas, a member of the Levinas Talumidim), Levinas always wanted to be a poet.  
 
 "Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " The poet dissapeared fully into the philosopher, and began a marrano writing, a mbwakela, a Jew hiding in plain sight.  
 
@@ -214,8 +214,7 @@ According to Chungsoo J. Lee,  (not a "Levinasian" -- not a collective noun, a p
 Levinas demonstrates explicit awareness to language in the 40s
 In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl  50).  Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
 
-Look at Blanchot on the "ex" in exodus, cites Jewish anticolonialists Albert Memmi and Jean-Paul Satre 
-Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
+Look at Blanchot on the "ex" in exodus. Blanchot indicates the current post-World War 2 problematics for European hegemony antisemitism and anticonolonialism by discussing two of the leading thinkiers of the topic, Albert Memmi and Jean-Paul Satre . Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
 "To speak, in a word, is to seek the source of meaning in the prefix that the words exile, exodus, existence, exteriority, and estrangement are committed to unfolding in various modes of experience; a prefix that for us designates distance and separation as the origin of all “positive value.”" [[41](#41)](128)
 
 
