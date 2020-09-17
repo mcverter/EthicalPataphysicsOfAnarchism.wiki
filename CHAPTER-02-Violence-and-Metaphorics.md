@@ -207,7 +207,8 @@ The semantics of these metaphors are mapped directly to etymological wordplay. F
 ## 시
 
 According to Chungsoo J. Lee,  (not a "Levinasian" -- not a collective noun, a patronym, not on a soccer the team with "Levinas" written on their backs across their journey on the football field against the sons of other derided paternities: "Derridian" "Heideggerean" "Nietzschean", but a true scholar of Levinas, a member of the Levinas Talumidim), Levinas always wanted to be a poet.  
-"Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " Disappearance of the poet into the philosophical, a marrano writing, a mbwakela, hiding in plain sight.  
+
+"Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " The poet dissapeared fully into the philosopher, and began a marrano writing, a mbwakela, a Jew hiding in plain sight.  
 
 
 Levinas demonstrates explicit awareness to language in the 40s
