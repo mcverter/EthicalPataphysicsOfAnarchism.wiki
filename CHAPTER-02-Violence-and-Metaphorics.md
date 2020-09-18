@@ -63,6 +63,10 @@ Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)]  but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from *mac*: son in Scottish and *beth*: house in Hebrew [[11](#11)].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
 
+   187.     The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
+
+
+
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general.  Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first *arche*[[15](#15)]?  Or the dynamic of *polemos* is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the *polis*, casting us out into exodus from the Republic!
 
 
@@ -147,6 +151,20 @@ What is this meaningful statement to be compared -- echoes with other metaphoric
 
 The reason why this reading-by-metaphor is important is because it allows us to subvert, pervert and invert the orthodox interpretations of Levinas. Orthodox readings of Levinas such as that of Richard Cohen tend to read Levinas as a series of dogmatic platitudes such as "Ethics is first philosophy" and "Thou shalt not kill!", failing to closely read the full context in which these appear. Within Totality and Infinity at least three things are happening: (1) Levinas tells us from the outset that his philosophy is radically perspectival, that the entire analysis derives from considering the orientation of the Self with respect to the Other. (2) Each section within the text is essentially a repetition of the same analysis from a different perspective. This can be tracked by noticing that the same constellations of metaphors are repeated over and over again, with subtle variations to indicate the perspectival shift. (3) The book recounts a biblical narrative of Genesis, of continuous creation, starting from birth to marriage to old age to death to rebirth. The maxim "Thou Shalt Not Kill" occurs after a description of the phenomenology of murder, and is intended to clarify that, although from one perspective murder is materially possible, it is metaphysically impossible because something about the murdered person still persists. From another perspective, not only is murder materially possible, it is existentially commonplace. The phenomenology of "murder" is a perspectivally-shifted description on the event of death, an event that occurs within every moment of existence, as the death of each moment. Thus, for Levinas, materiality itself is the the corpse of dead matter, similar to Marx's conception of capital as "dead labor"; those who consume materiality are referred to as "survivors' and so forth.
 
+Perspectivism
+HEGEL: (c) But the truth of this certainty is really a double reflection, the duplication of self-consciousness.
+NIETZCHE:  Only a perspective seeing, seeings are determined by Will-to-Power, elan vital, conatus essendi
+"ethics is an optics"
+"This curvature of the intersubjective space inflects distance into elevation; it does not falsify being, but makes its truth first possible."
+"The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work.""
+
+
+Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
+
+What animates Levinas’s corpus is that each new analysis gives us a new perspective on this singular situation.  I would in fact argue that the notion of “perspectivism” is as important for understanding Levinas’s work as it is for Nietzsche’s.[10]   Although the dialogical relation of speech surmounts the theoretical stance of vision, Levinas still retains the notion of perspective, explaining that “ethics itself is an optics” (TI 23).  He does not abandon visuality, but instead warps it, perverts it.[11]  “The differences between the Other and me … are due to the I-Other conjuncture, to the inevitable orientation of being ‘starting from oneself’ towards ‘the Other.’  The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work” (TI 215).[12] 
+
+Once we understand the way that Levinas’s perspectives bend, we can begin to reflect upon the metaphorical networks that illuminate his work.  Most frequently, Levinas indicates the double-sidedness of a phenomenological event by reversing a perspective.  For example, to claim only that the Other is situated in an elevated state as the “Most High” is to miss the full dynamic mobilization of this metaphor.  The “height” of the other is the hyperbolic correlate and the perspectival reversal of the “the upsurge of the self (le surgisment de soi) … One becomes a subject of being … [by] an exaltation, an ‘above being’” (TI 119, TeI 123).  Keeping in mind that the French root “sur” means “over,” we can then understand why Levinas insists that we experience history as a “SURvivor” (TI 57), why infinity “SURpasses itself” (TI 103), and why fecund temporality is a “reSURrection” (TI 56).  Through a different perspectival reversal, this height of separation can also be expressed as “an abyss within enjoyment itself” (TI 141), which becomes articulated as my “hypostasis” (TO 54-55) and the Other’s “destitution” (TI 78).
+
 NOT OPPOSED
 You cannot put one on the table and analyze it as if the other three were not also in operation. None of the four senses is monolithic. The scriptural is meaningful insofar as it is specifically not the symbolic, the ethical, or the prophetic. And the same for the others. The symbolic is meaningful insofar as it is specifically not the scriptural, the ethical, or the prophetic. The ethical is meaningful insofar as it is specifically not the scriptural, the symbolic, or the prophetic. The prophetic is meaningful insofar as it is specifically not the scriptural, the symbolic, or the ethical. The four are mutually implicative. They form a whole, but one that in each case is in synchronic opposition to each other. They are distinguishable but not independent monolithic constructions.
 
@@ -175,6 +193,12 @@ In addition to these morphological considerations, we must attend to the semanti
 Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
 
 ## Water Water The Fourfold Verter
+
+Hegel Fourfold:
+9. Self-consciousness is faced by another self-consciousness; it has come out of itself. This has a twofold significance: first, it has lost itself, for it finds itself as an other being; secondly, in doing so it has superseded the other, for it does not see the other as an essential being, but in the other sees its own self.
+180. It must supersede this otherness of itself. This is the supersession of the first ambiguity, and is therefore itself a second ambiguity. First, it must proceed to supersede the other independent being in order thereby to become certain of itself as the essential being; secondly, in so doing it proceeds to supersede its own self, for this other is itself.
+
+
 
 Fourfold Hermeneutic
 can look like a dual tension, the saying of the Other as opposed to the representation in the said of metaphor, as Davidson as others would have it.
@@ -282,21 +306,21 @@ The history of philosophy, during some flashes, has known this subjectivity that
 
 
 # Exceptional Examples
- *ghebh-, Proto-Indo-European root meaning "to give or receive." The basic sense of the root probably is "to hold," which can be either in offering or in taking.
 
 *genə-, also *gen-, Proto-Indo-European root meaning "give birth, beget," with derivatives referring to procreation and familial and tribal groups.
 
+Tropes of family
+Tropes of birth 
 
 
+
+*ghebh-, Proto-Indo-European root meaning "to give or receive." The basic sense of the root probably is "to hold," which can be either in offering or in taking.
 English: Have 
 French: Avoir
 German: Habe 
 Heidegger: Gibt
 
-
-
 Temporality
-
 * Avoir makes the past: I have done.  J'ai fait.  
 
 Metaphorics/Semantics: 
