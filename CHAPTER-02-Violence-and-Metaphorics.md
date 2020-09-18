@@ -351,9 +351,14 @@ Inspiring EXPIRING
 
 Death 
 
+SOURCES: 
+Lingis, Index to "Totality and Infinity" (TII)
+Llewleyn, Genealogy of Ethics (GE)
+Georges Hansel Levinas Concordance (LC)
 
 
-Lingis, Index to "Totality and Infinity"
+TII
+
 Abel (biblical character), 232 Absolute, 16-17: separation and, 102-05 Accomplishment notion, 110-14 Affectivity, 117-20 Afternoon of a Faun, 256 Alter ego, 13 Anarchism, 15-16 Apology, 252 Aristophanes, 63,254,292 Aristotle 38,49, 218,275: being and, 301; infinity and, 196-97; ontology of, 112-13; on paternity, 267 Association, 100 Atheism, 58-60,77-79,88-89 Attention, 98-100 Autre, 24-25, 26 Autrui, 24
 Becoming, 275
 Being, 23-24: beyond, 301-02; comprehension of, 47-48; distinguished from existent, 42; exteriority of, 290-91, 296; phenomenon and, 180-83 Being and Nothingness, 11, 13 Being and Time, 45,47, 170 Bergson, 218,241,263,283 Berkeley, George, 44,52,123 Body, 163-68,229 Boutroux, 162 Brunschvicg, Leon, 274-75 Buber, Martin, 68-69, 155
@@ -434,15 +439,72 @@ Weltalter, 267
 Will, 59-60, 216-19: corporeity of, 229-30; death and, 232-36; patience, 236-40; separation from work, 227-29; suffering and, 239; truth and, 240-47 Works, 177-80
 Yochanan, Rabbi, 201
 Zeughaftigkeit, 13
-3• “. . . qui pense ‘devant elle’, comme and marche ‘devant soi\”
-
-
 
 
 John Llewelyn
 AN ALEPHBET OF TROPES 
-accomplished (AE 62, OB 48, HS 30, 36, OS 16, 22), accusation (AE 140, 157n., OB 110, 197n.), address (DL 21, DF 7), affection (HS 68, OS 47), alteration, alternation, amen, antinomy, apprehension (AE 95, OB 75), approach, assumption (AE 11 In., OB 192n.), autonomy (AE 189, OB 148), beholden/ beheld, communication (TEI 75, TI 101, AE 62, 152, 203, OB 48, 119, 160), conscience (‘conscience’ and ‘consciousness’, AE 189, OB 148, DL 23, 33, DF 9, 17, EN 19), corporeity (AE 97, 139, OB 77, 109), creation (TEI 269-70, TI 2934, AE 133, 144-5, OB 105, 113-14), critique (AE 25, 116-17, OB 20, 91-2), deduction (AE 107n., OB 192n.), Desire/desire (TEI 3, TI 33, AE 195ff., OB 153ff.), diachrony (AE 54, OB 42), douleur (AE 70-1, OB 54-5), emphasis, exegesis, experience (TEI 81, 170, TI 109, 196, EDE 177, CPP 59), exposition (AE 139, OB 109), expression (EN 20), exteriority (TEI 78, 266, 270, TI 105, 290, 294, AE 187, OB 147), face (TEI 22-3, 52-3, TI 51-2, 79-81, AE 112ff., OB 88ff.), genealogy (AE 108n., 223, OB 111, 192n.), God (EN 34), hearing, history (TEI 219-21, TI 242, AE 22, 113, OB 18, 89, ADV 20, 37, BTV 6, 21), humanity, hypostasis (AE 56, OB 44), implication (AE 173, OB 136), intelligibility (AE 87, OB 69), investiture (AE 63, 73, 127, 139, OB 49, 57, 100, 109), justice (AE 84n., 90, OB 71, 191n.), kerygma, kinship (HS 12, 23, 61, OS 3, 10, 40-1), liturgy (TEI 23, 177, 272, TI 52,202, 295), master, maybe, metaphysics (TEI 12ff., TI, 42ff., AE 131, OB 103), moi/Moi (AE 152, (95 119), nonsense (AE 208-9, OB 163), optics (TEI XVII, XXI, 51, 149, TI 23, 29, 78, 174, DL 33, 352, DF 17, 275, QLT 104, NTR 47), ostension (AE 54, OB 42), passion (AE 64, OB 50), passive (AE 146, OB 115), persecution (AE 95, 130, 142-3, OB 75, 102, 111-12), philosophy (EN 252), position, possession (DL 23, DF 9), production, prophecy (EN 124, CPP 171, TRI 63), psychosis (AE 180, OB 142), rationality (AE 203, 211, OB 160,166), recurrence (AE 130ff., OB 102ff.), reduction (AE 56, OB 45), regard (AE 91, 94, 116, 118, 147, 151, OB 72, 75, 92, 93, 116, 118, DL 24, DF 10, EN 172), relation (TEI 155, 271, TI 180, 295), responsibility (AE 61, OB 47, ADV 87), revelation (HS 30, OS 16), secret (AE 187, OB 147, EEI 89, El 80-1), senescence (AE 66-7, OB 51-2), sense, sensibility (AE 89, 161, OB 71, 125), sign (AE 194, OB 152), silence, surprise, thematization (TEI 184, TI 209, DL 43), unconscious (AE 158n., OB 197n.), undergo (AE 71, OB 55), value (AE 158-9n., OB 197-8n.), vigilance, violence 
-(TEI IX, 16ff., TI 21, 46-7, AE 56, 64, 158n., OB 43-4, 50, 197n.), welcome (AE 109n., 158, OB 192n., 123). 
+accomplished (AE 62, OB 48, HS 30, 36, OS 16, 22),
+*  accusation (AE 140, 157n., OB 110, 197n.),
+*  address (DL 21, DF 7),
+*  affection (HS 68, OS 47),
+*  alteration, 
+alternation, amen, antinomy, apprehension (AE 95, OB 75),
+*  approach, assumption (AE 11 In., OB 192n.),
+*  autonomy (AE 189, OB 148),
+*  beholden/ beheld, communication (TEI 75, TI 101, AE 62, 152, 203, OB 48, 119, 160),
+*  conscience (‘conscience’ and ‘consciousness’, AE 189, OB 148, DL 23, 33, DF 9, 17, EN 19),
+*  corporeity (AE 97, 139, OB 77, 109),
+*  creation (TEI 269-70, TI 2934, AE 133, 144-5, OB 105, 113-14),
+*  critique (AE 25, 116-17, OB 20, 91-2),
+*  deduction (AE 107n., OB 192n.),
+*  Desire/desire (TEI 3, TI 33, AE 195ff., OB 153ff.),
+*  diachrony (AE 54, OB 42),
+*  douleur (AE 70-1, OB 54-5),
+*  emphasis, exegesis, experience (TEI 81, 170, TI 109, 196, EDE 177, CPP 59),
+*  exposition (AE 139, OB 109),
+*  expression (EN 20),
+*  exteriority (TEI 78, 266, 270, TI 105, 290, 294, AE 187, OB 147),
+*  face (TEI 22-3, 52-3, TI 51-2, 79-81, AE 112ff., OB 88ff.),
+*  genealogy (AE 108n., 223, OB 111, 192n.),
+*  God (EN 34),
+*  hearing, history (TEI 219-21, TI 242, AE 22, 113, OB 18, 89, ADV 20, 37, BTV 6, 21),
+*  humanity, hypostasis (AE 56, OB 44),
+*  implication (AE 173, OB 136),
+*  intelligibility (AE 87, OB 69),
+*  investiture (AE 63, 73, 127, 139, OB 49, 57, 100, 109),
+*  justice (AE 84n., 90, OB 71, 191n.),
+*  kerygma, kinship (HS 12, 23, 61, OS 3, 10, 40-1),
+*  liturgy (TEI 23, 177, 272, TI 52,202, 295),
+*  master, maybe, metaphysics (TEI 12ff., TI, 42ff., AE 131, OB 103),
+*  moi/Moi (AE 152, (95 119),
+*  nonsense (AE 208-9, OB 163),
+*  optics (TEI XVII, XXI, 51, 149, TI 23, 29, 78, 174, DL 33, 352, DF 17, 275, QLT 104, NTR 47),
+*  ostension (AE 54, OB 42),
+*  passion (AE 64, OB 50),
+*  passive (AE 146, OB 115),
+*  persecution (AE 95, 130, 142-3, OB 75, 102, 111-12),
+*  philosophy (EN 252),
+*  position, possession (DL 23, DF 9),
+*  production, prophecy (EN 124, CPP 171, TRI 63),
+*  psychosis (AE 180, OB 142),
+*  rationality (AE 203, 211, OB 160,166),
+*  recurrence (AE 130ff., OB 102ff.),
+*  reduction (AE 56, OB 45),
+*  regard (AE 91, 94, 116, 118, 147, 151, OB 72, 75, 92, 93, 116, 118, DL 24, DF 10, EN 172),
+*  relation (TEI 155, 271, TI 180, 295),
+*  responsibility (AE 61, OB 47, ADV 87),
+*  revelation (HS 30, OS 16),
+*  secret (AE 187, OB 147, EEI 89, El 80-1),
+*  senescence (AE 66-7, OB 51-2),
+*  sense, sensibility (AE 89, 161, OB 71, 125),
+*  sign (AE 194, OB 152),
+*  silence, surprise, thematization (TEI 184, TI 209, DL 43),
+*  unconscious (AE 158n., OB 197n.),
+*  undergo (AE 71, OB 55),
+*  value (AE 158-9n., OB 197-8n.),
+*  vigilance, violence 
+(TEI IX, 16ff., TI 21, 46-7, AE 56, 64, 158n., OB 43-4, 50, 197n.),
+*  welcome (AE 109n., 158, OB 192n., 123). 
 
 
 
