@@ -41,6 +41,11 @@ Sing, sing this eulogy together:
 /* PROFANE */
 /*----------*/
 
+Profaner​​​ verbe transitif
+ Traiter sans respect (un objet, un lieu), en violant le caractère sacré. Des vandales ont profané plusieurs tombes.
+ AU FIGURÉ Faire un usage indigne, mauvais de (qqch.), en violant le respect qui est dû. ➙ avilir, dégrader. Profaner un grand sentiment.
+
+
 PROFANE
 late 14c., from Old French profaner, prophaner (13c.) and directly from Latin profanare "to desecrate, render unholy, violate," from profanus "unholy, not consecrated" (see profane (adj.)). Related: Profaned; profaning.
 
@@ -78,6 +83,11 @@ voleur​​​ , voleuse​​​ nom et adjectif
 VIOLATION: c. 1400, from Old French violacion and directly from Latin violationem (nominative violatio) "an injury, irreverence, profanation," from past participle stem of violare "to treat with violence, outrage, dishonor," perhaps an irregular derivative of vis "strength, force, power, energy," from PIE root *weie- "to go after, pursue with vigor or desire" (see gain (v.)).
 *WEIE- : This is from PIE root *weie- "to go after, strive after, pursue vigorously, desire," with noun derivatives indicating "force, power" (related to *wi-ro- "man;" see virile). Cognates include Sanskrit padavi- "track, path, trail," veti- "follows, strives, leads, drives;" Avestan vateiti "follows, hunts;" Greek hiemai "move oneself forward, strive, desire;" Lithuanian vyti "to chase, pursue;" Old Norse veiðr "chase, hunting, fishing;" Old English OE wað "a chase, hunt."
 
+
+
+
+
+COMPARE:  VOILA, See me here, See me hear, Voix-la, Me voici
 
 
 Unlike traditional Judaism, which provides a set of detailed guidelines called "halakha" that are scrupulously followed by observant Jews and regulate many aspects of life,[4] Frank claimed that "all laws and teachings will fall"[5] and – following antinomianism – asserted that the most important obligation of every person was the transgression of every boundary.[6]
