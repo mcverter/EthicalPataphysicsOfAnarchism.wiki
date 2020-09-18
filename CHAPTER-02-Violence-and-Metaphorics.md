@@ -74,7 +74,7 @@ la violence in french means both generic harm and the specific harm of rape.  Su
 
 
 * Adrienne Rich, Of Women Born (W. W. Norton: 1995), 14 (footnote).
-> "Rape: The All-American Crime,” in Jo Freeman, ed., Women: A Femimist Perspective (Stanford, Calif.: Mayfield Publishing, 1975). t Against Our Will: Men, Women and Rape (New York: Simon and Schuster, 1975). Reviewing Brownmiller's book, a feminist newsletter commented: "It would be extreme and contentious ... to call mothers rape victims in general; probably only a small percentage are. But rape is the crime that can be committed because women are vulnerable in a special way; the opposite of 'vulnerable’ is ‘impregnable.’ Pregnability, to coin a word, has been the basis of female identity, the limit of freedom, the futility of education, the denial of growth.” ("Rape Has Many Forms,” review in The Spokeswoman, Vol. 6, No. 5 [November 15, 1975].)
+> Susan Griffin. "Rape: The All-American Crime,” in Jo Freeman, ed., Women: A Femimist Perspective (Stanford, Calif.: Mayfield Publishing, 1975). t Against Our Will: Men, Women and Rape (New York: Simon and Schuster, 1975). Reviewing Brownmiller's book, a feminist newsletter commented: "It would be extreme and contentious ... to call mothers rape victims in general; probably only a small percentage are. But rape is the crime that can be committed because women are vulnerable in a special way; the opposite of 'vulnerable’ is ‘impregnable.’ Pregnability, to coin a word, has been the basis of female identity, the limit of freedom, the futility of education, the denial of growth.” ("Rape Has Many Forms,” review in The Spokeswoman, Vol. 6, No. 5 [November 15, 1975].)
 
 
 voleur  The theif, property relations
