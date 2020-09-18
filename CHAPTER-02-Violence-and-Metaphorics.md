@@ -1,27 +1,34 @@
 # violence and Metaphorics
 
 ## Table of Contents
+
+  
   - [The Dancers](#the-dancers)
-  - [Profane Existence](#profane-existence)
-    - [Violence](#violence)
+  
+  - [Violence](#violence)
+    - [Profane Existence](#profane-existence)
 
-- [Frenemy Logic](#frenemy-logic)
-  - [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
-  - [Prophetic Voice](#prophetic-voice)
-  - [Metaphor as Polemic](#metaphor-as-polemic)
-  - [Sandy PaRDeS](#sandy-pardes)
-  - [Tropologies](#tropologies)
-  - [Water Water The Fourfold Verter](#water-water-the-fourfold-verter)
-  - [Radical Empiricism](#radical-empiricism)
-  - [시](#시)
-  - [Metaphor as Childbirth](#metaphor-as-childbirth)
-  - [Pregnant Tropes](#pregnant-tropes)
+    - [Prophetic Voice](#prophetic-voice)
+    - [Frenemy Logic](#frenemy-logic)
+    - [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
+
+  - [Metaphorics](#metaphorics)
+    - [Metaphor as Polemic](#metaphor-as-polemic)
+    - [Sandy PaRDeS](#sandy-pardes)
+    - [Tropologies](#tropologies)
+    - [Water Water The Fourfold Verter](#water-water-the-fourfold-verter)
+    - [Radical Empiricism](#radical-empiricism)
+    - [시](#시)
+    - [Metaphor as Childbirth](#metaphor-as-childbirth)
+    - [Pregnant Tropes](#pregnant-tropes)
+    
   - [Eternal Recurrence of the Other](#eternal-recurrence-of-the-other)
-- [Exceptional Examples](#exceptional-examples)
-- [End notes](#end-notes)
-- [FOR AL LINGIS](#for-al-lingis)
+  
+  - [Exceptional Examples](#exceptional-examples)
 
-capitalism saving capitalism from capitalism
+  - [End notes](#end-notes)
+  
+- [FOR AL LINGIS](#for-al-lingis)
 
 ## The Dancers
 [Table of Contents](#table-of-contents)
@@ -950,6 +957,10 @@ Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plast
 Ibid, 22-3
 Nietzsche's "mocking gaze", Marx's alienation: 
 > The moral consciousness can sustain the mocking gaze of the political man only if the certitude of peace dominates the evidence of war. Such a certitude is not obtained by a simple play of antitheses. The peace of empires issued from war rests on war. It does not restore to the alienated beings their lost identity. For that a primordial and original relation with being is needed.
+
+> capitalism saving capitalism from capitalism (ruth wilson gilmore)
+
+
 
 ### 8
 Emmanuel Levinas, Otherwise than Being, translated by Alphonso Lingis (Martinus Nijoff: 1981), 8.
