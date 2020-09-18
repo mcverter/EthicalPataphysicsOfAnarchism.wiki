@@ -1,4 +1,6 @@
-# Chapter Two: Violence and Metaphorics
+# violence and Metaphorics
+
+## Table of Contents
   - [The Dancers](#the-dancers)
   - [Profane Existence](#profane-existence)
   - [Frenemy Logic](#frenemy-logic)
@@ -20,6 +22,7 @@
 capitalism saving capitalism from capitalism
 
 ## The Dancers
+[Table of Contents](#table-of-contents)
 
 You're in the first paragraph!
 
@@ -36,6 +39,7 @@ Sing, sing this eulogy together:
 
 
 ## Profane Existence
+[Table of Contents](#table-of-contents)
 
 /*----------*/
 /* PROFANE */
@@ -98,11 +102,14 @@ Unlike traditional Judaism, which provides a set of detailed guidelines called "
 > And yet this extreme fragility lies also at the limit of an existence “without ceremonies,” “without circumlocutions,” a “non-signifying” and raw density, an exorbitant ultramateriality. These superlatives, better than metaphors, denote a sort of paroxysm of materiality. Ultramateriality does not designate a simple absence of the human in the piles of rocks and sands of a lunar landscape, nor the materiality that outdoes itself, gaping under its rent forms, in ruins and wounds; it designates the exhibitionist nudity of an exorbitant presence coming as though from farther than the frankness of the face, already profaning and wholly profaned, as if it had forced the interdiction of a secret. The essentially hidden throws itself toward the light, without becoming signi­fication. Not nothingness—but what is not yet. This unreality at the . . l’Aim£ qui est Aim£e. ” threshold of the real does not offer itself as a possible to be grasped; the dandestinity does not describe a gnoseological accident that occurs to a being. “Being not yet” is not a this or a that; dandestinity exhausts the essence of this non-essence. In the effrontery of its production this clan- destinity avows a nocturnal life not equivalent to a diurnal life simply deprived of light; it is not equivalent to the simple inwardness of a solitary and inward life which would seek expression in order to over­come its repression. It refers to the modesty it has profaned without overcoming. The secret appears without appearing, not because it would appear half-way, or with reservations, or in confusion. The simultaneity of the clandestine and the exposed precisely defines profanation. It appears in equivocation. But it is profanation that permits equivocation —essentially erotic—and not the reverse. Modesty, insurmountable in love, constitutes its pathos. Immodesty, always dared in the presentation of wanton nudity, is not something added to an antecedent neutral perception, such as that of the doctor who examines the nudity of the patient. The mode in which erotic nudity is produced (is presented and is) delineates the original phenomena of immodesty and profanation. The moral perspectives they open are situated already in the singular dimension opened by this exorbitant exhibitionism, which is a produc­tion of being. Let us in passing note that this depth in the subterranean dimension of the tender prevents it from being identified with the graceful, which it nevertheless resembles. The simultaneity or the equivocation of this fragility and this weight of non-signifyingness [non-significance], heavier than the weight of the formless real, we shall term femininity. The movement of the lover before this frailty of femininity, neither pure compassion nor impassiveness, indulges in compassion,* is absorbed in the complacence of the caress. The caress, like contact, is sensibility. But the caress transcends the sensible. It is not that it would feel beyond the felt, further than the senses, that it would seize upon a sublime food while maintaining, within its relation with this ultimate felt, an intention of hunger that goes unto the food promised, and given to, and deepening this hunger, as though the caress would be fed by its own hunger. The caress consists in seizing upon nothing, in soliciting what ceaselessly escapes its form toward a future never future enough, in soliciting what slips away as though it . . te complatt dans la compassion . . .” were not yet. It searches, it forages. It is not an intentionality of disclosure but of search: a movement unto the invisible. In a certain sense it expresses love, but suffers from an inability to tell it. It is hungry for this very expression, in an unremitting increase of hunger. It thus goes further than to its term, it aims beyond an existent however future, which, precisely as an existent, knocks already at the gates of being. The desire that animates it is reborn in its satisfaction, fed somehow by what is not yet, bringing us back to the virginity, forever inviolate, of the feminine. It is not that the caress would seek to dominate a hostile freedom, to make of it its object or extort from it a consent. Beyond the consent or the resistance of a freedom the caress seeks what is not yet, a “less than nothing,” closed and dormant beyond the future, consequently dormant quite otherwise than the possible, which would be open to anticipation. The profanation which insinuates itself in caressing responds adequately to the originality of this dimen­sion of absence—an absence other than the void of an abstract nothing­ness, an absence referring to being, but referring to it in its own way, as though the “absences” of the future were not all future on the same level and uniformedly. Anticipation grasps possibles; what the caress seeks is not situated in a perspective and in the light of the graspable. The carnal, the tender par excellence correlative of the caress, the beloved, is to be identified neither with the body-thing of the physiologist, nor with the lived body [corps propre] of the “I can,” nor with the body- expression, attendance at its own manifestation, or face. In the caress, a relation yet, in one aspect, sensible, the body already denudes itself of its very form, offering itself as erotic nudity. In the carnal given to tenderness, the body quits the status of an existent.
 
 ## Frenemy Logic
+[Table of Contents](#table-of-contents)
+
 Carl Schmitt understands duality as the friend/enemy distinciton, and uses this to found the logic of war, the logic of the authoritarian State.
 
 Instead of accepting this, let us consider these opponets
 
 ## Soki nalobi bokokanga ngai ndoki
+[Table of Contents](#table-of-contents)
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them.  For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia.  Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
@@ -153,11 +160,12 @@ This moment is the emergence of the thought of Being itself, the very movement o
 
 
 ## Prophetic Voice
-
+[Table of Contents](#table-of-contents)
 * Voice of social justice
 * 
 
 ## Metaphor as Polemic
+[Table of Contents](#table-of-contents)
 
 Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor  [Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor] 
 
@@ -186,6 +194,7 @@ THIS IS A METAPHOR
 
 
 ## Sandy PaRDeS 
+[Table of Contents](#table-of-contents)
 
 The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.
 
@@ -239,6 +248,7 @@ hen Torah exposes her-self fully to her lover, he comes to realize that the secr
 
 
 ## Tropologies 
+[Table of Contents](#table-of-contents)
 
 Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work.  Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  Derrida slyly indicates this problem when he explains that “everything which Levinas designates as ‘formal logic’ is contested in its root.  This root would not only be the root of our language, but the root of all western philosophy” (WD 91).
 
@@ -254,6 +264,7 @@ In addition to these morphological considerations, we must attend to the semanti
 Now that we have proposed an immanent hermeneutical strategy, we are bold enough to ask the broader interpretive question:  what are Levinas’s books about?  What storyline runs through his work? When we pay close attention to the etymological and the semantic networks immanent to his sentences, we notice that the same motifs crop up again and again under new transformations.[9]  Derrida gives us an insight into how metaphors develop through Levinas’s work: “Totality and Infinity … proceeds with the infinite insistence of waves on a beach:  return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting.  Despite the fact that Totality and Infinity is broken up into a certain number of sections, chapters and subsections; and that Otherwise than Being was published 12 years after Totality and Infinity; and that Levinas’s religious work must be distinguished from his philosophical writings, I would argue that Levinas discusses one and only one thing again and again: I confront you; or, put dialogically, I converse with the Other; you say some thing to me and I listen, and then I say some thing to you and you listen. 
 
 ## Water Water The Fourfold Verter
+[Table of Contents](#table-of-contents)
 
 Hegel Fourfold:
 9. Self-consciousness is faced by another self-consciousness; it has come out of itself. This has a twofold significance: first, it has lost itself, for it finds itself as an other being; secondly, in doing so it has superseded the other, for it does not see the other as an essential being, but in the other sees its own self.
@@ -281,6 +292,7 @@ As Hegel indicated and Levinas reiterated, the Self can only see itself from the
 
 
 ## Radical Empiricism
+[Table of Contents](#table-of-contents)
 
 Look at etymological roots
 
@@ -290,7 +302,9 @@ After Derrida's close reading of the metaphors Levinas uses in his first book, L
 The semantics of these metaphors are mapped directly to etymological wordplay. For example the Indo-European etymological root "STA", to stand or set in place, has played a fundamental role in philosophy, rooting fundamental concepts such as "substance" and "existence" as well as "VorSTEllung" and specialized Hedgerows terminology such as "GeSTEll". Levinas employs these etymological roots in a deliberate manner, describing the Self in its material concreteness as a "hypostasis" but shifting towards "destitution" when describing the Other's materiality (NB: After inspecting the original, I see that "destitution" is the translator's rendering of "miser", so I will have to rework this example); in his later work Levinas refers to this same moment as a "substitution". It would be worthwhile to index within the work of Levinas (1) The etymological roots; (2) The morphological transformation of these roots; (3) The correspondence between semantic groupings (egg: metaphors of the family) and etymological roots; (4) the coordination of various constellations of terms. Most obviously Levinas arrays terms "amphibological" in the sense that each term is paired with its opposite, such that the Other is described both in terms of its Height and its Destitution. Beyond this, terms seem to be coordinated in specific ways that should be indexed. (5) I am currently developing a software project to map some of these interrelations. I could actually use some help with the envisioning of it. (https://github.com/mcverter/EthicalPataphysicsOfAnarchism/tree/master/RadicalEmpiricism)
 
 See [Exceptional Examples](#exceptional-examples) below
+
 ## 시
+[Table of Contents](#table-of-contents)
 
 According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet.
 "Levinas’s literary endeavors to write novels and poems 5 began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.6 Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
@@ -316,6 +330,7 @@ Exception 'pataphysical
 
 
 ## Metaphor as Childbirth
+[Table of Contents](#table-of-contents)
 
 Analytic / Neurolinguistic Basis My discussion of metaphor in general will draw on three primary sources: Derrida's White Mythology: Metaphor in the Text of Philosophy, Lakoff and Johnson's "Metaphors we Live By", and one of the essays by Elisabeth Camp. This work will ground in general what a metaphorical analysis is and why it is a legitimate subject for philosophical and political inquiry.
 
@@ -349,6 +364,7 @@ Violence and Metaphysics
 
 
 ## Pregnant Tropes
+[Table of Contents](#table-of-contents)
 
 recurrence of thinking -- eg remorse in RPH, rethinking of metaphorics of eating
 
@@ -357,6 +373,7 @@ For example he states "Or do the being encumbered with oneself and the suffering
 
 
 ## Eternal Recurrence of the Other
+[Table of Contents](#table-of-contents)
 
 New Self is Nietzsche
 
@@ -366,8 +383,8 @@ The history of philosophy, during some flashes, has known this subjectivity that
 
 
 
-# Exceptional Examples
-
+## Exceptional Examples
+[Table of Contents](#table-of-contents)
 
 
 *genə-, also *gen-, Proto-Indo-European root meaning "give birth, beget," with derivatives referring to procreation and familial and tribal groups.
@@ -737,28 +754,29 @@ alternation, amen, antinomy, apprehension (AE 95, OB 75), {GE}
 
 
 
-# End notes
+## End notes
+[Table of Contents](#table-of-contents)
 
-# 0
+### 0
 Levinas's first translator Alphonso Lingis is of course the first example of such a trickster, of such a great lover of performance and of jokes, of ethical masquerades.  Every single Levinas scholar I have ever met has embodied such a performance, a self-parody of their serious self, some like Brian Bergen-Aurand regaling us with jokes, and some like Sol Neely calling out as Trickster.
 
-# 1
+### 1
 Simon Critchley "Five Problems in Levinas" p 176.
 
 As someone who has gone drinking with Professor Critchley, a man with many friends, I must aver that he really does know how to party.
 
-# 2
+### 2
 "Gentleman" Joe Strummer, "Straight to Hell", Clash, Combat Rock 1980
 
 
-# 3
+### 3
 Derrida refers to this martial language, questioning the very *polemic* nature of Levinas's criticism of Hegel, accusing him of complicity, "Levinas is very close to Hegel, much closer than he admits, and at the very moment when he is apparently opposed to Hegel in the most radical fashion", calling it "a complicity—between Hegelianism and classical anti-Hegelianism".  The war against Hegel never works, because the friend/enemy distinciton is always sublated, thus the opposiiton never gets resolved.
 
 Jacques Derrida "Violence and Metaphysics", 144-6. In _Writing and Difference_ (New York: Routledge, 2005).  
 > It will be said that Levinas stands opposed to precisely this kind of philosophical discourse. But in this combat, he already has given up the best weapon: disdain of discourse. In effect, when confronted by the classical difficulties of language we are referring to, Levinas cannot provide himself with the classical resources against them. At arms with the problems which were equally the problems of negative theology and of Bergsonism, he does not give himself the right to speak, as they did, in a language resigned to its own failure. Negative theology was spoken in a speech that knew itself failed and finite, inferior to logos as God’s understanding.  Above all, negative theology never undertook a Discourse with God in the face to face, and breath to breath, of two free speeches; and this despite the humility and the haughtiness of breaking off, or undertaking, the exchange. Analogously, Bergson had the right to announce the intuition of duration, and to denounce intellectual spatialization, within a language given over to space. It was not a question of saving, but of destroying discourse within “metaphysics,” the science which allegedly does without symbols” (Bergson). Antagonistic metaphors were multiplied systematically in this autodestruction of language which advocated silent metaphysical intuition. Language being defined as a historical residue, there was no contradiction in utilizing it, for better or for worse, in order to denounce its own betrayal, and then to abandon it to its own insufficiency as rhetorical refuse, speech lost to metaphysics. Like negative theology, a philosophy of intuitive communion gave itself the right (correctly or incorrectly, another problem) to travel through philosophical discourse as through a foreign medium. But what happens when this right is no longer given, when the possibility of metaphysics is the possibility of speech? When metaphysical responsibility is responsibility for language, because “thought consists of speaking” (TI), and metaphysics is a language with God? How to think the other, if the other can be spoken only as exteriority and through exteriority, that is, nonalterity? And if the speech which must inaugurate and maintain absolute separation is by its essence rooted in space, which cannot conceive separation and absolute alterity? If, as Levinas says, only discourse (and not intuitive contact) is righteous, and if, moreover, all discourse essentially retains within it space and the Same—does this not mean that discourse is originally violent? And that the philosophical logos, the only one in which peace may be declared, is inhabited by war? The distinction between discourse and violence42 always will be an inaccessible horizon. Nonviolence would be the telos, and not the essence of discourse. Perhaps it will be said that something like discourse has its essence in its telos, and the presence of its present in its future. This certainly is so, but on the condition that its future and its telos be nondiscourse: peace as a certain silence, a certain beyond of speech, a certain possibility, a certain silent horizon of speech. And telos has always had the form of presence, be it a future presence. There is war only after the opening of discourse, and war dies out only at the end of discourse. Peace, like silence, is the strange vocation of a language called outside itself by itself. But since finite silence is also the medium of violence, language can only indefinitely tend toward justice by acknowledging and practicing the violence within it. Violence against violence. Economy of violence. An economy irreducible to what Levinas envisions in the word. If light is the element of violence, one must combat light with a certain other light, in order to avoid the worst violence, the violence of the night which precedes or represses discourse. This vigilance is a violence chosen as the least violence by a philosophy which takes history, that is, finitude, seriously; a philosophy aware of itself as historical in each of its aspects (in a sense which tolerates neither finite totality, nor positive infinity), and aware of itself, as Levinas says in another sense, as economy. But again, an economy which in being history, can be at home neither in the finite totality which Levinas calls the Same nor in the positive presence of the Infinite. Speech is doubtless the first defeat of violence, but paradoxically, violence did not exist before the possibility of speech. The philosopher (man) must speak and write within this war of light, a war in which he always already knows himself to be engaged; a war which he knows is inescapable, except by denying discourse, that is, by risking the worst violence. This is why this avowal of the war within discourse, an avowal which is not yet peace, signifies the opposite of bellicosity; the bellicosity—and who has shown this better than Hegel?—whose best accomplice within history is irenics. Within history which the philosopher cannot escape, because it is not history in the sense given to it by Levinas (totality), but is the history of the departures from totality, history as the very movement of transcendence, of the excess over the totality without which no totality would appear as such. History is not the totality transcended by eschatology, metaphysics, or speech. It is transcendence itself. If speech is a movement of metaphysical transcendence, it is history, and not beyond history. It is difficult to think the origin of history in a perfectly finite totality (the Same), as well as, moreover, in a perfectly positive infinity. If, in this sense, the movement of metaphysical transcendence is history, it is still violent, for—and this is the legitimate truism from which Levinas always draws inspiration—history is violence. Metaphysics is economy: violence against violence, light against light: philosophy (in general). About which it can be said, by transposing Claudel’s intention, that everything in it “is painted on light as if with condensed light, like the air which becomes frost.” This becoming is war. This polemic is language itself. Its inscription.
 
 
-#31
+### 31
 https://www.facebook.com/francotpokjazz/posts/tailleur-mokolo-tongatailor-the-needle-is-the-boss-what-matters-is-the-needlepo-/1022192621290826/
 Tailleur - Mokolo Tonga
 (Tailor - The Needle is the boss
@@ -872,22 +890,22 @@ Ozongeli mayi ya moto, mama
 Frigo na yo tango nyonso bapanne
 (Your refrigerator will be constantly out of function)
 
-# 32
+### 32
  Dr. Kazadi wa Mukuna  and Lubangi Muniania Afropop Worldwide Hidden Meanings in Congo Music
  https://afropop.org/articles/feature-hidden-meanings-in-congo-music
 
-# 33
+### 33
 Arthur Rimbaud, Mauvais Sang.  https://fr.wikisource.org/wiki/Une_saison_en_enfer/Mauvais_sang
 Oui, j’ai les yeux fermés à votre lumière. Je suis une bête, un nègre. Mais je puis être sauvé. Vous êtes de faux nègres, vous maniaques, féroces, avares. Marchand, tu es nègre ; magistrat, tu es nègre ; général, tu es nègre ; empereur, vieille démangeaison, tu es nègre : tu as bu d’une liqueur non taxée, de la fabrique de Satan. — Ce peuple est inspiré par la fièvre et le cancer. Infirmes et vieillards sont tellement respectables qu’ils demandent à être bouillis. — Le plus malin est de quitter ce continent, où la folie rôde pour pourvoir d’otages ces misérables. J’entre au vrai royaume des enfants de Cham.
 
-# 4
+### 4
 Emmanuel Levinas, Totality and Infinity, translated by Alphonso Lingis (Duquense University Press: 1969), 21.
 
 Metonym of Nietzsche, of Oedipus and the Sphinx:
 >Everyone will readily agree that it is of the highest importance to know whether we are not duped by morality."
 
 
-# 41
+### 41
 Maurice Blanchot, _The Infinite Conversation_, (Minneapolis: Unversity of Minnesota Press, 1993), 128
  
 Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
@@ -898,7 +916,7 @@ Blanchot, 125-7
 >Andre Neher recalls these stages of Jewish presence (the presence of a nonpresence) in one of his books. First of all, of course, the Jew has the right to the name Jew (I know none more worthy of being claimed); but one must not forget that before being Jewish the Jew was an Israelite, that before being an Israelite he was a Hebrew (today becoming an Israeli), and that to be Jewish is thus to bear without bending the weight and the fullness of all these names. Here I will rapidly take up again Andre Neher’s remarks.2 The Jewish man is the Hebrew when he is the man of origins. The origin is a decision; this is the decision of Abraham, separating himself from what is, and affirming himself as a foreigner in order to answer to a foreign truth. The Hebrew passes from one world (the established Sumerian world) to something that is “not yet a world” and is nonetheless this world here below; a ferryman, the Hebrew Abraham invites us not only to pass from one shore to the other, but also to carry ourselves to wherever there is a passage to be made, maintaining this between-two-shores that is the truth of passage. It must be added that if this memorial of the origin that comes to us from so venerable a past is certainly enveloped in mystery, it has nothing of the mythical about it. Abraham is fully a man; a man who sets off and who, by this first departure, founds the human right to beginning, the only true creation. A beginning that is entrusted and passed on to each of us but that, in extending itself, loses its simplicity. The Hebrew himself will not remain Hebrew. The relation with the Unknown one can know only by way of distance, through migration and march, becomes, with the filing out of Jabbok and in the night of Penuel, enigmatic contact: the struggle about which one knows nothing since what is at stake is the truth of the night, that which is not to be retained when day breaks. Jacob runs headlong into the inaccessible outside whose partner he becomes, struggling not to overcome it, but to receive it in the very night of the word that he firmly stands up to until the moment when it comes to him as benediction. Thus marked, the Hebrew, becoming Israel, becomes the one who is not like the others; election is an alteration. The one who is subject to the brusque interpolation of the Foreign, the one who is responsible for the ambiguous choice that sets him apart, is at the mercy of this strangeness that he risks making into a power, a privilege, a kingdom, and a State. Israel’s solitude—a sacerdotal, a ritual, and also a social solitude—comes not only from the passions of the men who live adjacent to it, but also from this particular relation with itself that placed this extreme, infinite distance, the presence that is other, in its proximity. Thus is born the Jew. The Jew is the man of origins; he who relates to the origin not by dwelling but by distancing himself from it, thus saying that the truth of the beginning is in separation. Israelite, he is in the Kingdom. Jew, he is in Exile, and is as though destined to make of exile a kingdom. Andre Neher says: “How can one be in Exile and inthe Kingdom, at the same time vagabond and established? It is precisely this contradiction that makes the Jewish man a Jew.” (A contradiction that Neher is perhaps too inclined to translate into dialectical terms, whereas it signifies a contrariety for which dialectics is unable to account.)
 > Let us insist now upon a single point. The words exodus, exile—as well as those heard by Abraham, “Leave your country, your kinsmen, your father’s house”-bear a meaning that is not negative. If one must set out on the road and wander, is it because, being excluded from the truth, we are condemned to the exclusion that prohibits all dwelling? Or would not this errancy rather signify a new relation with “truth”? Doesn’t this nomadic movement (wherein is inscribed the idea of division and separation) affirm itself not as the eternal privation of a sojourn, but rather as an authentic manner of residing, of a residence that does not bind us to the determination of place or to settling close to a reality forever and already founded, sure, and permanent? As though the sedentary state were necessarily the aim of every action! As though truth itself were necessarily sedentary!
 
-# 5
+### 5
 Ibid.
 Metonyms of Heraclitus's "fragments", Junger and Heidegger's "mobilization", Nietzsche's "illusion", holocaust:
 >Does not lucidity, the mind’s openness upon the true, consist in catching sight of the permanent possibility of war? The state of war suspends morality; it divests the eternal institutions and obligations of their eternity and rescinds ad interim the unconditional imperatives. In advance its shadow falls over the actions of men. War is not only one of the ordeals — the greatest — of which morality lives; it renders morality derisory. The art of foreseeing war and of winning it by every means — politics — is henceforth enjoined as the very exercise of reason. Politics is opposed to morality, as philosophy to naivete. We do not need obscure fragments of Heraclitus to prove that being reveals itself as war to philosophical thought, that war does not only affect it as the most patent fact, but as the very patency, or the truth, of the real. In war reality rends the words and images that dissimulate it, to obtrude in its nudity and in its harshness. Harsh reality ( this sounds like a pleonasm!), harsh object-lesson, at the very moment of its figuration when the drapings of illusion burn war is produced as the pure experience of pure being. The ontological event that takes form in this black light is a casting into movement of beings hitherto anchored in their identity, a mobilization of absolutes, by an objective order from which there is no escape. The trial by force is the test of the real. But violence does not consist so much in injuring and annihilating persons as in interrupting their continuity, making them play roles in which they no longer recognize themselves, making them betray not only commitments but their own substance, making them carry out actions that will destroy every possibility for action. Not only modern war but every war employs arms that turn against those who wield them. It establishes an order from which no one can keep his distance; nothing henceforth is exterior. War does not manifest exteriority and the other as other; it destroys the identity of the same.
@@ -906,27 +924,27 @@ Metonyms of Heraclitus's "fragments", Junger and Heidegger's "mobilization", Nie
 These metaphorics were already announced in Reflections on the Philosophy of Hitlerism.
 
 
-# 6
+### 6
 Ibid, 21-2
 Hegel's "totality", Aristotle plastic form and matter, Nietzsche's poetic "plastic":  
 >The visage of being that shows itself in war is fixed in the concept of totality, which dominates Western philosophy. Individuals are reduced to being bearers of forces that command them unbeknown to themselves. The meaning of individuals (invisible outside of this totality) is derived from the totality. The unicity of each present is incessantly sacrificed to a future appealed to to bring forth its objective meaning. For the ultimate meaning alone counts; the last act alone changes beings into themselves. They are what they will appear to be in the already plastic forms of the epic.
 
-# 7
+### 7
 Ibid, 22-3
 Nietzsche's "mocking gaze", Marx's alienation: 
 > The moral consciousness can sustain the mocking gaze of the political man only if the certitude of peace dominates the evidence of war. Such a certitude is not obtained by a simple play of antitheses. The peace of empires issued from war rests on war. It does not restore to the alienated beings their lost identity. For that a primordial and original relation with being is needed.
 
-# 8
+### 8
 Emmanuel Levinas, Otherwise than Being, translated by Alphonso Lingis (Martinus Nijoff: 1981), 8.
 > The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice - a type of writing (Derrida), of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language" Otherwise than Being.
 
-# 9
+### 9
 Totality and Infinity, 91-2
 
 The inverse of language is like a laughter that seeks to destroy language, a laughter infinitely reverberated where mystification interlocks in mystification without ever resting on a real speech, without ever commencing. The spectacle of the silent world of facts is bewitched: every phenomenon masks, mystifies ad infinitum, making actuality impossible. It is the situation created by those derisive beings communicating across a labyrinth of innuendos which Shakespeare and Goethe have appear in their scenes of sorcerers where speech is antilanguage and where to respond
 would be to cover oneself with riditule.
 
-# 10
+### 10
 William Shakespeare Macbeth, (4.1.90–92) https://shakespeare.folger.edu/shakespeares-works/macbeth/act-4-scene-1/  
 Be bloody, bold, and resolute. Laugh to scorn
 The power of man, for none of woman born
@@ -934,10 +952,10 @@ Shall harm Macbeth.
 
 "The power of man, for none of woman born / Shall harm Macbeth"
  
-# 11
+### 11
 Levinas, Perverter
 
-# 15
+### 15
 Aristotle. Metaphysics, Book I 983b". Aristotle, Metaphysics. [Perseus Project](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0052%3Abook%3D1%3Asection%3D983b)
 
 > Thales, the founder of this school of philosophy, says the permanent entity is water (which is why he also propounded that the earth floats on water). Presumably he derived this assumption from seeing that the nutriment of everything is moist, and that heat itself is generated from moisture and depends upon it for its existence (and that from which a thing is generated is always its first principle). He derived his assumption from this; and also from the fact that the seeds of everything have a moist nature, whereas water is the first principle of the nature of moist things.
@@ -945,12 +963,12 @@ Aristotle. Metaphysics, Book I 983b". Aristotle, Metaphysics. [Perseus Project](
 
 
 
-# 27
+### 27
 Kant, _Critique of Pure Reason_, ["Antinomies", 384](http://staffweb.hkbu.edu.hk/ppp/cpr/antin.html)
 
 > For in this domain, however it may endeavour to establish its principle of unconditioned unity, and though it indeed does so with great though illusory appearance of success, it soon falls into such contradictions that it is constrained, in this cosmological field, to desist from any such pretensions. 
 
-# 28
+### 28
 Sandor Goodhart, "Back to the Garden", 48-49.  In _The King James Bible across Borders and Centuries_, edited by Angelica Duran. Duquesne University Press, 2014
 
 
@@ -958,15 +976,8 @@ Bibliography
 
 
 # FOR AL LINGIS
-
 ![Alphonso Lingis](al.jpg)
 
 Alphonso Lingis seeing me off at Baltimore Travel Plaza, June 2007
 
-
-
-EXODUS
-
-
-
-EX
+[Table of Contents](#table-of-contents)
