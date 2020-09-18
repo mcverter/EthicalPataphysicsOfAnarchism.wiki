@@ -1,7 +1,6 @@
 # Chapter Two: Violence and Metaphorics
-
-- [Chapter Two: Violence and Metaphorics](#chapter-two-violence-and-metaphorics)
   - [The Dancers](#the-dancers)
+  - [Profane Existence](#profane-existence)
   - [Frenemy Logic](#frenemy-logic)
   - [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
   - [Prophetic Voice](#prophetic-voice)
@@ -36,18 +35,53 @@ Sing, sing this eulogy together:
 > .. They wanna sing all night long
 
 
-# Profane Existence
+## Profane Existence
+
+/*----------*/
+/* PROFANE */
+/*----------*/
+
+PROFANE
+late 14c., from Old French profaner, prophaner (13c.) and directly from Latin profanare "to desecrate, render unholy, violate," from profanus "unholy, not consecrated" (see profane (adj.)). Related: Profaned; profaning.
+
+mid-15c., "un-ecclesiastical, secular," from Old French profane (12c.) and directly from Latin profanus "unholy, not consecrated," according to Barnhart from pro fano "not admitted into the temple (with the initiates)," literally "out in front of the temple," from pro "before" (from PIE root *per- (1) "forward," hence "in front of, before") + fano, ablative of fanum "temple" (from PIE root *dhes-, forming words for religious concepts). Sense of "unholy, polluted" is recorded from c. 1500. Related: Profanely.
+
+
+
+/*----------*/
+/* VIOLENCE */
+/*----------*/
+
+violence
+17e siècle
+DÉFINITIONS
+violer​​​ verbe transitif
+ (COMPLÉMENT : CHOSE)
+ Agir contre, porter atteinte à (ce qu'on doit respecter), faire violence à… Violer les lois, la constitution. ➙ enfreindre, transgresser. Violer un traité.
+ Ouvrir, pénétrer dans (un lieu sacré ou protégé par la loi). Violer une sépulture. ➙ profaner. —  Violer les consciences.
+ Violer qqn, posséder sexuellement (une personne) contre sa volonté. ➙ abuser de.
+ 
+la violence in french means both generic harm and the specific harm of rape.  Susan Brownmiller and Adrienne Rich.
+
+
+
+voleur  The theif, property relations
+e
+DÉFINITIONS
+voleur​​​ , voleuse​​​ nom et adjectif
+ nom
+ Personne qui vole ou a volé le bien d'autrui ; personne qui tire ses ressources de délits de vol. Voleur de grand chemin, qui opérait sur les grandes routes. ➙ brigand, malandrin. Voleur par effraction (➙ cambrioleur), à la tire (➙ pickpocket). Voleurs organisés en bande. ➙ bandit, gangster. —  Un voleur d'enfants. ➙ kidnappeur, ravisseur. —  Jouer au gendarme et au voleur (jeu de poursuite). —  Crier : au voleur !
+ Personne qui détourne à son profit l'argent d'autrui (sans prendre d'objet matériel), ou ne donne pas ce qu'elle doit. ➙ escroc. Ce commerçant est un voleur.
+ adjectif Qui a l'habitude de voler, a tendance à voler.
+
+* VIOLENCE late 13c., "physical force used to inflict injury or damage," from Anglo-French and Old French violence (13c.), from Latin violentia "vehemence, impetuosity," from violentus "vehement, forcible," probably related to violare (see violation). Weakened sense of "improper treatment" is attested from 1590s.
+VIOLATION: c. 1400, from Old French violacion and directly from Latin violationem (nominative violatio) "an injury, irreverence, profanation," from past participle stem of violare "to treat with violence, outrage, dishonor," perhaps an irregular derivative of vis "strength, force, power, energy," from PIE root *weie- "to go after, pursue with vigor or desire" (see gain (v.)).
+*WEIE- : This is from PIE root *weie- "to go after, strive after, pursue vigorously, desire," with noun derivatives indicating "force, power" (related to *wi-ro- "man;" see virile). Cognates include Sanskrit padavi- "track, path, trail," veti- "follows, strives, leads, drives;" Avestan vateiti "follows, hunts;" Greek hiemai "move oneself forward, strive, desire;" Lithuanian vyti "to chase, pursue;" Old Norse veiðr "chase, hunting, fishing;" Old English OE wað "a chase, hunt."
+
+
 
 Unlike traditional Judaism, which provides a set of detailed guidelines called "halakha" that are scrupulously followed by observant Jews and regulate many aspects of life,[4] Frank claimed that "all laws and teachings will fall"[5] and – following antinomianism – asserted that the most important obligation of every person was the transgression of every boundary.[6]
 
-late 14c., from Old French profaner, prophaner (13c.) and directly from Latin profanare "to desecrate, render unholy, violate," from profanus "unholy, not consecrated" (see profane (adj.)). Related: Profaned; profaning.
-
-
-
-violence
-la violence in french means both generic harm and the specific harm of rape.  Susan Brownmiller and Adrienne Rich.
-
-violence also at the root of le viol, theif
 
 
 
