@@ -12,6 +12,7 @@
 8. [Metaphor as Childbirth ](#Metaphor-as-Childbirth)
 9. [Pregnant Tropes ](#Pregnant-Tropes)
 10. [Eternal Recurrence of the Other ](#Eternal-Recurrence-of-the-Other)
+11. [Exceptional Examples](#exceptional-examples)
 
 capitalism saving capitalism from capitalism
 
@@ -21,7 +22,7 @@ You're in the first paragraph!
 
 We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, in their shattering of graven images, in their fracturing of the Lurianic Tiqqun, in their shattering the vessels again in the apostasy of Sabbatai Tzvi and the antinomianism of Jacob Frank, celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat; as  inverters subverters perverters and reverters.
 
-Dancing is not war.  They party hardy even in their opposition -- even in their contradiction, contra-diction, two Saids saying against each other, they never fall into the friend/enemy distinction of war; if anything they become frenemies as they wrestle in the Coliseums of Sophistry, rhyding and writing, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends.
+Dancing is not war.  They party hardy: even in their contradiction, contra-diction, dictating against each other, two Saids saying the polar opposte, they never declare each other as enemies, never discriminate between each other as freind and enemy in war and murder; if anything these fighters become frenemies as they wrestle in the Coliseums of Sophistry, rhyding and writing, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends.
 
 Dancing sometimes is like killing and sometimes is like fucking.  
 
@@ -203,6 +204,7 @@ After Derrida's close reading of the metaphors Levinas uses in his first book, L
 
 The semantics of these metaphors are mapped directly to etymological wordplay. For example the Indo-European etymological root "STA", to stand or set in place, has played a fundamental role in philosophy, rooting fundamental concepts such as "substance" and "existence" as well as "VorSTEllung" and specialized Hedgerows terminology such as "GeSTEll". Levinas employs these etymological roots in a deliberate manner, describing the Self in its material concreteness as a "hypostasis" but shifting towards "destitution" when describing the Other's materiality (NB: After inspecting the original, I see that "destitution" is the translator's rendering of "miser", so I will have to rework this example); in his later work Levinas refers to this same moment as a "substitution". It would be worthwhile to index within the work of Levinas (1) The etymological roots; (2) The morphological transformation of these roots; (3) The correspondence between semantic groupings (egg: metaphors of the family) and etymological roots; (4) the coordination of various constellations of terms. Most obviously Levinas arrays terms "amphibological" in the sense that each term is paired with its opposite, such that the Other is described both in terms of its Height and its Destitution. Beyond this, terms seem to be coordinated in specific ways that should be indexed. (5) I am currently developing a software project to map some of these interrelations. I could actually use some help with the envisioning of it. (https://github.com/mcverter/EthicalPataphysicsOfAnarchism/tree/master/RadicalEmpiricism)
 
+See [Exceptional Examples](#exceptional-examples) below
 ## 시
 
 According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet.
@@ -276,6 +278,52 @@ New Self is Nietzsche
 Birth we encounter Nietzsche, Deleuze, Bergson, Spinoza.  Immanence, flux, empiricism.  Conatus essendi -- a breath (esse), inspiration.   Bergson creative evolution, newness.  vital dynamism of elan vital.
 
 The history of philosophy, during some flashes, has known this subjectivity that, as in an extreme youth, breaks with essence. From Plato’s One without being to Husserl’s pure Ego, transcendent in immanence, it has known the metaphysical extraction from being, even if, betrayed by the said, as by the effect of an oracle, the exception restored to the essence and to fate immediately fell back into the rules and led only to worlds behind the scenes. The Nietzschean man above all was such a moment. For Husserl’s transcendental reduction will a putting between parentheses suffice a type of writing, of committing oneself with the world, which sticks like ink to the hands that push it off? One should have to go all the way to the nihilism of Nietzsche’s poetic writing, reversing irreversible time in vortices, to the laughter which refuses language.
+
+
+
+# Exceptional Examples
+ *ghebh-, Proto-Indo-European root meaning "to give or receive." The basic sense of the root probably is "to hold," which can be either in offering or in taking.
+
+*genə-, also *gen-, Proto-Indo-European root meaning "give birth, beget," with derivatives referring to procreation and familial and tribal groups.
+
+
+
+English: Have 
+French: Avoir
+German: Habe 
+Heidegger: Gibt
+
+
+
+Temporality
+
+* Avoir makes the past: I have done.  J'ai fait.  
+
+Metaphorics/Semantics: 
+* Inside/Outside, 
+* μεταβολή (change)  Metabolism 
+* Eating, 
+* embodiment, 
+* materiality 
+
+Usages
+* OTB:  Incorporation 
+* Both: 
+* Other: Remorse
+
+
+HIGH // LOW
+===========
+* Semantics: Comparative (Superlative)
+* Metaphorics:
+
+ORLITY
+Breathing
+Eating
+Speaking
+Inspiring EXPIRING
+
+Death 
 
 
 # End notes
