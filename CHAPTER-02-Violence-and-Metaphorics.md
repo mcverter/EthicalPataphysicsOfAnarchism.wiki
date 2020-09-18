@@ -3,7 +3,9 @@
 ## Table of Contents
   - [The Dancers](#the-dancers)
   - [Profane Existence](#profane-existence)
-  - [Frenemy Logic](#frenemy-logic)
+    - [Violence](#violence)
+
+- [Frenemy Logic](#frenemy-logic)
   - [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
   - [Prophetic Voice](#prophetic-voice)
   - [Metaphor as Polemic](#metaphor-as-polemic)
@@ -67,6 +69,9 @@ B. − Au fig. Dégrader, avilir quelque chose, ou plus rarement quelqu'un en ma
 Prononc. et Orth.: [pʀ ɔfane], (il) profane [-fan]. Att. ds Ac. dep. 1694. Étymol. et Hist. 1342 prophaner «violer la sainteté des choses sacrées» (Renart le Contrefait, éd. G. Raynaud et H. Lemaître, I, 258); 1538 (Est., s.v. profanus Profaner. Se servir en communs usages des choses consacrees). Empr. au lat. profanare «rendre à l'usage profane (une chose, une personne qui a été auparavant consacrée)» et «souiller». Fréq. abs. littér.: 372. Fréq. rel. littér.: xixes.: a) 910, b) 363; xxes.: a) 501, b) 305.
 DÉR.
 Profanatoire, adj.Qui profane, a le caractère d'une profanation. Irrévérences profanatoires (Lar. 19e-20e). Dans les bas-côtés, debout ou sur les chaises, un public de curieux, amené par la nouveauté du spectacle. Rien de profanatoire dans l'attitude des hommes (Goncourt, Journal, 1871, p.792).Appliquer une telle démarche scientifique à l'étude de Bach, par exemple, ce n'est pas profanatoire, c'est appliquer, avec rigueur, tout l'homme (et pas seulement son intellect: son coeur, ses muscles pensants) à cet objet musical de grande envergure, afin d'y apercevoir, et une musique plus générale, et autre chose de plus général que la musique (Schaeffer, Rech. mus. concr., 1952, p.166).− [pʀ ɔfanatwa:ʀ]. − 1reattest. 1834-35 (Decourchamp, Souvenirs de la marq. de Créquy, t.IV, ch. 4 ds Littré); dér. sav. de profanare, v. profaner, suff. (at)oire*.
+
+
+# Violence
 
 /*----------*/
 /* VIOLENCE */
