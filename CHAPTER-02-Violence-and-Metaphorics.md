@@ -17,7 +17,7 @@ concept as birth
 
   - [Metaphorics](#metaphorics)
     - [Metaphor as Polemic](#metaphor-as-polemic)
-    - [Sandy PaRDeS](#sandy-pardes)
+    - [Sandy Garden](#sandy-garden)
     - [Tropologies](#tropologies)
     - [Water Water The Fourfold Verter](#water-water-the-fourfold-verter)
     - [Radical Empiricism](#radical-empiricism)
@@ -218,19 +218,20 @@ Davidson ignores the constant usage of metaphor in the examples he uses
 THIS IS A METAPHOR
 (3) Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
 
-
-
-## Sandy PaRDeS 
-[Table of Contents](#table-of-contents)
-
 The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.
 
 However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.
-Contradctions [[27](#27)] between thesis and antithesis, contra-diction, opposition between two Saids, can be read as war and speech as violence,
+Contradctions [[27](#27)] between thesis and antithesis, contra-diction, a speaking against each other, opposition between the saying of two Saids.  Can we read this as play between friends?  Why is it sometimes read as  war and speech as violence?
 
-la violence, both murder and rape.  
 
-antinomies are predicated upon a relationship of war, a thesis is contradicted by an antithesis, a contra-diction, is read as being a relationship a speaking agaist each other in order to effectuate a higher tension, but this is a violent one.
+## Sandy Garden 
+[Table of Contents](#table-of-contents)
+
+
+Question of Soil and Enrootedness
+
+
+Sand
 
 
 
