@@ -15,26 +15,7 @@
   - [Pregnant Tropes](#pregnant-tropes)
   - [Eternal Recurrence of the Other](#eternal-recurrence-of-the-other)
 - [Exceptional Examples](#exceptional-examples)
-- [HIGH // LOW](#high--low)
 - [End notes](#end-notes)
-- [0](#0)
-- [1](#1)
-- [2](#2)
-- [3](#3)
-- [32](#32)
-- [33](#33)
-- [4](#4)
-- [41](#41)
-- [5](#5)
-- [6](#6)
-- [7](#7)
-- [8](#8)
-- [9](#9)
-- [10](#10)
-- [11](#11)
-- [15](#15)
-- [27](#27)
-- [28](#28)
 - [FOR AL LINGIS](#for-al-lingis)
 
 capitalism saving capitalism from capitalism
@@ -55,9 +36,29 @@ Sing, sing this eulogy together:
 > .. They wanna sing all night long
 
 
+# Profane Existence
 
 Unlike traditional Judaism, which provides a set of detailed guidelines called "halakha" that are scrupulously followed by observant Jews and regulate many aspects of life,[4] Frank claimed that "all laws and teachings will fall"[5] and – following antinomianism – asserted that the most important obligation of every person was the transgression of every boundary.[6]
 
+late 14c., from Old French profaner, prophaner (13c.) and directly from Latin profanare "to desecrate, render unholy, violate," from profanus "unholy, not consecrated" (see profane (adj.)). Related: Profaned; profaning.
+
+
+
+violence
+la violence in french means both generic harm and the specific harm of rape.  Susan Brownmiller and Adrienne Rich.
+
+violence also at the root of le viol, theif
+
+
+
+And yet this extreme fragility lies also at the limit of an existence “without ceremonies,” “without circumlocutions,” a “non-signifying” and raw density, an exorbitant ultramateriality. These superlatives, better than metaphors, denote a sort of paroxysm of materiality. Ultramateriality does not designate a simple absence of the human in the piles of rocks and sands of a lunar landscape, nor the materiality that outdoes itself, gaping under its rent forms, in ruins and wounds; it designates the exhibitionist nudity of an exorbitant presence coming as though from farther than the frankness of the face, already profaning and wholly profaned, as if it had forced the interdiction of a secret. The essentially hidden throws itself toward the light, without becoming signi­fication. Not nothingness—but what is not yet. This unreality at the
+. . l’Aim£ qui est Aim£e.
+”threshold of the real does not offer itself as a possible to be grasped; the dandestinity does not describe a gnoseological accident that occurs to a being. “Being not yet” is not a this or a that; dandestinity exhausts the essence of this non-essence. In the effrontery of its production this clan- destinity avows a nocturnal life not equivalent to a diurnal life simply deprived of light; it is not equivalent to the simple inwardness of a solitary and inward life which would seek expression in order to over­come its repression. It refers to the modesty it has profaned without overcoming. The secret appears without appearing, not because it would appear half-way, or with reservations, or in confusion. The simultaneity of the clandestine and the exposed precisely defines profanation. It appears in equivocation. But it is profanation that permits equivocation —essentially erotic—and not the reverse. Modesty, insurmountable in love, constitutes its pathos. Immodesty, always dared in the presentation of wanton nudity, is not something added to an antecedent neutral perception, such as that of the doctor who examines the nudity of the patient. The mode in which erotic nudity is produced (is presented and is) delineates the original phenomena of immodesty and profanation. The moral perspectives they open are situated already in the singular dimension opened by this exorbitant exhibitionism, which is a produc­tion of being.
+Let us in passing note that this depth in the subterranean dimension of the tender prevents it from being identified with the graceful, which it nevertheless resembles. The simultaneity or the equivocation of this fragility and this weight of non-signifyingness [non-significance], heavier than the weight of the formless real, we shall term femininity.
+The movement of the lover before this frailty of femininity, neither pure compassion nor impassiveness, indulges in compassion,* is absorbed in the complacence of the caress.
+The caress, like contact, is sensibility. But the caress transcends the sensible. It is not that it would feel beyond the felt, further than the senses, that it would seize upon a sublime food while maintaining, within its relation with this ultimate felt, an intention of hunger that goes unto the food promised, and given to, and deepening this hunger, as though the caress would be fed by its own hunger. The caress consists in seizing upon nothing, in soliciting what ceaselessly escapes its form toward a future never future enough, in soliciting what slips away as though it
+. . te complatt dans la compassion . . .”
+were not yet. It searches, it forages. It is not an intentionality of disclosure but of search: a movement unto the invisible. In a certain sense it expresses love, but suffers from an inability to tell it. It is hungry for this very expression, in an unremitting increase of hunger. It thus goes further than to its term, it aims beyond an existent however future, which, precisely as an existent, knocks already at the gates of being. The desire that animates it is reborn in its satisfaction, fed somehow by what is not yet, bringing us back to the virginity, forever inviolate, of the feminine. It is not that the caress would seek to dominate a hostile freedom, to make of it its object or extort from it a consent. Beyond the consent or the resistance of a freedom the caress seeks what is not yet, a “less than nothing,” closed and dormant beyond the future, consequently dormant quite otherwise than the possible, which would be open to anticipation. The profanation which insinuates itself in caressing responds adequately to the originality of this dimen­sion of absence—an absence other than the void of an abstract nothing­ness, an absence referring to being, but referring to it in its own way, as though the “absences” of the future were not all future on the same level and uniformedly. Anticipation grasps possibles; what the caress seeks is not situated in a perspective and in the light of the graspable. The carnal, the tender par excellence correlative of the caress, the beloved, is to be identified neither with the body-thing of the physiologist, nor with the lived body [corps propre] of the “I can,” nor with the body- expression, attendance at its own manifestation, or face. In the caress, a relation yet, in one aspect, sensible, the body already denudes itself of its very form, offering itself as erotic nudity. In the carnal given to tenderness, the body quits the status of an existent.
 
 ## Frenemy Logic
 Carl Schmitt understands duality as the friend/enemy distinciton, and uses this to found the logic of war, the logic of the authoritarian State.
@@ -382,269 +383,320 @@ Georges Hansel Levinas Concordance (LC)
 
 TII
 
-* Abel (biblical character), 232
-* Absolute, 16-17: separation and, 102-05 Accomplishment notion, 110-14 Affectivity, 117-20 Afternoon of a Faun, 256
-* Alter ego, 13
-* Anarchism, 15-16 Apology, 252
-* Aristophanes, 63,254,292 Aristotle 38,49, 218,275: being and, 301; infinity and, 196-97; ontology of, 112-13; on paternity, 267
-* Association, 100
-* Atheism, 58-60,77-79,88-89 Attention, 98-100 Autre, 24-25, 26
-* Autrui, 24
-Becoming, 275
-Being, 23-24: beyond, 301-02; comprehension of, 47-48; distinguished from existent, 42; exteriority of, 290-91, 296; phenomenon and, 180-83 Being and Nothingness, 11, 13
-* Being and Time, 45,47, 170
-* Bergson, 218,241,263,283 Berkeley, George, 44,52,123 Body, 163-68,229 Boutroux, 162
-* Brunschvicg, Leon, 274-75 Buber, Martin, 68-69, 155
-Cain (biblical character), 232-33 Caress, 257-58 Cartesian. See Descartes Cartesian Meditations, 67
-* Case of Wagner, The, 28
-* Chez soi, 33,36,40 Cogito, 54-55,85-86,92-93,210-12, 295
-Cognition, 42,43 Cohen, Herman, 71
-* Conceptualization, 44-46, 76
-* Conscience, 84,101 Consciousness, 27-28: ethics and,
-199; labor and body, 165-68; patience and, 237-38; truth and justice, 95-96,101 Constitution, 122-27 Contemplation, 221
-* Control, 17
-* Corporeity, 115-17 Cratylus, 60,92 Creation, 104-05, 293-94 Critique, 85
-Critique ofDialetical Reason, The, 11
-* Critique of Pure Reason , 188-89 Cronos, 56
-Darkness, 190-91 Dead time, 56
-* Death, totality and, 56-57 Death, will and, 232-36 De l’essence de !a vfriti, 275
-* Delirium, 49-50 Descartes, 25: cogito of, 92-93, 210-12; on freedom, 84, 86,87; on infinity, 49-50,196, 197; on justice and troth, 90,92,93; on metaphysical and human, 77,80; on sensibility, 135; terminology of, 54,123; on time, 56; on transcendence, 48-49; about will, 87,100,303-04 Desire, 16, 101, 179, 299. definition of, 19; erotic, 256-66; and exteriority, 82; for invisible, 33-35; infinity and, 50, 62, 292; insatiable, 63; metaphysical, 42, 304-05; movement of, 269; vs. need, 117
-* Deucalion, 214
-* De Waelhens, Alphonse, 275
-Die Weltgeschichte istdie Weltericht, 18
-Disclosure, 28
-* Discontent, 179
-Discourse, 39,64-70,195: atheism or will, 53-60; ethics and, 72-77; rhetoric and injustice, 70-72; signification and, 204—09; transcendence of, 254
-* Disrespect, 262-63 Divinity, 78-79 Doubt, 92
-* Drama, 28, 226-27 Droiture, 62
-Durkheim, Emile, 68,272 Dwelling, 153,156,165: substance and, 162
-Economic history, 227-28 Egoism, 38-39,46,59 Eleatic unity, 277
-Element, 131-32: labor and, 156-57; mythical format of, 140-42; sensibility and, 135-40 Enjoyment, 12-13, 63-64,75-76: element and things, 130-34; 1
-* of, 120-21; independence and, 114— 15; living from, 110—14; love of life, 144-47; morrows and, 143­44; nourishment and, 127-30; representation and constitution, 122-27; separation and, 147-51; signification and, 97
-* Epicurean wisdom, 221-22,226 Eros. See Love Erotic desire, 256-66 Eschatology, 22-26 fitants. See Existents, 23
-* Ethics, 29,43,47: discourse and, 72­77; face and, 197-201; subjectivity and pluralism, 220-26; will and reason, 216-19 Etre. See Being Evil genius, 90-92 Existent, 23, 119, 181-82: absolute, 67; Being and, 45-46,52 Experience, 51, 66: absolute, 67
-* Expression, 181-82: image and, 297­98; principle of, 92; reason and face, 201-02; responsibility and, 200-01; works and, 177-80 Exteriority, 262: of being, 290-91, 296; finite and infinite, 292; language and, 294-97,302
-Facade, 192-93
-Face, 25, 66, 131, 142: asymmetry of interpersonal, 215-16; beyond, 251-55,264; disrespect, 262-63; ethics and, 197-201; idea of infinity, 151; image and, 297-98; infinity and, 194—97; language as, 213; nudity of, 74-75; of Other, 50-51; reason and, 201-04; sensibility and, 187-93 Face to face, 13,79-81, 202-03, 206-07, 291
-* Fatum, 226-27 Faust, 272
-Fecundity, 267-69, 282-83, 301, 306-07: notion of, 272-73; transcendence of, 271,274—77 Felix culpa, 284
-Femininity, 257-58: habitation and, 154-56, 158
-* Feuerbach, Ludwig, 68
-* Fidelity, 231-32 Filiality, 278-80 Finite, 132, 292
-* Finition, 136
-* Fragility, 256-57 Fraternity, 278-80 Freedom, 43,73-74,75: abstraction, 223-24; byproduct of life, 165; investiture of, 84-90; investment in, 302-04; political, 241-42; questioned, 82-84; representation and gift, 168-74; separation and, 105; suffering and, 239
-* Freud, Sigmund, 272, 276
-* Furnishings, 131, 161
-Gift, 168-74 Goethe, 92
-Good, 102-03.104,183,293 Goodness, 304-07 Gyges, 61, 90, 170, 173, 222
-Habitation, 152-56 Handshake, 13
-* Happiness, 113-14, 147-48:
-independence and, 115; sufficing itself, 118
-Hegel, G. W. F„ 13,15,18-19,23, 208,272: on freedom, 241; on history, 296; idealism of, 217; on infinity, 196; like to same, 289; metaphysics and transcendence views of, 33,36; on paternity, 267; same negation of, 305; on separation and discourse, 59,70; spirit of, 15; on truth and justice, 87
-* Heidegger, Martin, 11,12,20,23, 28, 272, 294: anonymity and, 236; Befindlichkeit, 242; Being, 15; Da, 138; Dasein, 109,134,170, discourse, 205; disposition in being, 113; on finitude, 196; on freedom, 89; Geworfenheit, 164,303; late philosophy of, 275-76,298-99; metaphysical and human views of, 77; metaphysics of, 45-48; on paternity, 267; on rhetoric and injustice, 67-68; on vision, 188, 189; on will and reason, 218
-* Heraclitus, 21, 59,60 History, 23: economic, 227-28; as final judge, 18-19; inner life and, 246-47; judgment of, 243-45; transcendence and, 52
-* Home, 170-71: possession and, 156-58 Horizon, 44
-* Hors-de-soi, 33
-* Human, 77-79,213-14 Human will. See Will Husserl, Edmund, 12, 20, 28: on atheism or will, 57; on discourse, 67,205; on intentionality, 109,122; metaphysics of, 44-45; on objectivity, 123,210; on representation, 125; on truth and justice, 90-91 1,35-37,57: affectivity and, 117-20; being for other, 304-05; creation and, 293-94; enjoyment by, 120­21; filiality and fraternity of, 278­80; Gyges myth and, 61; happiness and, 63; joy and morrows, 143-44; separation of, 53; -Thou formalism, 68-69,155; truth and, 245-46 I and Thou, 68
-* Idealism, 44,217-18 identity of things, 139-40 Image, expression and, 297-98 Implement, habitation, 152-54 Incessance, 69
-* Independence, 114-15 Individuation, 120, 147
-* Infinite, 292
-* Infinition, 281-82
-Infinity, 19,25,132,199-200; concept of, 26-27; face and, 194-97; idea of, 27,48-52,60-62,79-81; face, 151; face to face, 79-81; and quality of life, 17; and responsibility, 244-45; separation and, 102-04; and time, 281-85; transcendence as, 48-52 Injustice, 70-72 Inner life, 15,246-47 Intellectualism, 64
-* Intelligibility, 82-83,123-24, 127
-* Intentional analysis, 28
-* Intentionality, 27, 109-10, 122-24, 127: without vision, 260
-* Inferiority, 40, 55-57,147-48,150,
-168,179
-Interpellation, 69-70 Interpersonal asymmetry, 215-16 Intersubjectivity, 68
-* Invisibility desire, 33-35 Invisible: desire for, 33-35; truth, 243-44
-Ipseity, 117-20 Isaiah, 267,277
-James, William, 12
-* Jank£I£vitch, 298
-* Je, 57. See also I
-Jouissance, 12-13 Judgment, 240-41: history and, 243-45; objective, 242
-* Justice, 72, 78-79, 241: language and, 100-01; singularity and, 246; truth presupposing, 90-101
-Kant, Immanuel, 65,79,119,125: on infinity, 196; relation category of, 128; on sensibility, 135-36,188, 189
-Kierkegaard, SOren, 305
-* Knowledge, 85-86: object of, 69-70
-Labor, 146, 156-57: and body, 163­65; and consciousness, 165-68; possession and, 158-62 Language, 14-16, 171: attention and, 98-100; discourse and, 59-70, 204-09; and exchange of ideas, 202; exteriority and, 294-97,302; function of, 200-01; justice and, 100-01; metaphysical and human, 73-75; objectivity and, 93-98, 209-12; representation and, 174
-* Laughter, 263
-* “Le Temps et 1’Autre,” 41
-* Levy-Bruhl, Lucien, 276
-* Liebniz, 59,219 Life, 112: love of, 144-47 Light, 191-92 Like to same, 289-90 Lingis, Alphonso, 20
-* “Living from,” 110-14, 129, 153, 165
-* Logische Untersuchungen, 122
-* Louis XIV, 139
-Love, 253: ambiguity of, 254-55; fecundity, 267-69; filiality and fraternity, 278-80; of life, 144—47; phenomenology of eras, 256-66; subjectivity in, 270-73
-Macbeth, 146, 231
-* Man and People, 13
-* Manifestation, 65-66 Marcel, Gabriel, 68
-* Marxism, 146
-Material needs, 117
-* Mediation, 44
-* Memory, 56
-* Mephistopheles, 272
-* Merleau-Ponty, Maurice, 11,19, 205, 207
-Metaphysical: human and, 77-79;
-separation from metaphysician, 55
-* Metaphysical Journal, 68
-* Metaphysics: breach of totality, 35-40; desire for invisible, 33-35; ontology precedence by, 42-48; subjectivity, 300-01 Meubles, 131,161 Monadology, 59
-* Monotheism, 214
-* Morality, 245-46,304 Mortality, 235-36 Movable goods, 131, 157
-* Multiplicity, 220-22, 292
-* Murder, 198,232-33,236
-Need, 114, 145-46: corporeity and, 115-17; definition of, 19; enjoyment and, 115
-* Negativity, 40-41 Neuter, 298-99,304 Nietzsche, 28,203 Noemata, 124
-* Nominalism, 205
-Nourishment, 111, 141: enjoyment and, 127-30
-Objectification, 69-70 Object-implement, 132-33 Objective thinking, 17-18 Objectivity, 64-65, 67-68,76: judgment, 242; language and, 93­98, 209-12 Odyssey, 102,176 Ontology, 42—48, 89, 112-13 Opinion, 22, 25
-* Ortega y Gasset, 13
-* Other absolutely, 37-38; as alter ego, 67; being for, 261-62,304-05; beyond, 251-55; conflicts of, 47; desire for, 33-35; eminent sense
-of, 33; face of, 50-51; face to face with, 79-81; freedom and, 73-74, 303- 04; 
-* Gyges myth and, 61; language and, 14-15; manifestation of, 65-66; metaphysical, 38-40, 86-87; objectivity and language, 93-98; others and, 212-14; phenomenology of, 12-13; religious reach to, 68; representation and, 172-73; revelation of, 73,150—51; shame and conscience, 84
-Pardon of fault, 283
-* Parmenides, 50, 59-60, 65, 103
-* Participation, 61
-* Pascal, 47, 111: diversion, 236
-* Paternity, 267-69,271-72,277, 278-79
-Patience, 238-40 Peace, 304-07 Perfection, 86
-* Phaedo, 48
-Phaedrus, 64,70-71, 114-15 Phenomenology of Perception, 11
-* Phenomenology, 11-12: and being, 180-83; deduction in, 28-29; eras, 256-66; Hegelian, 36-37; mediation for, 44—45 Phenomenology of Mind, 37
-* Phetoric, 70-72
-Plato, 17, 294: desire for invisible, 34; on discourse, 64,73; idea of good, 103, 218, 225-26,293; on need,
-116; and negative pleasures, 136; and reminiscence, 125; and rhetoric, 70-71; on soul, 124-25; Symposium, 254; theory of love, 63; totality breach, 38; and transcen­dence, 49-51; on truth, 92,95; view of soul, 114, 115; vision, 189
-* Pleasure, 149
-* Plotinus, 103
-* Pluralism, 19-20, 121,220-26, 304- 07
-* Poe, Edgar Allen, 235
-* Poesie, pensee, perception, 61
-* Politics, 21-22
-* Possession: home and, 156-58; labor and, 158-62 Presence, 69-70 Profanation, 257-61,265-66 Prometheus, 160
-* Proposition, 96
-* Protagoras, 59
-* Proust, 192
-* Psychism, 54, 56, 59,105 Pushkin, 133,220 Pygmalion, 267,271
-* Quality of life, 17
-* Real, 64—65
-* Reason. 119, 207-08,216-19: face and, 201-04 Recollection, 153-54 Reconciliation, 283-84 Recourse, 278
-* Religion, 80-81, 253
-* Representation, 122-29, 168-74 Republic, 17, 34,201 Revelation, 66-68,73, 77
-* Rosenzweig, Franz, 28
-* Same: conflicts of, 47; like to, 289-90;
-* separation of, 54
-* Sameness, 43
-* Sartre, 11, 12, 13,303 Schell ing, 267
-* Schilling, Kurt, 120
-* Seiendes, 294
-* Sein, 294
-* Sein and Zeit, 11
-* Self-criticism, 83
-* Sensation, 42
-* Sensibility, 135-40: face and, 187-93 Separation, 54-55,80, 180-81,226: absoluteness, 102-05; atheism or will, 53-60; as economy, 175-77; enjoyment and, 147-51; familiarity and, 155-56; intentionality and social relation, 109-10; relation with Other, 251; subjectivity and, 299-300; truth, 60-64 Se tenir, 37
-* Shame, 84
-* Signification, 92, 94-95,206-07: discourse and, 204-09; eros and 260-64; language and, 97
-* Silence, 90-94
-* Singularity: justice and, 246; totality and, 244
-* Sinngebung, 123,227,293, 296-97 Sisyphean labor, 92
-* Smith, Norm Kemp, 211
-* Sociality, 120
-* Social nature, 14-15 Social relation, 109-10 Socrates: concept of mind, 219;
-maieutics of, 171; metaphysics, 43, 44; rhetoric, 71; transcendence, 48
-* Solitude, 119
-* Sorge, 112
-* Space, 191
-* Spectacle, 90-92, 94
-* Speech, 98,182,205-06,296-97 Spinoza, B„ 87, 105,119,217, 275, 301-02
-Spontaneity, 83-84 Stance, 137-38 Stem der Erldsung, 28
-* Stranger, 39
-Subjectivity, eros, 270-73 Subjectivity, 25-27, 220-26, 242-44, 247, 299-300: eros and, 270-73; maintenance of, meaning of, 300-01 Suffering, 238-39 Suicide, 149
-* Symposium, 254, 292
-Teaching, 98-99, 101,171, 180,295 Teste, M., 272
-* Theaetetus, 59
-* Thematization, 46,86,88-90,96-97, 99-100, 119,301-02 Things’ identity, 139-40 Thought, 39-40: act, 27; separation and, 105
-* Thrasymachus, 201
-* Time: adjournment, 224; continuum of, 306-07; infinity of, 281-85; recapture of, 278; and will, 236-40
-Totality, 26: beyond, 22-23; breach of, 35-40, 119; eschatology and, 23­24; and history, 55; opposition to, 28; power and control, 17; singularity and, 244; war and, 24­25; in Western philosophy, 21-22 Touch, 191
-* Transcendence, 305-06: alterity of, 40-42; breach of totality, 35-40; comprehension of, 293-94; desire for invisible, 33-35; face to face, 80; and fecundity, 271,274-77; freedom and, 225; as idea of infinity, 48-52; love and, 254-55 Transcendent, 78: intention, 29
-* Treaty of Versailles, 139
-* Truth: and discourse, 64-70; freedom and, 82-90; justice and, 72, 90­101; Plato’s view of, 73; religion and, 253; separation and, 60-64; will and, 240-47 Tutoiement, 68-69
-Ultima latet, 233-35 Ulysses, 112,225,271
-* Visage. See Face Vision, 188-91, 295-97 Vivre de, 110
-* Voltaire, 241
-* Voluptuosity, 259-61, 264-66,268, 270,276-77 Vous, 75
-* Wahl, Jean, 35, 61
-* War, 21-22, 24,222-23, 225
-* Weltalter, 267
-* Will, 59-60, 216-19: corporeity of, 229-30; death and, 232-36; patience, 236-40; separation from work, 227-29; suffering and, 239; truth and, 240-47 Works, 177-80
-* Yochanan, Rabbi, 201
-* Zeughaftigkeit, 13
+* Abel (biblical character), 232 {TII}
+* Absolute, 16-17: separation and, 102-05 
+* Accomplishment notion, 110-14
+ Affectivity, 117-20
+ Afternoon of a Faun, 256 {TII}
+* Alter ego, 13 {TII}
+* Anarchism, 15-16
+ Apology, 252 {TII}
+* Aristophanes, 63,254,292
+ Aristotle 38,49, 218,275: being and, 301; infinity and, 196-97; ontology of, 112-13; on paternity, 267 {TII}
+* Association, 100 {TII}
+* Atheism, 58-60,77-79,88-89
+ Attention, 98-100
+ Autre, 24-25, 26 {TII}
+* Autrui, 24 {TII}
+Becoming, 275 {TII}
+Being, 23-24: beyond, 301-02; comprehension of, 47-48; distinguished from existent, 42; exteriority of, 290-91, 296; phenomenon and, 180-83 Being and Nothingness, 11, 13 {TII}
+* Being and Time, 45,47, 170 {TII}
+* Bergson, 218,241,263,283
+ Berkeley, George, 44,52,123
+ Body, 163-68,229
+ Boutroux, 162 {TII}
+* Brunschvicg, Leon, 274-75
+ Buber, Martin, 68-69, 155 {TII}
+Cain (biblical character), 232-33
+ Caress, 257-58
+ Cartesian. See Descartes Cartesian Meditations, 67 {TII}
+* Case of Wagner, The, 28 {TII}
+* Chez soi, 33,36,40
+ Cogito, 54-55,85-86,92-93,210-12, 295 {TII}
+Cognition, 42,43
+ Cohen, Herman, 71 {TII}
+* Conceptualization, 44-46, 76 {TII}
+* Conscience, 84,101
+ Consciousness, 27-28: ethics and,199; labor and body, 165-68; patience and, 237-38; truth and justice, 95-96,101 Constitution, 122-27
+ Contemplation, 221 {TII}
+* Control, 17 {TII}
+* Corporeity, 115-17
+ Cratylus, 60,92
+ Creation, 104-05, 293-94
+ Critique, 85 {TII}
+Critique ofDialetical Reason, The, 11 {TII}
+* Critique of Pure Reason , 188-89
+ Cronos, 56 {TII}
+Darkness, 190-91
+ Dead time, 56 {TII}
+* Death, totality and, 56-57
+ Death, will and, 232-36
+ De l’essence de !a vfriti, 275 {TII}
+* Delirium, 49-50
+ Descartes, 25: cogito of, 92-93, 210-12; on freedom, 84, 86,87; on infinity, 49-50,196, 197; on justice and troth, 90,92,93; on metaphysical and human, 77,80; on sensibility, 135; terminology of, 54,123; on time, 56; on transcendence, 48-49; about will, 87,100,303-04 Desire, 16, 101, 179, 299. definition of, 19; erotic, 256-66; and exteriority, 82; for invisible, 33-35; infinity and, 50, 62, 292; insatiable, 63; metaphysical, 42, 304-05; movement of, 269; vs. need, 117 {TII}
+* Deucalion, 214 {TII}
+* De Waelhens, Alphonse, 275 {TII}
+Die Weltgeschichte istdie Weltericht, 18 {TII}
+Disclosure, 28 {TII}
+* Discontent, 179 {TII}
+Discourse, 39,64-70,195: atheism or will, 53-60; ethics and, 72-77; rhetoric and injustice, 70-72; signification and, 204—09; transcendence of, 254 {TII}
+* Disrespect, 262-63
+ Divinity, 78-79
+ Doubt, 92 {TII}
+* Drama, 28, 226-27
+ Droiture, 62 {TII}
+Durkheim, Emile, 68,272
+ Dwelling, 153,156,165: substance and, 162 {TII}
+Economic history, 227-28 
+Egoism, 38-39,46,59
+ Eleatic unity, 277 {TII}
+Element, 131-32: labor and, 156-57; mythical format of, 140-42; sensibility and, 135-40 Enjoyment, 12-13, 63-64,75-76: element and things, 130-34; 1  of, 120-21; independence and, 114— 15; living from, 110—14; love of life, 144-47; morrows and, 143­44; nourishment and, 127-30; representation and constitution, 122-27; separation and, 147-51; signification and, 97 {TII}
+* Epicurean wisdom, 221-22,226
+ Eros. See Love Erotic desire, 256-66
+ Eschatology, 22-26 fitants. See Existents, 23 {TII}
+* Ethics, 29,43,47: discourse and, 72­77; face and, 197-201; subjectivity and pluralism, 220-26; will and reason, 216-19 
+Evil genius, 90-92
+ Existent, 23, 119, 181-82: absolute, 67; Being and, 45-46,52
+ Experience, 51, 66: absolute, 67 {TII}
+* Expression, 181-82: image and, 297­98; principle of, 92; reason and face, 201-02; responsibility and, 200-01; works and, 177-80
+ Exteriority, 262: of being, 290-91, 296; finite and infinite, 292; language and, 294-97,302 {TII}
+Facade, 192-93 {TII}
+Face, 25, 66, 131, 142: asymmetry of interpersonal, 215-16; beyond, 251-55,264; disrespect, 262-63; ethics and, 197-201; idea of infinity, 151; image and, 297-98; infinity and, 194—97; language as, 213; nudity of, 74-75; of Other, 50-51; reason and, 201-04; sensibility and, 187-93 Face to face, 13,79-81, 202-03, 206-07, 291 {TII}
+* Fatum, 226-27
+ Faust, 272 {TII}
+Fecundity, 267-69, 282-83, 301, 306-07: notion of, 272-73; transcendence of, 271,274—77
+ Felix culpa, 284 {TII}
+Femininity, 257-58: habitation and, 154-56, 158 {TII}
+* Feuerbach, Ludwig, 68 {TII}
+* Fidelity, 231-32 Filiality, 278-80 Finite, 132, 292 {TII}
+* Finition, 136 {TII}
+* Fragility, 256-57 Fraternity, 278-80
+ Freedom, 43,73-74,75: abstraction, 223-24; byproduct of life, 165; investiture of, 84-90; investment in, 302-04; political, 241-42; questioned, 82-84; representation and gift, 168-74; separation and, 105; suffering and, 239 {TII}
+* Freud, Sigmund, 272, 276 {TII}
+* Furnishings, 131, 161 {TII}
+Gift, 168-74 Goethe, 92 {TII}
+Good, 102-03.104,183,293 
+Goodness, 304-07
+ Gyges, 61, 90, 170, 173, 222 {TII}
+Habitation, 152-56
+ Handshake, 13 {TII}
+* Happiness, 113-14, 147-48: independence and, 115; sufficing itself, 118 {TII}
+Hegel, G. W. F„ 13,15,18-19,23, 208,272: on freedom, 241; on history, 296; idealism of, 217; on infinity, 196; like to same, 289; metaphysics and transcendence views of, 33,36; on paternity, 267; same negation of, 305; on separation and discourse, 59,70; spirit of, 15; on truth and justice, 87 {TII}
+* Heidegger, Martin, 11,12,20,23, 28, 272, 294: anonymity and, 236; Befindlichkeit, 242; Being, 15; Da, 138; Dasein, 109,134,170, discourse, 205; disposition in being, 113; on finitude, 196; on freedom, 89; Geworfenheit, 164,303; late philosophy of, 275-76,298-99; metaphysical and human views of, 77; metaphysics of, 45-48; on paternity, 267; on rhetoric and injustice, 67-68; on vision, 188, 189; on will and reason, 218 {TII}
+* Heraclitus, 21, 59,60 
+History, 23: economic, 227-28; as final judge, 18-19; inner life and, 246-47; judgment of, 243-45; transcendence and, 52 {TII}
+* Home, 170-71: possession and, 156-58 Horizon, 44 {TII}
+* Hors-de-soi, 33 {TII}
+* Human, 77-79,213-14 Human will. See Will Husserl, Edmund, 12, 20, 28: on atheism or will, 57; on discourse, 67,205; on intentionality, 109,122; metaphysics of, 44-45; on objectivity, 123,210; on representation, 125; on truth and justice, 90-91 1,35-37,57: affectivity and, 117-20; being for other, 304-05; creation and, 293-94; enjoyment by, 120­21; filiality and fraternity of, 278­80; Gyges myth and, 61; happiness and, 63; joy and morrows, 143-44; separation of, 53; -Thou formalism, 68-69,155; truth and, 245-46 I and Thou, 68 {TII}
+* Idealism, 44,217-18 identity of things, 139-40 Image, expression and, 297-98 Implement, habitation, 152-54 Incessance, 69 {TII}
+* Independence, 114-15 Individuation, 120, 147 {TII}
+* Infinite, 292 {TII}
+* Infinition, 281-82 {TII}
+Infinity, 19,25,132,199-200; concept of, 26-27; face and, 194-97; idea of, 27,48-52,60-62,79-81; face, 151; face to face, 79-81; and quality of life, 17; and responsibility, 244-45; separation and, 102-04; and time, 281-85; transcendence as, 48-52 Injustice, 70-72 Inner life, 15,246-47 Intellectualism, 64 {TII}
+* Intelligibility, 82-83,123-24, 127 {TII}
+* Intentional analysis, 28 {TII}
+* Intentionality, 27, 109-10, 122-24, 127: without vision, 260 {TII}
+* Inferiority, 40, 55-57,147-48,150, {TII}
+168,179 {TII}
+Interpellation, 69-70
+ Interpersonal asymmetry, 215-16
+ Intersubjectivity, 68 {TII}
+* Invisibility desire, 33-35 Invisible: desire for, 33-35; truth, 243-44 {TII}
+Ipseity, 117-20 Isaiah, 267,277 {TII}
+James, William, 12 {TII}
+* Jank£I£vitch, 298 {TII}
+* Je, 57. See also I {TII}
+Jouissance, 12-13 Judgment, 240-41: history and, 243-45; objective, 242 {TII}
+* Justice, 72, 78-79, 241: language and, 100-01; singularity and, 246; truth presupposing, 90-101 {TII}
+Kant, Immanuel, 65,79,119,125: on infinity, 196; relation category of, 128; on sensibility, 135-36,188, 189 {TII}
+Kierkegaard, SOren, 305 {TII}
+* Knowledge, 85-86: object of, 69-70 {TII}
+Labor, 146, 156-57: and body, 163­65; and consciousness, 165-68; possession and, 158-62 Language, 14-16, 171: attention and, 98-100; discourse and, 59-70, 204-09; and exchange of ideas, 202; exteriority and, 294-97,302; function of, 200-01; justice and, 100-01; metaphysical and human, 73-75; objectivity and, 93-98, 209-12; representation and, 174 {TII}
+* Laughter, 263 {TII}
+* “Le Temps et 1’Autre,” 41 {TII}
+* Levy-Bruhl, Lucien, 276 {TII}
+* Liebniz, 59,219 Life, 112: love of, 144-47 Light, 191-92 Like to same, 289-90 Lingis, Alphonso, 20 {TII}
+* “Living from,” 110-14, 129, 153, 165 {TII}
+* Logische Untersuchungen, 122 {TII}
+* Louis XIV, 139 {TII}
+Love, 253: ambiguity of, 254-55; fecundity, 267-69; filiality and fraternity, 278-80; of life, 144—47; phenomenology of eras, 256-66; subjectivity in, 270-73 {TII}
+Macbeth, 146, 231 {TII}
+* Man and People, 13 {TII}
+* Manifestation, 65-66 Marcel, Gabriel, 68 {TII}
+* Marxism, 146 {TII}
+Material needs, 117 {TII}
+* Mediation, 44 {TII}
+* Memory, 56 {TII}
+* Mephistopheles, 272 {TII}
+* Merleau-Ponty, Maurice, 11,19, 205, 207 {TII}
+Metaphysical: human and, 77-79; {TII}
+separation from metaphysician, 55 {TII}
+* Metaphysical Journal, 68 {TII}
+* Metaphysics: breach of totality, 35-40; desire for invisible, 33-35; ontology precedence by, 42-48; subjectivity, 300-01
+ Meubles, 131,161
+ Monadology, 59 {TII}
+* Monotheism, 214 {TII}
+* Morality, 245-46,304 Mortality, 235-36 Movable goods, 131, 157 {TII}
+* Multiplicity, 220-22, 292 {TII}
+* Murder, 198,232-33,236 {TII}
+Need, 114, 145-46: corporeity and, 115-17; definition of, 19; enjoyment and, 115 {TII}
+* Negativity, 40-41 Neuter, 298-99,304 Nietzsche, 28,203 Noemata, 124 {TII}
+* Nominalism, 205 {TII}
+Nourishment, 111, 141: enjoyment and, 127-30 {TII}
+Objectification, 69-70
+ Object-implement, 132-33
+ Objective thinking, 17-18
+ Objectivity, 64-65, 67-68,76: judgment, 242; language and, 93­98, 209-12 Odyssey, 102,176 Ontology, 42—48, 89, 112-13 Opinion, 22, 25 {TII}
+* Ortega y Gasset, 13 {TII}
+* Other absolutely, 37-38; as alter ego, 67; being for, 261-62,304-05; beyond, 251-55; conflicts of, 47; desire for, 33-35; eminent sense {TII}
+of, 33; face of, 50-51; face to face with, 79-81; freedom and, 73-74, 303- 04;  {TII}
+* Gyges myth and, 61; language and, 14-15; manifestation of, 65-66; metaphysical, 38-40, 86-87; objectivity and language, 93-98; others and, 212-14; phenomenology of, 12-13; religious reach to, 68; representation and, 172-73; revelation of, 73,150—51; shame and conscience, 84 {TII}
+Pardon of fault, 283 {TII}
+* Parmenides, 50, 59-60, 65, 103 {TII}
+* Participation, 61 {TII}
+* Pascal, 47, 111: diversion, 236 {TII}
+* Paternity, 267-69,271-72,277, 278-79 {TII}
+Patience, 238-40 Peace, 304-07 Perfection, 86 {TII}
+* Phaedo, 48 {TII}
+Phaedrus, 64,70-71, 114-15 Phenomenology of Perception, 11 {TII}
+* Phenomenology, 11-12: and being, 180-83; deduction in, 28-29; eras, 256-66; Hegelian, 36-37; mediation for, 44—45 Phenomenology of Mind, 37 {TII}
+* Phetoric, 70-72 {TII}
+Plato, 17, 294: desire for invisible, 34; on discourse, 64,73; idea of good, 103, 218, 225-26,293; on need, 116; and negative pleasures, 136; and reminiscence, 125; and rhetoric, 70-71; on soul, 124-25; Symposium, 254; theory of love, 63; totality breach, 38; and transcen­dence, 49-51; on truth, 92,95; view of soul, 114, 115; vision, 189 {TII}
+* Pleasure, 149 {TII}
+* Plotinus, 103 {TII}
+* Pluralism, 19-20, 121,220-26, 304- 07 {TII}
+* Poe, Edgar Allen, 235 {TII}
+* Poesie, pensee, perception, 61 {TII}
+* Politics, 21-22 {TII}
+* Possession: home and, 156-58; labor and, 158-62 
+Presence, 69-70
+ Profanation, 257-61,265-66
+ Prometheus, 160 {TII}
+* Proposition, 96 {TII}
+* Protagoras, 59 {TII}
+* Proust, 192 {TII}
+* Psychism, 54, 56, 59,105 Pushkin, 133,220 Pygmalion, 267,271 {TII}
+* Quality of life, 17 {TII}
+* Real, 64—65 {TII}
+* Reason. 119, 207-08,216-19: face and, 201-04 Recollection, 153-54 Reconciliation, 283-84 Recourse, 278 {TII}
+* Religion, 80-81, 253 {TII}
+* Representation, 122-29, 168-74 Republic, 17, 34,201 Revelation, 66-68,73, 77 {TII}
+* Rosenzweig, Franz, 28 {TII}
+* Same: conflicts of, 47; like to, 289-90; {TII}
+* separation of, 54 {TII}
+* Sameness, 43 {TII}
+* Sartre, 11, 12, 13,303 Schell ing, 267 {TII}
+* Schilling, Kurt, 120 {TII}
+* Seiendes, 294 {TII}
+* Sein, 294 {TII}
+* Sein and Zeit, 11 {TII}
+* Self-criticism, 83 {TII}
+* Sensation, 42 {TII}
+* Sensibility, 135-40: face and, 187-93
+ Separation, 54-55,80, 180-81,226: absoluteness, 102-05; atheism or will, 53-60; as economy, 175-77; enjoyment and, 147-51; familiarity and, 155-56; intentionality and social relation, 109-10; relation with Other, 251; subjectivity and, 299-300; truth, 60-64 Se tenir, 37 {TII}
+* Shame, 84 {TII}
+* Signification, 92, 94-95,206-07: discourse and, 204-09; eros and 260-64; language and, 97 {TII}
+* Silence, 90-94 {TII}
+* Singularity: justice and, 246; totality and, 244 {TII}
+* Sinngebung, 123,227,293, 296-97 Sisyphean labor, 92 {TII}
+* Smith, Norm Kemp, 211 {TII}
+* Sociality, 120 {TII}
+* Social nature, 14-15 Social relation, 109-10 Socrates: concept of mind, 219; {TII}
+maieutics of, 171; metaphysics, 43, 44; rhetoric, 71; transcendence, 48 {TII}
+* Solitude, 119 {TII}
+* Sorge, 112 {TII}
+* Space, 191 {TII}
+* Spectacle, 90-92, 94 {TII}
+* Speech, 98,182,205-06,296-97 Spinoza, B„ 87, 105,119,217, 275, 301-02 {TII}
+Spontaneity, 83-84 Stance, 137-38 Stem der Erldsung, 28 {TII}
+* Stranger, 39 {TII}
+Subjectivity, eros, 270-73 Subjectivity, 25-27, 220-26, 242-44, 247, 299-300: eros and, 270-73; maintenance of, meaning of, 300-01 Suffering, 238-39 Suicide, 149 {TII}
+* Symposium, 254, 292 {TII}
+Teaching, 98-99, 101,171, 180,295 Teste, M., 272 {TII}
+* Theaetetus, 59 {TII}
+* Thematization, 46,86,88-90,96-97, 99-100, 119,301-02 Things’ identity, 139-40 Thought, 39-40: act, 27; separation and, 105 {TII}
+* Thrasymachus, 201 {TII}
+* Time: adjournment, 224; continuum of, 306-07; infinity of, 281-85; recapture of, 278; and will, 236-40 {TII}
+Totality, 26: beyond, 22-23; breach of, 35-40, 119; eschatology and, 23­24; and history, 55; opposition to, 28; power and control, 17; singularity and, 244; war and, 24­25; in Western philosophy, 21-22 Touch, 191 {TII}
+* Transcendence, 305-06: alterity of, 40-42; breach of totality, 35-40; comprehension of, 293-94; desire for invisible, 33-35; face to face, 80; and fecundity, 271,274-77; freedom and, 225; as idea of infinity, 48-52; love and, 254-55 Transcendent, 78: intention, 29 {TII}
+* Treaty of Versailles, 139 {TII}
+* Truth: and discourse, 64-70; freedom and, 82-90; justice and, 72, 90­101; Plato’s view of, 73; religion and, 253; separation and, 60-64; will and, 240-47 Tutoiement, 68-69 {TII}
+Ultima latet, 233-35 Ulysses, 112,225,271 {TII}
+* Visage. See Face Vision, 188-91, 295-97 Vivre de, 110 {TII}
+* Voltaire, 241 {TII}
+* Voluptuosity, 259-61, 264-66,268, 270,276-77 Vous, 75 {TII}
+* Wahl, Jean, 35, 61 {TII}
+* War, 21-22, 24,222-23, 225 {TII}
+* Weltalter, 267 {TII}
+* Will, 59-60, 216-19: corporeity of, 229-30; death and, 232-36; patience, 236-40; separation from work, 227-29; suffering and, 239; truth and, 240-47 Works, 177-80 {TII}
+* Yochanan, Rabbi, 201 {TII}
+* Zeughaftigkeit, 13 {TII}
 
 
 John Llewelyn
 AN ALEPHBET OF TROPES 
-accomplished (AE 62, OB 48, HS 30, 36, OS 16, 22),
-*  accusation (AE 140, 157n., OB 110, 197n.),
-*  address (DL 21, DF 7),
-*  affection (HS 68, OS 47),
-*  alteration, 
-alternation, amen, antinomy, apprehension (AE 95, OB 75),
-*  approach, assumption (AE 11 In., OB 192n.),
-*  autonomy (AE 189, OB 148),
-*  beholden/ beheld, communication (TEI 75, TI 101, AE 62, 152, 203, OB 48, 119, 160),
-*  conscience (‘conscience’ and ‘consciousness’, AE 189, OB 148, DL 23, 33, DF 9, 17, EN 19),
-*  corporeity (AE 97, 139, OB 77, 109),
-*  creation (TEI 269-70, TI 2934, AE 133, 144-5, OB 105, 113-14),
-*  critique (AE 25, 116-17, OB 20, 91-2),
-*  deduction (AE 107n., OB 192n.),
-*  Desire/desire (TEI 3, TI 33, AE 195ff., OB 153ff.),
-*  diachrony (AE 54, OB 42),
-*  douleur (AE 70-1, OB 54-5),
-*  emphasis, exegesis, experience (TEI 81, 170, TI 109, 196, EDE 177, CPP 59),
-*  exposition (AE 139, OB 109),
-*  expression (EN 20),
-*  exteriority (TEI 78, 266, 270, TI 105, 290, 294, AE 187, OB 147),
-*  face (TEI 22-3, 52-3, TI 51-2, 79-81, AE 112ff., OB 88ff.),
-*  genealogy (AE 108n., 223, OB 111, 192n.),
-*  God (EN 34),
-*  hearing, history (TEI 219-21, TI 242, AE 22, 113, OB 18, 89, ADV 20, 37, BTV 6, 21),
-*  humanity, hypostasis (AE 56, OB 44),
-*  implication (AE 173, OB 136),
-*  intelligibility (AE 87, OB 69),
-*  investiture (AE 63, 73, 127, 139, OB 49, 57, 100, 109),
-*  justice (AE 84n., 90, OB 71, 191n.),
-*  kerygma, kinship (HS 12, 23, 61, OS 3, 10, 40-1),
-*  liturgy (TEI 23, 177, 272, TI 52,202, 295),
-*  master, maybe, metaphysics (TEI 12ff., TI, 42ff., AE 131, OB 103),
-*  moi/Moi (AE 152, (95 119),
-*  nonsense (AE 208-9, OB 163),
-*  optics (TEI XVII, XXI, 51, 149, TI 23, 29, 78, 174, DL 33, 352, DF 17, 275, QLT 104, NTR 47),
-*  ostension (AE 54, OB 42),
-*  passion (AE 64, OB 50),
-*  passive (AE 146, OB 115),
-*  persecution (AE 95, 130, 142-3, OB 75, 102, 111-12),
-*  philosophy (EN 252),
-*  position, possession (DL 23, DF 9),
-*  production, prophecy (EN 124, CPP 171, TRI 63),
-*  psychosis (AE 180, OB 142),
-*  rationality (AE 203, 211, OB 160,166),
-*  recurrence (AE 130ff., OB 102ff.),
-*  reduction (AE 56, OB 45),
-*  regard (AE 91, 94, 116, 118, 147, 151, OB 72, 75, 92, 93, 116, 118, DL 24, DF 10, EN 172),
-*  relation (TEI 155, 271, TI 180, 295),
-*  responsibility (AE 61, OB 47, ADV 87),
-*  revelation (HS 30, OS 16),
-*  secret (AE 187, OB 147, EEI 89, El 80-1),
-*  senescence (AE 66-7, OB 51-2),
-*  sense, sensibility (AE 89, 161, OB 71, 125),
-*  sign (AE 194, OB 152),
-*  silence, surprise, thematization (TEI 184, TI 209, DL 43),
-*  unconscious (AE 158n., OB 197n.),
-*  undergo (AE 71, OB 55),
-*  value (AE 158-9n., OB 197-8n.),
-*  vigilance, violence 
-(TEI IX, 16ff., TI 21, 46-7, AE 56, 64, 158n., OB 43-4, 50, 197n.),
-*  welcome (AE 109n., 158, OB 192n., 123). 
+* accomplished (AE 62, OB 48, HS 30, 36, OS 16, 22),
+*  accusation (AE 140, 157n., OB 110, 197n.), {GE}
+*  address (DL 21, DF 7), {GE}
+*  affection (HS 68, OS 47), {GE}
+*  alteration,  {GE}
+alternation, amen, antinomy, apprehension (AE 95, OB 75), {GE}
+*  approach, assumption (AE 11 In., OB 192n.), {GE}
+*  autonomy (AE 189, OB 148), {GE}
+*  beholden/ beheld, communication (TEI 75, TI 101, AE 62, 152, 203, OB 48, 119, 160), {GE}
+*  conscience (‘conscience’ and ‘consciousness’, AE 189, OB 148, DL 23, 33, DF 9, 17, EN 19), {GE}
+*  corporeity (AE 97, 139, OB 77, 109), {GE}
+*  creation (TEI 269-70, TI 2934, AE 133, 144-5, OB 105, 113-14), {GE}
+*  critique (AE 25, 116-17, OB 20, 91-2), {GE}
+*  deduction (AE 107n., OB 192n.), {GE}
+*  Desire/desire (TEI 3, TI 33, AE 195ff., OB 153ff.), {GE}
+*  diachrony (AE 54, OB 42), {GE}
+*  douleur (AE 70-1, OB 54-5), {GE}
+*  emphasis, exegesis, experience (TEI 81, 170, TI 109, 196, EDE 177, CPP 59), {GE}
+*  exposition (AE 139, OB 109), {GE}
+*  expression (EN 20), {GE}
+*  exteriority (TEI 78, 266, 270, TI 105, 290, 294, AE 187, OB 147), {GE}
+*  face (TEI 22-3, 52-3, TI 51-2, 79-81, AE 112ff., OB 88ff.), {GE}
+*  genealogy (AE 108n., 223, OB 111, 192n.), {GE}
+*  God (EN 34), {GE}
+*  hearing, history (TEI 219-21, TI 242, AE 22, 113, OB 18, 89, ADV 20, 37, BTV 6, 21), {GE}
+*  humanity, hypostasis (AE 56, OB 44), {GE}
+*  implication (AE 173, OB 136), {GE}
+*  intelligibility (AE 87, OB 69), {GE}
+*  investiture (AE 63, 73, 127, 139, OB 49, 57, 100, 109), {GE}
+*  justice (AE 84n., 90, OB 71, 191n.), {GE}
+*  kerygma, kinship (HS 12, 23, 61, OS 3, 10, 40-1), {GE}
+*  liturgy (TEI 23, 177, 272, TI 52,202, 295), {GE}
+*  master, maybe, metaphysics (TEI 12ff., TI, 42ff., AE 131, OB 103), {GE}
+*  moi/Moi (AE 152, (95 119), {GE}
+*  nonsense (AE 208-9, OB 163), {GE}
+*  optics (TEI XVII, XXI, 51, 149, TI 23, 29, 78, 174, DL 33, 352, DF 17, 275, QLT 104, NTR 47), {GE}
+*  ostension (AE 54, OB 42), {GE}
+*  passion (AE 64, OB 50), {GE}
+*  passive (AE 146, OB 115), {GE}
+*  persecution (AE 95, 130, 142-3, OB 75, 102, 111-12), {GE}
+*  philosophy (EN 252), {GE}
+*  position, possession (DL 23, DF 9), {GE}
+*  production, prophecy (EN 124, CPP 171, TRI 63), {GE}
+*  psychosis (AE 180, OB 142), {GE}
+*  rationality (AE 203, 211, OB 160,166), {GE}
+*  recurrence (AE 130ff., OB 102ff.), {GE}
+*  reduction (AE 56, OB 45), {GE}
+*  regard (AE 91, 94, 116, 118, 147, 151, OB 72, 75, 92, 93, 116, 118, DL 24, DF 10, EN 172), {GE}
+*  relation (TEI 155, 271, TI 180, 295), {GE}
+*  responsibility (AE 61, OB 47, ADV 87), {GE}
+*  revelation (HS 30, OS 16), {GE}
+*  secret (AE 187, OB 147, EEI 89, El 80-1), {GE}
+*  senescence (AE 66-7, OB 51-2), {GE}
+*  sense, sensibility (AE 89, 161, OB 71, 125), {GE}
+*  sign (AE 194, OB 152), {GE}
+*  silence, surprise, thematization (TEI 184, TI 209, DL 43), {GE}
+*  unconscious (AE 158n., OB 197n.), {GE}
+*  undergo (AE 71, OB 55), {GE}
+*  value (AE 158-9n., OB 197-8n.), {GE}
+*  vigilance, violence  {GE}
+(TEI IX, 16ff., TI 21, 46-7, AE 56, 64, 158n., OB 43-4, 50, 197n.), {GE}
+*  welcome (AE 109n., 158, OB 192n., 123).  {GE}
 
 
 
