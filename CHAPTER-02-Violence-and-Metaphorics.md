@@ -50,6 +50,28 @@ Sing, sing this eulogy together:
 > .. They wanna sing all night long
 
 
+laughter of the witches. laughter of sarah.
+macbeth
+
+ISAAC is the child of sarah.   Laughter of Sarah. Joy and sadness.  Sarah never had sex with Abraham.  Who had the father of Jacob. God or Abraham
+
+Rachamim  Womb and her world
+the womb of hanah and about birth
+
+laghter of sarah something will be born of this
+why did sarah lagh the laughter of incredulity
+the name she gives to laughter
+not just the present p
+
+angel opens the eyes of hagar and leads her to the well
+both stories are about resurreciton
+again we rise from addiction depression
+resurrection
+
+teshuvha
+something we thought wqs lost is back to su
+
+
 ## Profane Existence
 [Table of Contents](#table-of-contents)
 
@@ -154,6 +176,25 @@ names, calling someone a name, why disguise a name, name as an insult, in mexico
 Lubangi Muaniania refers to “mbwakela” and “throwing one or two sentences (of mbwakela).” Mbwakela is central to understanding Congolese culture. 
 
 
+Mbwakela thus originally refers to a culture of metaphors, indirect communication, and is
+embedded within conflict between people with a power difference. The one with less power is
+provoking or challenging someone with more power, though does so in a subtle, deniable
+fashion. One of the most important elements of what we could call a ‘classic mbwakela’ is
+exactly its convolutedness and indirectness. 
+
+as mbwakela is usually articulated from a ‘powerless position
+
+It is argued that Franco actually learned the art of mbwakela from his mother, who was a
+ndumba (an unmarried woman) in Léopoldville. Still today, violence and conflict are easily
+associated with women.
+
+The online mbwakela mediates social and political forms of distance, as expressed in the
+indirectness of the genre, embodied in migrants’ living bodies and emphasised by the digitality
+of the mbwakela’s circulation. It is exactly this affordance of distance preservation that pushed
+Combattants to produce online mbwakela. In this way, the material shows the ambiguity of the
+spatial work of media in the generation of conflict. Instead of compressing space by virtually
+connecting distant spaces, online media can also emphasise and allow people to take advantage
+of distance and dislocation by emphasising these.
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts.  Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is *polemos* and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)].  Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)]  but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from *mac*: son in Scottish and *beth*: house in Hebrew [[11](#11)].  One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white.  One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
