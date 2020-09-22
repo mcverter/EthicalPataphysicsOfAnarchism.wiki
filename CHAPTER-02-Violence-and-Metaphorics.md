@@ -10,7 +10,6 @@ concept as birth
   
   - [Violence](#violence)
     - [Profane Existence](#profane-existence)
-
     - [Prophetic Voice](#prophetic-voice)
     - [Frenemy Logic](#frenemy-logic)
     - [Soki nalobi bokokanga ngai ndoki](#soki-nalobi-bokokanga-ngai-ndoki)
@@ -38,9 +37,9 @@ concept as birth
 
 You're in the first paragraph!
 
-We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, in their shattering of graven images, in their fracturing of the Lurianic Tiqqun, in their shattering the vessels again in the apostasy of Sabbatai Tzvi and the antinomianism of Jacob Frank, celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat; as  inverters subverters perverters and reverters.
+We must imagine Levinas and Nietzsche as friends, -- our friends, tricksters all, have been friends of theirs [[0](#0)] --  friends as Blanchot and Levinas were friends, friends as Derrida and Levinas were friends, laughing with one another, drunken, carousing madmen playing in a night of pagan bacchanal, of drunken orgy, of erotic reproduction, genealogy, continuous creation, recreation, play; alongside Baudelaire and Benjamin; alongside Rimbaud; alongside Spinoza and Hume and Bergson and Deleuze; dancing atop the Talmud tabletops after a fabrengen of too much cheap vodka and even cheaper beer; two dancers more iconoclastic than either lonely nomadic Abram or solitary Zarathustra in their whirling, in their smashing of graven images, in their fracturing of the Lurianic Tiqqun, in their shattering the vessels again in the apostasy of Sabbatai Tzvi and the antinomianism of Jacob Frank, celebrating together the heresy of joy, of beautiful pagan multiplicity, of Joseph's multicolored patchwork  coat; as  inverters subverters perverters and reverters.
 
-Dancing is not war.  They party hardy: even in their contradiction, contra-diction, dictating against each other, two Saids saying the polar opposte, they never declare each other as enemies, never discriminate between each other as freind and enemy in war and murder; if anything these fighters become frenemies as they wrestle in the Coliseums of Sophistry, rhyding and writing, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends.
+Dancing is not war.  Even in their contradiction, contra-diction, dictating against each other, as two Saids saying the polar opposte, they never declare each other as enemies, never discriminate between each other as freind and enemy in war and murder; if anything these fighters become frenemies as they wrestle in the Coliseums of Sophistry, rhyding and writing, oiled up and rock solid, each trying to pin the other down in their disagreements; yet they still remain friends throughout; always/already, to even have entered the *agora* together, they must have always/already recognized each other as worthy opponents, as friends.
 
 Dancing sometimes is like killing and sometimes is like fucking.  
 
@@ -50,10 +49,39 @@ Sing, sing this eulogy together:
 > .. They wanna sing all night long
 
 
+# Of Woman Born 
+
+Be bloody, bold, and resolute. Laugh to scorn
+The power of man, for none of woman born
+Shall harm Macbeth.
+
+kashet keset beyond the rainbow  the boomerang the reflection what would not yet be reveraled what will be after this pandemic. we are vulnerable. somewhere over the rainbow.  wizard of oz.  wizard of strength.44
+
+written in 1939
+
+family and state fascism
+
+works with the analysis only to subvert them
+
+franz oppenheimer
+oikonomos
+
+wizards strength to lift up torah
+
+# The birth of laughter
+
 laughter of the witches. laughter of sarah.
 macbeth
 
+
+illegitimate child.  abraham is never said to know his wife biblically.
+who is the father?   the father is god?
+
+Sarah is a laughingstock.  doubt of the father.  joy at childbirth
+
 ISAAC is the child of sarah.   Laughter of Sarah. Joy and sadness.  Sarah never had sex with Abraham.  Who had the father of Jacob. God or Abraham
+
+??? not rueben but jacob.  ruben most high. look what you did with your power . return
 
 Rachamim  Womb and her world
 the womb of hanah and about birth
@@ -70,6 +98,30 @@ resurrection
 
 teshuvha
 something we thought wqs lost is back to su
+
+binding of isaac  -- patriarchy.  relations between men.  just a work.  just a product.  paternity is disposable
+
+before the keirkegaardian moment of isaac comes the birth to sarah
+before the fear and trembling
+
+the one is friend of abrahams
+sacrifice of laughter our son  nietzsche
+about to sacrifice son
+
+called his name twice
+abraham abraham, the name is said twice
+me voici
+
+child sacrifice twice the barbaric fathers and sons
+
+child taken from mother
+
+But the angel of the LORD called out to him from heaven, "Abraham! Abraham!" "Here I am," he replied.
+
+child sacrifice ancient world
+
+
+
 
 
 ## Profane Existence
@@ -235,40 +287,27 @@ This moment is the emergence of the thought of Being itself, the very movement o
 ## Metaphor as Polemic
 [Table of Contents](#table-of-contents)
 
-Let us begin by reading closely the abstract of a recent paper on Levinas's conception and metaphor of metaphor  [Scott Davidson  Metaphorical Transcendence: Notes on Levinas’s Unpublished Lecture on Metaphor] 
+The tone of the moral voice in Levinas interpretation can be heard already in the tropes used in a recent article on Levinas's usage of of metaphor.  The first line of the abstract of Scott Davidson's "Metaphorical Transcendence announces "In his published work, Levinas only mentions metaphor for the sake of dismissing its relevance to his ethics of transcendence. 
 
-"In his published work, Levinas only mentions metaphor for the sake of dismissing its relevance to his ethics of transcendence. Metaphor is aligned with the poetic imagery and the rhetorical devices that weave together an ontology of immanence, whereas transcendence is said to occur through an immediate encounter with the other. But Levinas’s unpublished lecture “La Métaphore” is of interest precisely because it troubles this distinction through the notion of a “metaphorical transcendence.” Although Levinas abandons this terminology after his lecture, this article suggests that an implicit, but unavowed, operation of metaphor persists in the guise of his ethics of substitution. "
+From even before the beginning of the aricle itself, in its preface and distillation, Davidson considers Levinas to be engaged in a polemic against metaphor. Within the first line a struggle emerges between our protagonist Levinas and the category of metaphor itself, describing it as something that Levinas considers "only for the sake of dismissing it".  Before we even consider the merits of Davidson's argument we are struck by the violence of the language  -- the category of metaphor is described as the something that is something that is forcibly discarded, tossed into the trash as worthless.  Is such aggressive language appropriate for commentaries on the writing of Levinas that question the primacy of philosophical in _Totality and Infinity_ by questioning whether phisophical thought has too often considered the truth of Being, the being of truth, in terms of war, of Heraclitean *polemos*? And should a scholar of Levinas resort to metaphors of deprecation that cast the enemy interlocutor as something cast out, a thought discarded as garbage; especially when one considers how frequently his tropes describe ethical encounters with the Other (and the Self) in terms of strangeness/misery, as naked and cold, homeless and hungry, outcast dismissed and discarded?
 
-Here already let us remark on certain motifs that crop up in such scholarship.  The article begins with *polemos*, all thought is war, all truth is violence.  A competition immediately ensues between our hero Levinas and that of the poetic, "only for the sake of dismissing it", discarded stinky trash  in which the destitute sleep.  The dynamic flux of immanence is dismissed in the bright optics of transcendacne, the mediacy of materiality is contrasted with the immediacy, the now, the hic et nunc, of the presence of the Other's transcendence.  Gone silent in this abstract is that metaphor literally is the metaphor of substitution.  
+Levinas's question of whether Western thought and culture is rooted in war echoes the analysis of feminist scholar Nancy Hartsock.   Hartsock recounts a genealogy of how much our conceptualization and action still inherit from the heritabe of how the Greek *polis* (city-state) emerged out of what she terms the "barracks community."  Within this military encampment, the paradigmatic virtues were defined as courage, heroism, glory and the striving for immortality; human relationships were conceived as being fundamentally antagonistic and competitive, as struggles for power and domination. Hartsock claims that war and the masculine role of the warrior-hero have been central to our conception of politics ever since: for example, the warrior’s dominance on the physical battlefield has been transformed into the citizen’s dominance on the battlefield of rhetoric and into the businessman’s dominance on the field of commerce (Hartsock, 1982, pp. 285–6).  To the extent that the ideal of the philosopher is rooted in Heraclitean polemics or in Plato's claim that the ideal military guardians of the *polis* should be philosophers, hasn't philsohy also inherited the terminology, equally martial and juridical, or argument and struggle? To what extent is philosophy committed to a fantasy of a War for Truth?
 
+In a manner typical of many philosophers and especially many Levinas scholars, Davidson alludes to the imaginary of the Barracks Community in his article, repeatedly invoking metaphors of combat, invoking the wartime division of dialectic analysis into friend and enemy.  For the most part, Davidson's usage of such terminology is relatively benign, so commonplace that one could easily fail to hear the martial echoes of "aligning" metaphor and disclosre or "dividing philosophical treatments of metaphors into two camps."  Davidson can only resolve the metaphorics of war through a sythesis of the wartime ally and wartime by claiming "Levinas’s stance, as a result, is at once aligned with and against metaphor."  From this quote another martial metaphorics can be discerned: the positionality of the philosopher is a "stance", a position that has been "staked out" in a field of battle.  
 
-Investigate Nietzsche's famous quotation that "truth is an army of metaphors", which is itself a metaphor and a military one as well. I would like to again return to Nancy Hartsock's observation that the metaphoric of militarism is omnipresent in our thinking.
+Within this teater of war, Levinas occupies a strategic position, on the one hand attacking the "ontology of immanence", and on the other defending himself from "famous challengers" such as Jacques Derrida. Levinas is conceived as a defender of seriousness against the play and metaphor, the imagined assault from supposed challengers such as Derrida and, through him, Niezsche.  Davidson protests that reading Levinas as metaphorical because it would "undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors."  Davidson's insight is fascinating because he even though he warns against reducing ethics to a rhetorical contest for domination, he still seeks to defend "seriousness" from maintaining its superior position.  
 
+Similar to many other scholars of Levinas, Davidson situates Levinas's writing in opposition to Heidegger, arraying the metaphors of Levinas's terminology against those of Heidegger. The abstract asserts "Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a 'revelation' of the other that is straightforward, direct, and immediate." However, aren't each of these terms already a metaphor -- what is straightforwardness, directness, and immediacy but metaphors that connote he way one stakes out a strategic position and move towards one's target.  In any case, does Levinas really use any of this terminology in such a univocal manner?  First, Each of these metaphors occurs in the text of Levinas, but often in a inverted, subverter, perverter, or reverted form.  Indeed, Davidson claims, as mentioned above, that the ethical is "shrouded", already a dark subversion of immediacy.  Second, Levinas's orientation to the metaphorics and conceptualization of other philosophers is not one of simple friend/enemy opposition, but a multivocal one, often parodies or perversions of their language; for example, transforming the semantics of a the Being of Heidegger's generous German "es gibt" (translated literally: "it gives") to the impersonal posession of a French "il y a" (translated literally: "it has there"). One of these four voices (inversive, subversive, perversive, and reversive) inverts relationships of domination in a way that can be read as polemics.  We will return below to this discussion of the how Levinas employs perspectives to orient metaphors in relation to each other and himself vis-a-vis other philosophers, but for now we will simply point out that the operative conjunction between the two terms in Levinas's first title is "and" rather than "or", suggesting something composite and complexly layered rather than any outright conflict.  
 
-The most constant metaphorics throughout the Davidson's article are those of war.  The most constant references are to constructing friend/enemy distinctions: "Levinas aligns metaphor with disclosure"  "philosophical treatments of metaphor could be divided into two camps"   A question of stance, of substance of being, is that of alignment, alliance, and also a perspectivism, a standpoint and a positionality "Levinas’s stance, as a result, is at once aligned with and against metaphor." The polemical "against" is already inscribed" within the "with and against" "this position gets staked out"
+Most importantly, Davidson fails to appreciate how deeply committed Levinas's analysis are to metaphors, especially where he most apparently denies them.  Davidson claims "In Otherwise than Being, [Levinas] goes on to insist that “the suffering of constriction in one’s skin” describes the ethical encounter in a way that is “better than metaphors.”  Quite obviously, "constriction in one's skin" is quite a vivid metaphor.   However, of what exactly?  For this we need to read the entire sentence written by Levinas, rather than just picking phrases that seem to support an argument.  Levinas states, "Or do the being encumbered with oneself and the suffering of constriction in one’s skin, better than metaphors, follow the exact trope of an alteration of essence, which inverts, or would invert, into a recurrence in which the expulsion of self outside of itself is its substitution for the other?"  This entire sentence is already metaphorical or tropological, and the metaphor or trope can already be understood by considering the empirical etymologies of these terms.  Davidson recognizes that "meta-phor" etymologically signifies "carrying over" but perhaps imagines only Atlas carrying the world on his shoulders or perhaps Hermes carrying a message.  But these images of patriarchal heroes are echoed by another feminine semantics.  An etymological dictionary explains the derivation: "metaphor ... from meta "over, across" (see meta-) + pherein "to carry, bear," from PIE root *bher- (1) "to carry," also "to bear children."  Levinas often uses the language of superlative goodness such as "better" to describe the emergent creation of something new.  Our same etymological dictionary explains that "trope", an apparent synonym of "metaphor", dervives from the root meaning "to turn."  With this in mind, we can reread the sentence to understand how it narrates a story of pregnancy, gestation, childbirth, and new life, thereby implying that metaphor literally is a moment of ethical substition, of the birthing of the Self from its responsibility for the Other and for others, which Davidson himself acknowledges, concluding "In ethical substitution, the self becomes a metaphor in the true sense"
 
-Most concerning is the violence attributed to Levinas himself "This move, in Levinas’s lecture, resembles the critique of metaphor that rejects it as the superficial play of words and insists, instead, on returning to an undistorted, univocal reality. "  And a fight with Derrida "Derrida famously challenges the claim to step outside of metaphor:"
-
-Anti-Nietzsche.  Seriousness and Gravity.  He could only displace one set of metaphors (of light, disclosure, horizon, ontology) through the use of another set of metaphorical terms (of the invisible, revelation, height, ethics). But to read him in such a way would undercut the ethical seriousness in which Levinasian discourse shrouds itself. Levinas’s ethical project would be reduced to a play of words; it would become a rhetorical strategy, a game that sets out to praise one set of metaphors over other metaphors.22 
-
-
-
-Davidson ignores the constant usage of metaphor in the examples he uses
-(1) Levinas aligns metaphor with disclosure and the work of ontology, whereas he identifies his ethics with a “revelation” of the other that is straightforward, direct, and immediate.2  Metaphor of straightness and immediacy
-(2) " And later, in Otherwise than Being, he goes on to insist that “the suffering of constriction in one’s skin” describes the ethical encounter in a way that is “better than metaphors.”
-THIS IS A METAPHOR
-(3) Levinas proceeds to launch a criticism of metaphor in its universality, contending that “the universalization of metaphor is a condemnation of transcendence.”15 
-
-The polemical quality can be guessed from the resolution of Davidson's article, in which he suggests that Levinas's understanding of metaphor can be understood in terms of antinomies.
-
-However, even as generous of a soul as Kant was in his earnest search for perpetual peace, even an antinomy is structured through opposition, through its prefix "anti", setting it always/already as  *polemos*, friend enemy distinction, as a the physical force of tension or electromagnetic force between two poles.
-Contradctions [[27](#27)] between thesis and antithesis, contra-diction, a speaking against each other, opposition between the saying of two Saids.  Can we read this as play between friends?  Why is it sometimes read as  war and speech as violence?
 
 
 ## Sandy Garden 
 [Table of Contents](#table-of-contents)
-
-
+/
+"There is no trace but in the desert"
+there is no sand but in the desert ?  jabes ND levinas
 Question of Soil and Enrootedness
 
 
