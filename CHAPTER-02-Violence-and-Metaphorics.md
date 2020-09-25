@@ -317,11 +317,12 @@ Most importantly, Davidson fails to appreciate how deeply committed Levinas's an
 there is no sand but in the desert ?  jabes ND levinas
 Question of Soil and Enrootedness
 
-
+we shall perhaps have to upturn the stony soil in some unknown land and to push at the
+heavy spade with our naked and bleeding foot.
 Sand
 
 
-
+ 
 We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneutics uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (*peshat*) from the symbolic or contextual level (*remez*),and the further separation of these two from the moral or ethical level (*derash*), and from the mystical or secret level (*sod*), the literal opposed to a threefold allegorical of symbolic, moral, and esoteric.
 
 "*Derash* is the third level of interpretative understanding. The word "midrash" derives from it, as numerous commentators point out, adding on the preposition mi- to the word *derash*. It refers to inquiry, an inquiring into or, conversely, a drawing out of or extracting from text that is perhaps somewhat obscure. *Derash* institutes a comparison or outlines implications so that a *remez*ed *peshat*, so to speak, may be more effectively understood, and knowledge about it may be acquired. Fishbane notes that *derash* also refers to the formal, compositional, stylistic casts in which a text works, for example, its tropological structure.32 Since it sometimes involves narrative or aggadic materials, as opposed to halachic materials that specify the code in which some words are to be understood, it is sometimes designated as "aggadic midrash." It is also sometimes identified with the homiletic, with the moral and/or ethical obligations imposed upon us as a result of a text, the ways in which the story relates to the real lives we lead. In contrast to *remez* (which is always to some extent hidden), *derash* takes place on the surface (like *peshat*) rather than within a context and expresses the function of a meaningful sentence outside the expected context, in relation to a moral agent perhaps, or in relation to an evident rhetorical structure. *Derash* answers the questions: To what may this meaningful statement be compared? What are its implications, morally or ethically, for me personally or for us as a group? What need I do as a result of it? How shall I understand its implications from a comparable context or for us as a group?"[[28](#28)]

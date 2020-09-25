@@ -1,5 +1,10 @@
 # Chapter Four: Oikonomos
 
+
+Against the logic of the neuter
+and
+Engendering
+
 The intended focus of this chapter is "political economy", reread in a feminist, Levinasian, anarchist manner. The paragraphs are perhaps a bit too wide-ranging so I am making the focus explicit in this sentence.
 
 We commence with our previous chapter's invitation to consider Levinas's metaphorics as a way to think through the alternatives to patriarchy. In this chapter, we start by tracing out the dimensions of what Levinas variously describes as "maternity", from his first book in which he describes the home as the sphere of welcome and nurturance to his second book in which he specifies the essential orientation of the ethical self as a "maternity". I will try to do several things in this first section: first of all I will be speaking directly to Levinas scholarship, attempting to unravel numerous longstanding issues, including what is the relationship between his first book and his second book, and how to deal with the apparently sexist implications of Levinas's apparent reification of the feminine. Merely unraveling how Levinas transforms the metaphorics of maternity between the two books will be very important for Levinas scholarship -- most analyses never cover this ground because the topic is too politically dangerous and because tracing his conceptuality is generally difficult. Secondly, walking through Levinas's analysis is important because he does an excellent job of mapping the conceptual terrain, of connecting "the feminine" with coordinate concepts such as the problematic of consumption and of domesticity. Whether or not these conceptual linkages is socially constructed -- and most writing on Levinas has focused on this type of thing, criticising him for allegedly claiming that domesticity is essentially femininie -- these concepts have been coordinated within philosophy and within culture so they are worth analysing. Only through such a reading can we hope subvert, invert, and pervert the conceptual architecture of patriarchy.
