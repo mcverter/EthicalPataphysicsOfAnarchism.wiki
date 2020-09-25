@@ -3,7 +3,8 @@
 
 Against the logic of the neuter
 and
-Engendering
+Engendering in Totality and Infinity
+
 
 The intended focus of this chapter is "political economy", reread in a feminist, Levinasian, anarchist manner. The paragraphs are perhaps a bit too wide-ranging so I am making the focus explicit in this sentence.
 
