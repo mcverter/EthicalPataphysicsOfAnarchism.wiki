@@ -127,6 +127,11 @@ child sacrifice ancient world
 ## Profane Existence
 [Table of Contents](#table-of-contents)
 
+The profanation of Levinas
+METAPHOR -- clandestine and the exposed
+T he simultaneity
+of the clandestine and the exposed precisely defines profanation
+
 /*----------*/
 /* PROFANE */
 /*----------*/
@@ -321,7 +326,11 @@ we shall perhaps have to upturn the stony soil in some unknown land and to push 
 heavy spade with our naked and bleeding foot.
 Sand
 
-
+. He rebelled against the
+pharaoh, representing the Hebrew community (the word Hebrew
+is derived from the word Apiru, which means the dust-covered
+men and tribes from the east), who were poor, lived in semi-slavery,
+and had not fully integrated into E
  
 We shall instead turn to Sandor Goodhart's marvelous discussion of the fourfold Jewish hermeneutic.  Goodhart explains that Jewish hermeneutics uses fourfold: the first duality between the literal facts *peshat*, the symbolic or contextual doctrine *remez*; and a second duality between the moral or ethical rhetoric of the *derash*, and the mystical or secret prophetic *sod*. There are many ways of understanding these terms, but a common one is the separation of the literal level (*peshat*) from the symbolic or contextual level (*remez*),and the further separation of these two from the moral or ethical level (*derash*), and from the mystical or secret level (*sod*), the literal opposed to a threefold allegorical of symbolic, moral, and esoteric.
 
