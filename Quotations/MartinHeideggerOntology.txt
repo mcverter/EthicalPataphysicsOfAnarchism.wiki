@@ -11,6 +11,7 @@ free activity of thought and its isolation in relation to the object. I
 . Its true source is thus the concept of "subject" as
 elaborated by modem philosophy. The cogito presided over the subject's birth. Th
 
+SUBJECT AND SUBSTANCE IN OUT
 The concept of the subject, understood as a substance having a specific position in
 the entire domain of being, presents us with difficulties of two kinds. First, how do we
 understand this leave-taking from the self which the thinking substance brings about and
@@ -28,7 +29,7 @@ What is more, once we admit that the subject is temporal-that it subsists as an 
 present substratum, that it unfolds in time in a chain of causes and effects---can that subject
 be called a substance and can it have being except in a purely nominal sen
 
-t
+FACTICITY 
 is the expression of the fact of being [fait d'etre] or, rather, it is that fact of being itself.
 
 f the essence of being [etre] in the sense of a that-which-is [objet etant].
@@ -36,14 +37,16 @@ Ontology is opposed to that-which-is in the very sense of the fact that it is an
 mode of being.
 
 ; rather, the difference between subject and thing concerns the
-existence, the very manner of being-there [etre-ki]-if we can still even speak of existence
+existence, the very manner of being-there [etre-la]-if we can still even speak of existence
 here
 
 o why the ontological determination of the subject (if such a
 thing is possible) must seek a temporal sense in the transcendence of the subject in relation
 to itself
 
- Obliged to resort to barbarisms, we translate by the word "temporalize" the German
+TRANSLATION IS A BARBARISM 
+ Obliged to resort to barbarisms, we translate by 
+ the word "temporalize" the German
 expression sich zeitigen. Like its German equivalent, it serves to highlight better the specific sense
 of time, which is not a "something" that exists or unfolds, but which is the very "effectuating" of
 existence.
@@ -137,7 +140,7 @@ ssibility-not possibility in the logical
 . These possibilities are not
 imposed on his existence from without, like accidents. B
 
-
+RIVITED
 fective disposition shows us the fact that Dasein is riveted to
 its possibilities, that its "right-there" is imposed upon it. In existing, Dasein is alwa
 
@@ -146,6 +149,7 @@ the abandonment to imposed possibili-
 ties, gives to human existence a character of fact in the most specific and most dramatic
 sense of the term, in relation to which the empirical "facts" of science are only derivative;
 
+FACTICITY
 ctivity" [effectivited] (Faktizitaiit). And the understanding an
 
 s of effectivity" [Hermeneutique de
@@ -198,6 +202,7 @@ not the object that reveals the introspection of psychologists, but effective ex
 understanding itself throughout its effectivit
 
 
+// expressions
 . We will deduce from it finally the
 phenomenon of theoretical knowledge. We will find time at the heart of everything.
 Already the fact that the structures studied are modes of existing and not "quiddities"
