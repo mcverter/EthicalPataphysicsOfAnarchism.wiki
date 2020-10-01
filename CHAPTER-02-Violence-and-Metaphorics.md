@@ -443,7 +443,150 @@ What does it mean to affix a collective noun, a label or deisgnation or signific
 
 But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom.  Did not Levinas begin a  marrano writing, a mbwakela, a Jew hiding in plain sight.  Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert"  (Book of Margins, Edmond Jabes).  Already the sand ruins the garden.
 
+PERSPECTIVISM
+. The relation between the self and the other is fundamentally asymmetrical and
+nonreciprocal. T
 
+
+CHRONOLOGY
+
+* 1930s
+MH Ontology 
+parody of heidegger is 
+self parody too
+levinas is a translator of heidegger.  a substitituion,  of his words. metaphor, carrying words over from language to language
+Rooting through Routing through his work of levinas 
+
+TECHNNIQUE NOTES;
+
+TOPIC NOTES:
+
+  * SUBJECT, SUBSTANCE, POSITION The concept of the subject, understood as a substance having a specific position in
+the entire domain of being,
+subject having to transcend itself'
+
+Substitution, trnslation, 
+ Obliged to resort to barbarisms, we translate by the word "temporalize" the German
+expression sich zeitigen. Like its German equivalent, it serves to highlight better the specific sense
+of time, which is not a "something" that exists or unfolds, but which is the very "effectuating" of
+existence.
+(There is no felicitous way of distinguishing in English between the infinitive used as a verbal noun and the present participle used substantively as there is in both German and French.)
+
+high / low borrowed from MH
+lowness Dasein (being
+right-there) [l'etre ici-bas]
+that consciousness transcends itself throughout its existence.
+
+
+
+Aware of Etymology 
+17. We have taken this term in its etymological sense to translate the word Zu-hand-enheit
+[readiness-to-hand].
+etymology
+
+FACTICITY, RIVETEDNESS
+fective disposition shows us the fact that Dasein is riveted to
+its possibilities, that its "right-there" is imposed upon it. In existing,
+ctivity" [effectivited] (Faktizitaiit). And the understanding an
+s of effectivity" [Hermeneutique de
+l'effectivite] (Hermeneutik der Faktizitiit)
+We do not stand before the
+fact--we are this fact. In
+
+
+ This leap toward the eternal does not transcend this drama
+that it may give a new birth to persons; it does not transfigure the eternal by an act of grace
+come from beyond. 
+But in the fact of man, Heidegger was seeking not the "foreign" [l'dtranger],
+not the object that reveals the introspection of psychologists, but effective existence
+understanding itself throughout its effectivit
+
+
+EXPRESSIONS
+ And already
+expressions such as "always already," "in front of," and "next to"-all charged with the
+tragic sense which is that of solicitude-allow us to discern in them the ontological root
+of that which one calls in everyday life, which is plunged into a trivialized and inoffensive
+time, the past, the future, and the presen
+
+
+* CPS commentary 
+Levinas saw in Heidegger's
+philosophy the primacy of concrete man.
+
+It is this experience of irremissible necessity, of anan-
+ke, of the impossibility of flight or refuge, which characterizes the experience of Jewish
+being.
+
+. Possibility, in its purest sense, and as end in
+itself, defines this sense of bondage, as in obligation as well as religion. For Heidegger,
+the concrete body and blood are religious. 
+
+* Substitution quote on es gibt
+irony as method
+parody of term 
+Here is the path taken by the author of this book: an analysis
+which feigns the disappearance of every existent - and even of the
+cogito which thinks it - is overrun by the chaotic rumbling of an
+anonymous 'to exist', which is an existence without existents and
+which no negation manages to overcome. There is - impersonally -
+like it is raining or it is night? None of the generosity which the
+German term <es giht' is said to contain revealed itself between 1933
+and 1945. This must be said! Enlightenment and meaning dawn
+only with the existents rising up and establishing themselves in this
+horrible neutrality of the there is. They are on the path which leads
+from existence to the existent and from the existent to the Other, a
+path which delineates time itself.4
+
+RPH
+elementary force, elementary feelings
+
+original decision that makes them possible 
+
+FAIT ACCOMPLIT -- FACticity, DESTINY , HERACLITYS 
+Time, which is a condition of human existence, is above all a
+condition that is irreparable. The fait accompli, swept along by a
+fleeing present, forever evades man's control, but weighs heavily on his
+destiny. Time, which is a condition of human existence, is above all a
+condition that is irreparable. The fait accompli, swept along by a
+fleeing present, forever evades man's control, but weighs heavily on his
+destiny. True freedom, the true beginning would require a
+true present, which, always at the peak of a destiny, forever recom-
+mences that destiny.
+
+finality, starring anew
+
+binding
+to which he was bound was not added to him but formed the very foundation of his being. This paradoxical requirement is one that the experience of our bodies seems to
+fulfill.
+
+The is not a or accident that relates us to
+body only happy unhappy the implacable world of matter. Its adherence to the Self is of value in itself
+It is an adherence that one does not escape and that no metaphor can confuse with the presence of an external object;
+
+chained to the body.
+The mysterious urgings of the blood, the appeals of heredity and the past for which the body serves as an enigmatic vehicle, Man's essence no longer lies in freedom,
+but in a kind of bondage [enchainement
+
+MAKING CONCRETE OF FACTICITY
+A society based on consanguinity immediately ensues from this concretization of the spirit. And then, if race does not exist, one has to invent it!
+
+BOUND BY BIRTH
+He is already linked to a certain number of these ideas, just as he is linked by birth to all those who are of his blood.
+Chained to his body, man sees himself refusing the power to escape
+from himself.
+
+. The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. Here the universal order is not established as a consequence of ideological expansion; it is that very expansion that constitutes the of a world of masters and slaves. Nietzsche's will to which unity power,modern Germany is rediscovering and glorifying, is not only a new ideal; it is an ideal that simultaneously brings with it its own form of universalization: war and conquest.
+
+
+* On Escape
+  
+   ''And, thanks to Heidegger, our ears have been educated
+to hear being in its verbal resonance, an unusual and unforget-
+table sonority." 1 (WHERE IS THIS Preface to Proper Names)
+
+
+* Jean Wahl 1947
 Levinas demonstrates explicit awareness to language in the 40s
 In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl  50).  Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
 
