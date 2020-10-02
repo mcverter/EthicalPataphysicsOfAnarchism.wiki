@@ -274,7 +274,7 @@ of distance and dislocation by emphasising these.
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts. Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is _polemos_ and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)]. Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)] but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from _mac_: son in Scottish and _beth_: house in Hebrew [[11](#11)]. One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white. One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
-187.           The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
+187.            The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general. Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first _arche_[[15](#15)]? Or the dynamic of _polemos_ is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the _polis_, casting us out into exodus from the Republic!
 
@@ -445,48 +445,43 @@ What does it mean to affix a collective noun, a label or deisgnation or signific
 
 But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom. Did not Levinas begin a marrano writing, a mbwakela, a Jew hiding in plain sight. Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert" (Book of Margins, Edmond Jabes). Already the sand ruins the garden.
 
-
-
 PERSPECTIVISM
 . The relation between the self and the other is fundamentally asymmetrical and
 nonreciprocal. T
 
-
 religious erotic prophetic ethical
 
-poetic playfulness of the prose 
+poetic playfulness of the prose
 
 poetic and ethical are the same in derash
 
 CLAIM
 our dual claim here
 metaphorics at work in and through Levinas
-at a certain point he becomes conscious of them as such 
+at a certain point he becomes conscious of them as such
 birth and newness
 metaphorics are derived from the writers he is considering and from the entirety of the philosophical history and linguistic history
 not that language is the house of being in a heideggerean sense but rather that whenever we speak we do so in words that have been an accretion, a concretization, sedimentary of speech and writing, the phrases of shakespeare becoming commonplace expressions, or the way that memes and phrases resonate and repeat throughout the web, and that occasional disputes crop up over who innovated a phrase.
-what speaks through language is the others.  when we
-whether there is an external referent to the words, whether there is an onomatapiea match up is dfferent =.  reference theory of the denotative thoery.  levinas has something on denotative.  
-post-kantian in the sense that the theory of the and the thing there is a certain chasm 
-
+what speaks through language is the others. when we
+whether there is an external referent to the words, whether there is an onomatapiea match up is dfferent =. reference theory of the denotative thoery. levinas has something on denotative.  
+post-kantian in the sense that the theory of the and the thing there is a certain chasm
 
 BERGO
 ellipses marking the breakages
 
 1. Levinas ends the sentence with an ellipsis to indicate that the
-ongoing concern of philosophy with transcendence will be inter-
-rupted, here, historically and, as it were, syntactically. The begin-
-ning of the following paragraph announces the interruption,
-which is none other than the possible end of discourses on infinite
-being, brought about by the "modern sensibility" in philosophy
-and elsewhere. -Trans.
- The feminine pronoun "elle" appears to refer to the
-n6
- Notes to Page 70
-brutality of existence ("la brutalite de !'existence," both nouns be-
-ing feminine). Ambiguity arises because in the previous sentence
-"limitation" is also a feminine noun
-
+   ongoing concern of philosophy with transcendence will be inter-
+   rupted, here, historically and, as it were, syntactically. The begin-
+   ning of the following paragraph announces the interruption,
+   which is none other than the possible end of discourses on infinite
+   being, brought about by the "modern sensibility" in philosophy
+   and elsewhere. -Trans.
+   The feminine pronoun "elle" appears to refer to the
+   n6
+   Notes to Page 70
+   brutality of existence ("la brutalite de !'existence," both nouns be-
+   ing feminine). Ambiguity arises because in the previous sentence
+   "limitation" is also a feminine noun
 
 ro. The French reads: "Placer derriere l'etre le createur, conr,:u
 a son tour comme un etre, ce n'est pas non plus poser le com-
@@ -501,6 +496,7 @@ nomenon of nausea, where being, which is always already weighty
 or grave, becomes oppressed by itself, smothers in itself -T
 
 CHRONOLOGY
+
 - 1930s
   MH Ontology
   parody of heidegger is
@@ -708,15 +704,15 @@ us of it.
 Pleasure is a process; it is the
 process of departing from being [processus de sortie de letre].
 
-surpass  superlative relationship to oneself
- If, like a process that is far
+surpass superlative relationship to oneself
+If, like a process that is far
 from closing up on itself, pleasure appears in a constant sur-
 passing of oneself, it breaks just at the moment where it seems
-to get out absolutely. It 
+to get out absolutely. It
 
 nakedness of person
 function of mask
-identity as 
+identity as
 unalterable presence to self
 Shame arises each time we are unable to make others for-
 get [faire oublier] our basic nudity. It is related to everything we
@@ -725,12 +721,12 @@ timid man who is all arms and legs is ultimately incapable of
 covering the nakedness of his physical presence with his moral
 person. Poverty is not a vice, but it is shameful because, like the
 beggar's rags, it shows up the nakedness of an existence inca-
-pable of hiding itself. 
+pable of hiding itself.
 And the nakedness of our body is not that of a material thing, antithesis of spirit, but the nakedness of our total being in all
 its fullness and solidity, of its most brutal expression of which
 we could not fail to take note
 
- What shame discovers [decouvre] is the be-
+What shame discovers [decouvre] is the be-
 ing who uncovers himself [se decouvre].
 
 Yet this effort is always already characterized as desperate:
@@ -743,9 +739,8 @@ The fault consists not in the lack of pro-
 priety but almost in the very fact of having a body, of being
 there [s
 
-
-POSITING action 
- Thereby, nausea posits itself not only as some-
+POSITING action
+Thereby, nausea posits itself not only as some-
 thing absolute, but as the very act of self-positing: it is the af-
 firmation itself of being. It refers only to itself, is closed to all
 the rest, without windows onto other things. N
@@ -754,7 +749,7 @@ Eternity is
 just the intensification, or radicalization, of the fatality of that
 being, which is riveted to itself [lui-meme]
 
- this work was the rehabilitation of the pre-
+this work was the rehabilitation of the pre-
 sent, as performed by Lavelle against the "German philoso-
 /phers" for whom "the flow of time laid out, in some sense, the
 opaque density of being: in the wake of a persistent, unelim-
@@ -780,8 +775,7 @@ itself-to the degree that thinking encounters it-gets clothed
 with existence, and so we must without restriction state, against
 Parmenides, that non-being is.
 
-
- Every civi-
+Every civi-
 lization that accepts being-with the tragic despair it contains
 and the crimes it justifies-merits the name "barbarian"
 
@@ -793,9 +787,9 @@ carry to the heights only the poor perfection of created things. Pa-
 gan morality is only the consequence of this basic incapacity to
 transgress the limits of the world. The pagan is shut up in chis
 world, sufficient unto himself and closed upon himself. He finds it
-solid and firmly established. He finds it eternal. He orders his 
+solid and firmly established. He finds it eternal. He orders his
 
- But the reflection on the body leads us
+But the reflection on the body leads us
 to wonder, nevertheless, whether it might not have yet another
 origin: Jewishness-in the sense in which Nazi anti-Semitism
 was able brutally to unveil, during these years, its precisely non-
@@ -803,7 +797,7 @@ remittable quality. We must return to this. We are thinking of
 
 The pathetic destiny of being Jewish becomes a fatality. One
 can no longer flee it. The Jew is ineluctably riveted to his Ju-
-daism" (p. 4). 
+daism" (p. 4).
 "In the bar-
 barous and primitive symbol of race ... Hitler recalled that
 one does not desert Judaism."
@@ -811,7 +805,7 @@ one does not desert Judaism."
 Might one not
 think, then, that it is the brutal revelation of being-Jewish, as
 being-riveted-to-Judaism as to that which one cannot desert,
- being-riveted-to-being
+being-riveted-to-being
 
 "reduction of the human to the task of being." "The essance of
 being or being-in-question is in question in the being-there as
@@ -820,7 +814,6 @@ lent to man has to be. The 'property' indicated in the having
 [avoir] of the having-to-be [de l'avoir-a-etre] measures all that
 which is irrecusable-irrecusable to the point of dying-in the
 strict obligation to be, included in the to of the to be. "4
-
 
 rosino defines in the following way: "Levinas's text repeats itself,
 but it is precisely in this repetition that it must be read. In this rep-
@@ -839,7 +832,7 @@ what defines it as "here below," i.e., the sky or the heavens. Lev-
 inas's intention is clearly to suggest by "ici-bas" the world in which
 Dasein finds itself and for which it feels concern. -Trans.]
 
- The French "du moi asoi-meme" reads literally, "of the me
+The French "du moi asoi-meme" reads literally, "of the me
 to oneself." A few lines farther, Levinas adds, "It is therefore our in-
 timacy, that is, our presence to ourselves [notre presence a nous-
 memes]." In the first instance, it is not my presence to my-self [moi-
@@ -864,39 +857,34 @@ weight of the universe .... To be in-oneself, backed up
 against oneself ... is for the I to be in itself, lying in itself
 beyond essence.
 
-
      Therefore, the need for escape—whether filled with chimerical hopes or not, no matter!—leads us into the heart of philosophy. It allows us to renew the ancient problem of being qua being. What is the structure of this pure being? Does it have the universality Aristotle conferred on it? Is it the ground and the limit of our preoccupations, as certain modern philosophers would have it? On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait ac-compii of being and incapable of getting out of it? And, in these conditions, is excendence possible, and how would it be accomplished? What is the ideal of happiness and human dignity that it promises [see Rolland s Annotation 3]?
-
-
 
 . The soi-meme receives empha-
 sis as vulnerability and suffering in OB. -
 
- The feminine pronoun "elle" appears to refer to the
+The feminine pronoun "elle" appears to refer to the
 n6
- Notes to Page 70
+Notes to Page 70
 brutality of existence ("la brutalite de !'existence," both nouns be-
 ing feminine). Ambiguity arises because in the previous sentence
 "limitation" is also a feminine noun
 
-
-
-* Existence and Existents
+- Existence and Existents
 
 SUPERLATIVE , EX -- Later Note
 8 ex-cendence
 : an ex-cendence. But excendence and the Good necessarily have a foothold in being,
 and that is why Being is better than non-being.
 
-First model of subjectivity 
-hypostasis 
+First model of subjectivity
+hypostasis
 
 present positin == hypostasis
 the idea of Being in general in its
 impersonality so as to then be able to analyze the notion of the present and of position
 
 10
-le fait que il y a 
+le fait que il y a
 FAIRE -- fact
 AVOIR - To have
 
@@ -912,30 +900,59 @@ EVENT OF BIRTH vs REFLECTION
 We must then try to grasp that event of birth in phenomena which are prior to reflection.
 
 SUBSTANCE REFUSING
- attribute of their psychic substance, an intention of refusal, a refusing
-thought. It is to 
-
+attribute of their psychic substance, an intention of refusal, a refusing
+thought. It is to
 
 peculiar relationship one has
 with existence — birth as a relationship — must not be confused with a judgment.
-
 
 Existence drags behind it a weight — if only itself — which complicates the trip it takes.
 Burdened with itself — omnia sua secum portans — it does not have the serene calm of a
 sage of old
 
- It does not purely and simply exist. Its movement of existence which might
+It does not purely and simply exist. Its movement of existence which might
 be pure and straightforward is bent and caught up in itself, showing that the verb to be is
 a reflexive verb: it is not just that one is, one is oneself [on s'est].
 
-
-BEING AND HAVING 
-BEING AND DOING 
+BEING AND HAVING
+BEING AND DOING
 To clarify the connection we have caught sight of between being and action when we found a
 "one has to be" at the bottom of the "one has to do," and when the beginning of an action seemed
 to contain the fundamental structure of existence doubling up into being and having and
 succumbing under the burden of its having, we have to go further in the analysis of fatigue.
 
+hypostasis: having being doing
+19 hypostasis having and being
+If the present is thus constituted by the taking charge of the present, if the time-lag of fatigue
+creates the interval in which the event of the present can occur, and if this event is equivalent to
+the upsurge of an existent for which to be means to take up being, the existence of an existent is
+by essence an activity. An existent must be in act, even when it is inactive.
+
+it is the act of positing oneself on ground, it is rest inasmuch
+as rest is not a pure negation but this very tension of a position, the bringing about of a
+here.
+he fundamental activity of rest, foundation, conditioning, thus appears to be the
+very relationship with being, the upsurge of an existent into existence, a hypostasis. This
+entire essay intends only to draw out the implications of this fundamental situation.
+
+FACT WORLD GIVEN -- who gives?
+And the fact of being given is the world.
+
+MATTER
+Seeing objects as "material" — in the sense that we speak of
+"war material" — he has included them in the care for existing, which for him is the very putting
+of the ontological problem.
+
+positivity behind negativity
+To shake hands with a friend is to express one's friendship for him, but it is to
+convey that friendship as something inexpressible, and indeed as something unfulfilled, a
+permanent desire. The very positivity of love lies in its negativity. The burning bush that feeds the
+flames is not consumed.
+
+violence fails eating kissing and love bites
+In the random agitation of
+caresses there is the admission that access is impossible, violence fails, possession is refused.
+There is also the ridiculous and tragic simulation of devouring in kissing and love-bites
 
 - Jean Wahl 1947
   Levinas demonstrates explicit awareness to language in the 40s
