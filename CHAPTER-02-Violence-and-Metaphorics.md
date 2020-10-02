@@ -954,6 +954,19 @@ In the random agitation of
 caresses there is the admission that access is impossible, violence fails, possession is refused.
 There is also the ridiculous and tragic simulation of devouring in kissing and love-bites
 
+Note the writers mentioned -- Rimbaud, Rabelais
+
+26-7 inversion
+f. What comes from the outside
+illuminated is comprehended, that is, comes from ourselves.
+
+Light makes possible, then, this enveloping of the exterior by the inward,
+
+Nakedness of matter
+It presents them to us in their nakedness, that real
+nakedness which is not absence of clothing, but we might say the absence of forms, that
+is, the nontransmutation of our exteriority into inwardness, which forms realize.
+
 - Jean Wahl 1947
   Levinas demonstrates explicit awareness to language in the 40s
   In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
