@@ -967,6 +967,574 @@ It presents them to us in their nakedness, that real
 nakedness which is not absence of clothing, but we might say the absence of forms, that
 is, the nontransmutation of our exteriority into inwardness, which forms realize.
 
+Instead of arriving at the object, the intention gets lost in the
+sensation itself, and it is this wandering about in sensation, in aisthesis, that produces the
+aesthetic effect
+
+EX exoticism exceptional 
+exceptional aesthetics, the particular
+Reality is posited in them in its
+exotic nakedness as a worldless reality, arising from a shattered world.
+
+exocitism in artistic reality, to banish from it that soul to which
+the visible forms were subjected, and to remove from represented objects their servile
+function as expressions.
+
+32 sinsiter es gibt sinister There Is , Es Gibt.  Look at Giving 
+consummation holocaust adding everything up together
+n. Behind the luminosity of
+forms, by which being already relate to our "inside," matter is the very fact of the there is
+
+ yet inextinguishable "consummation" of being, which murmurs in the depths
+of nothingness itself we shall designate by the term there is
+
+It is no long given.
+It is no longer a world. What we call the I is itself submerged by the night, invaded,
+depersonalized, stifled by it. The disappearance of all things and of the I leaves what
+cannot disappear, the sheer fact of being in which one participates whether one wants to
+or not, without having taken the initiative, anonymously. Being remains, 
+
+ were swimming in the chaos of their existence.
+
+"Nausea," as a feeling for existence, is not yet a depersonalization; but
+horror turns the subjectivity of the subject, his particularity qua entity, inside out.
+
+ To kill, like to die, is to seek an escape from being, to go where freedom and negation
+operate
+
+its phantom return through the fissures
+through which one has driven it
+
+here is nothing, but there is being, like a field of forces. 
+
+to take refuge in oneself so as to withdraw from being,
+
+hallucinations of levinas insomnia
+
+In certain awakenings of delirium, in certain
+paradoxes of madness, we can surprise this impersonal "consciousness" into which insomnia
+sinks. 
+
+negation 
+39 opposition
+y. Consciousness, in its opposition to the unconscious, is not constituted by the
+opposition, but by this proximity, this communication with its contrary:
+
+40 standing
+ There is here something that stands out against knowing, that is a condition for
+knowing. 
+
+HAVING
+Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
+encumbering, but is a condition: consciousness is here. Th
+
+The here we are starting with, the here of position, precedes every act
+of understanding, every horizon and all time. It
+
+but of its stance, the
+event of its position, which refers only to itself and is the origin of fixity in general — the
+beginning of the very notion of beginning
+
+It is not situated in a space given beforehand; it is the irruption in anonymous
+being of localization itself.
+
+ takes place in consciousness as position. But position is the
+very event of the instant as a present.
+
+ The
+present is then a situation in being where there is not only being in general, but there is a
+being, a subject. Because the present refers only to itself, starts with itself
+
+If it lasted,
+it would make a legacy of itself. It would already have derived its being from a heritage
+and not from itself.
+
+each of these moments has a dignity unto its own 
+
+It thus can have no continuity.
+
+EXCEPTION
+Of itself time resists any hypo-stasis; the images of
+current and flux with which we explain it are applicable to beings in time, and not to time
+itself. Time does not flow like a river. But the present brings about the exceptional
+situation where we can give to an instant a name, and conceive it as a substantive.
+
+ The instant in which existence is both born and dies is followed by an
+instant in which existence is born, which inherits its legacy.
+
+The theory of continuous creation in Descartes and Malebranche refers, on the
+phenomenal level, to the incapacity of an instant to join up itself with the following
+instant
+
+. Each instant is a beginning, a birth. 
+
+it remains that of itself an instant is a relationship, a conquest,
+although this relationship does not refer to any future or past, nor to any being or event
+situated in that past or future. An instant qua beginning and birth is a relationship sui
+generis, a relationship with and initiation into Being.
+
+mastery and weight, materiality
+consists in the mastery the existent exercises on existence, but also in the weight
+of existence on the existent.
+
+What is essential is an instant is its stance. Yet this stop harbors an event.
+
+imprisons it in an
+identification. The present, free with respect to the past, but a captive of itself,
+
+It is the mobilization and coordination of sets of metaphor.  With respect to free and liberated, past and present, each of these terms has configurations 
+
+The return of the present to itself is the affirmation of the already riveted to itself, already
+doubled up with a self.
+
+
+ The present —
+the occurrence of an origin — turns into a being.
+
+first person, postion of instant
+. But at the same time the personal
+form of the cogito, the "I" of the "I think," imposes that certainty. The cogito is not a
+meditation on the essence of thought, but the inward relationship between the ego and its
+act, the unique relationship of the “I” with a verb in the first person form. 
+
+This self-reference of the present instant is possible through a stance taken at a site. 
+
+"FIRST SYLLABLE" -- ex 
+ To the notion of existence, where the emphasis is put on the first
+syllable, we are opposing the notion of a being whose very advent is a folding back upon
+itself, a being which, contrary
+
+It is not a relationship with an object,
+but with the verb to be, with the action of being. 
+
+ we question
+whether ecstasy is in fact the original mode of existence, whether the relationship
+currently called a relationship between the ego and being is a movement toward an
+outside, whether the ex is the principle root of the verb to exist.
+
+SUBSTANTIVE
+that of the very
+apparition of an existent, a substantive in the heart of this impersonal existence, which,
+
+Hypostasis, the apparition of a substantive,
+is not only the apparition of a new grammatical category; it signifies the suspension of
+the anonymous there is, the apparition of a private domain, of a noun.
+
+first person subject
+ An
+entity — that which is — is a subject of the verb to be, and thus exercises a mastery over
+the fatality of Being, which has become its attribute.
+Consciousness, position, the present, the "I," are not initially — although they are finally
+— existents. They are events by which the unnameable verb to be turns into substantives.
+They are hypostasis.
+
+subject's mastery, power, or virility are 
+
+riveted
+This impossibility for the ego to not be a
+self constitutes the underlying tragic element in the ego, the fact that it is riveted to its
+own being
+
+accidents
+In the flow of consciousness which constitutes our life in the world the ego maintains
+itself as something identical across the changing multiplicity of becoming. 
+
+It is there that the concept of
+knowing makes it possible to maintain the identity of substance under the variation of
+accidents
+
+verbal and nominal to be and to have 
+ For
+identity is something that belongs not to the verb to be, but to that which is, to a noun
+which has detached itself from the anonymous rustling of the there is. 
+Identification is in
+fact the very positing of an entity in the heart of the anonymous and all-invading being.
+
+Being me involves a bond' with
+oneself, an impossibility of undoing oneself. To be sure, a subject creates a distance from
+itself, but this stepping back is not a liberation.
+
+DEATH
+but that its death in the empty interval will have
+been the condition for a new birth
+
+RE-commencement
+ It is an exigency for a recommencement of being, and a hope in each
+recommencement of its non-definitiveness.
+
+
+disruption of simple negativity 58
+. He is what I am not
+ Intersubjective space is initially
+asymmetrical.
+that social exteriority is an original form of
+exteriority and takes us beyond the categories of unity and multiplicity which are valid
+for things
+
+I myself the poor the weak the pitiful
+For the
+intermediary of a father is required in order that we enter into fraternity, and in order that
+I be myself the poor one, the weak and pitiful. 
+
+ To
+simply say that the ego leaves itself is a contradiction, since, in quitting itself the ego
+carries itself along — if it does not sink into the impersonal.
+ Asymmetrical
+intersubjectivity is the locus of transcendence in which the subject,
+
+pregnant
+the concrete present, pregnant with all its past, already leaps
+toward the future; it is before and after itself
+
+ellipses and expressions
+"the fact of ...," "the event of ...," "the
+effecting of ...," aim to convey this transmutation of a verb into a substantive, and to
+express beings at the instant of their hypostasis, in which while still in movement they are
+already substances.
+
+ The true substantiality of a subject consists in its substantivity: in
+the fact that there is not only, anonymously, being in general, but there are beings capable
+of bearing names. 
+
+fact
+In other words, the present is the very fact that there is an existent.
+
+The
+present introduces into existence the preeminence, the mastery and the very virility of the
+substantive.
+Whatever be the
+obstacles existence presents to an existent and however powerless it may be, an existent
+is master of its existence, as a subject is master of its attribute. In an instant an existent
+dominates existence.
+
+, involves the possibility of existing at the t
+hreshold of a door
+behind which one can retire,
+
+Bataille 
+An entire philosophy, neglected only for pragmatic reasons, has as
+its aim the establishing of values that would permit individuals to raise them-
+selves above human class conditions. 
+
+Therefore it was necessary not only
+to create new values, but more precisely values able to fill the void left by God:
+hence a series of antireligious and ethereal values.
+
+The same double tendency is found in contemporary surrealism, which main-
+tains, of course, the predominance of higher ethereal values (clearly expressed
+by the addition of the prefix sur, the trap into which Nietzsche had already fallen
+with superman)
+
+* time and the other
+
+a   Its way of signi­
+fying, marked by the mystery of death, makes a detour by
+entering into the ethical adventure of the relationship to the
+other person.
+
+he mastery of the Ego over be­
+ing's anonymous there is, forthwith the reversal of the Self
+over the Ego, the encumbrance of the Ego by the self-same
+and, thus, a materialist materiality and a solitude of imma­
+nence, the irrémissible weight of being in work, pain, and
+suffering.
+
+that is, of
+the differences between the sexes in general—appeared to
+me as a difference contrasting strongly with other differ-
+enees, not merely as a quality different from all others, but
+as the very quality of difference
+
+
+Time and the Other
+
+It
+
+
+
+
+
+
+is thus the being in me, the fact that I exist, my existing, that
+constitutes the absolutely intransitive element, something
+without intentionality or relationship.
+
+
+. •The Latin word substantia, from which
+the English term is derived, is a literal translation of the Greek word hypos-
+tasis ("standing under"). 
+
+Jemeinigkeit10 precisely expresses the fact
+that existing is always possessed by someone
+
+The term "word" is surely upsetting because it is pejorative
+
+It already falls under the category
+òf the substantive.
+
+More exactly, the appearance of an existent is the very con­
+stitution of a mastery, of a freedom in an existing that by it­
+self would remain fundamentally anonymous. In order for
+there to be an existent in this anonymous existing, it is nec­
+essary that a departure from self and a return to self—that
+is, that the very work of identity—become possible.
+
+
+the present is a way of accom-
+plishing30 the "starting out from itself"
+
+One cannot come from oneself otherwise than by re­
+ceiving nothing from the past. 
+
+The hypos­
+tasis of the present, however, is only one moment of hypos­
+tasis; time can indicate another relationship between
+existing and the existent. T
+
+It results from the work
+of hypostasis. Solitude is the very unity of the existent, the
+fact that there is something in existing starting from which
+existence occurs. Th
+
+. Solitude is thus
+not only a despair and an abandonment, but also a virility,
+a pride and a sovereignty.
+
+ it is also a return to self
+
+ 3 the relationship with a double chained to
+the ego, a viscous, heavy, stupid double, but one the ego [le
+moi] is with precisely because it is me [moi]. This with is
+manifest in the fact that it is necessary to be occupied with
+oneself.
+
+
+ My being doubles with a hav­
+ing; I am encumbered by myself.
+
+
+The first freedom resultant from the fact that in
+anonymous existing an existent arises, includes as its price
+the very finality of the I riveted to itself.
+
+matter is the misfortune [malheur] of hypostasis.
+Materiality and solitude go together.
+
+From this comes the accent of greatness that stirs in a
+humanism springing from the economic problem; from
+this comes the very power that the demands of the working
+class possess to be elevated into a humanism.
+
+Economic struggle is al­
+ready on an equal footing with the struggle for salvation
+because it is founded in the very dialectic of hypostasis
+through which the first freedom is constituted.
+
+both things happen at once.
+
+we want both to recognize material life and its triumph over
+the anonymity of existing, and the tragic finality to which it
+is bound by its very freedom
+
+ When one smells a flower, it is
+the smell that limits the finality of the act. 
+
+It is absorp­
+tion of the object, but also distance with regard to it.
+The subject separates from itself
+
+9 It does not have a fundamental strange­ness. Its transcendence is wrapped in immanence. 
+
+
+ubject The alone, with solitude alone the due of existing the to the subject very over
+which it is master. This mastery over existing is the power'
+of beginning, of starting out from itself, starting out from
+itself neither to act nor to think, but to be.
+
+
+s an enchainment to self, the
+very enchainment of identification. Concretely, the rela­
+tionship of identification is the encumbrance of the ego by
+the self, the care that the ego takes of itself, or materiality.
+
+The subject is ab­sorbed in the object it absorbs, and nevertheless keeps a distance with regard to that object
+ 
+
+wrong metaphors; cohen  the nascent kernel of Levinas' thought—hidden within the husks of Heideggerian ontology
+
+ but to the fact that death is ungraspable, that it marks the end of the subject's virility and heroism
+
+ Had not the witches predicted that a man of woman born could do
+nothing against Macbeth? But here is Macduff, who was not of woman born. Deat
+STILL LOOK UP MACBETH  son of life
+
+To die is to
+return to this state of irresponsibility, to be the infantile
+shaking of sobbing.
+
+
+ Death be­ comes the limit of the subject's virility the virility made possible by the hypostasis at the heart of anonymous be­ing,
+
+
+ we are no longer able to be able [nous ne 'pouvons plus pouvoir']A It is exactly thus that the subject loses its very mastery as a subject.
+
+A plurality insinuates itself into the very exist­ing of the existent,
+
+approach of death remained one of the mo­dalities
+
+u­ture is totally different from spatial exteriority precisely through the fact that the future is absolutely surprising.
+
+ It is a matter of showing that creation itself pre­supposes an opening onto a mystery. T
+
+ time is essentially a new birth.
+
+alterity appears as a nonreciprocal relationship—that is, as contrasting strongly with contemporaneousness. The Other as Other is not only
+an alter ego: the Other is what I myself am not
+
+ the weak, the poor, "the
+widow and the orphan,"64 whereas I am the rich or the
+powerful.
+
+cohen:  To grasp alterity outside even negativity, and thus in a truly positive "sense," is perhaps the essence of Levinas' entire effort. See, in particular, the section entitled "Transcen­dence is Not Negativity" in Totality and Infinity, pp. 40-42; and the Preface,
+
+ Is there not a situation where alterity would be borne by a being in a positive sense, as essence? 
+
+??? The difference
+between the sexes is a formal structure, but one that carves
+up reality in another sense and conditions the very possi-
+büity of reality as multiple, ???
+Neither is the difference between the sexes the duality of
+two complementary terms, for two complementary terms
+presuppose a preexisting whole
+
+but a mode of being that consists
+in slipping away from the light.
+
+ The feat of being refractory to our power is not a power
+greater than ours.
+
+ The transcendence of the feminine consists in withdrawing elsewhere, which is a movement opposed to the movement of consciousness.
+ 
+ If one could possess, grasp, and
+know the other, it would not be other. Possessing, know­
+ing, and grasping are synonyms of power.
+
+ego that inevitably returns to itself? How can the ego be­
+come other to itself? Th
+
+The son is an ego, a person. Lastly, the alterity of the son is
+not that of an alter ego. P
+
+* TI
+
+ Can one thus undo the inevitable dogmatism that gathers
+up and gauges an exposition in pursuit of its theme? 
+
+
+perspectivism
+a term can remian absolutely at the point of departure of relationship only as I
+T he alterity, the radical heterogeneity nf the other, is possible only if
+the other is other with respect to a term whose essence is to remain at the
+point of departure, to serve as entry into the relation, to be the same not
+relatively but absolutely. A term can remain absolutely at the point of
+departure of relationship only as I.
+T o be I is, over and beyond any individuation that can be derived from
+a system of references, to have identity as one’s content. T he I is not a
+being that always remains the same, but is the being whose existing
+consists in identifying itself, in recovering its identity throughout all that
+happens to it. I t is the primal identity, the primordial work of identifi­
+cation.
+
+T h e I is identical in its very alterations.
+
+40 Alterity is possible only starting from me
+
+50-51 FACE OF OTHER DEFINED AS EXCESS
+
+T he way in which the other presents
+himself, exceeding the idea of the other in me, we here name face. 
+
+but expression: the existent breaks
+through all the envelopings and generalities of Being to spread out in
+its “form” the totality of its “content,” finally abolishing the distinc­
+tion between form and content.
+
+ I t expresses itself.
+
+ This moral experience, so commonplace, indicates a metaphysical
+asymmetry: the radical impossibility of seeing oneself from the outside
+and of speaking in the same sense of oneself and of the others, and
+consequently the impossibility of totalization— and, on the plane of social
+experience, the impossibility of forgetting the intersubjective experience
+that leads to that social experience and endows it with meaning (as, to
+believe the phenomenologists, perception, impossible to conjure away,
+endows scientific experience with meaning)
+
+LEVINAS DESCRIBES TWO TYPES OF SEPARATIONS OF MOMENT: FROM MOMENT TO MOMENT.  WITHIN EACH MOMENT
+T h at there could be a chronological order
+distinct from the “logical” order, that there could be several moments
+in the progression, that there is a progression—here is separation.
+
+54  FIRST MOMENT, SECOND MOMENT  
+nt. T he posteriority of the anterior— an in­
+version logically absurd— is produced, one would say, only by memory
+or by thought.
+
+the A fter or
+the Effect conditions the Before or the Cause: the Before appears and
+is only welcomed. 
+
+T h at there could
+be this instant of sheer youth,
+
+T he being that thinks at first seems to present itself, to a gaze that
+conceives it, as integrated into a whole. In reality it is so integrated only
+once it is dead. 
+
+ Totalization is accom­
+plished only in history—in the history of the historiographers, that is,
+among the survivors. I t rests on the affirmation and the conviction
+that the chronological order of the history of the historians outlines the
+plot of being in itself, analogous to nature. 
+
+ for the totalization of history to not be the ultimate schema of
+being, it is necessary that death which for the survivor is an end be not
+only this end; it is necessary that there be in dying another direction than
+that which leads to the end as to a point of impact in the duration of
+survivors. 
+
+56 MEMORY AS REMEMBRANCE REBIRTH
+
+Memory recaptures and reverses and suspends what is already accom­plished in birth — in nature. Fecundity escapes the punctual instant of
+death. 
+
+56 RESURRECTION
+In the totality of the historiographer the death of the other is an end,
+the point at which the separated being is cast into the totality,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 - Jean Wahl 1947
   Levinas demonstrates explicit awareness to language in the 40s
   In the 1940s, Levinas displays this extraordinary attention to linguistic detail by noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
