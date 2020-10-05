@@ -29,6 +29,7 @@ concept as birth
   - [Water Water The Fourfold Verter](#water-water-the-fourfold-verter)
   - [Radical Empiricism](#radical-empiricism)
   - [시](#시)
+  - [Chronology](#chronology)
   - [Metaphor as Childbirth](#metaphor-as-childbirth)
   - [Pregnant Tropes](#pregnant-tropes)
   - [Eternal Reversion of the Other](#eternal-reversion-of-the-other)
@@ -465,6 +466,13 @@ etition, the writing does not progress, it deepens." At least in potential these
 
 
 Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  in determinate and specific order according to a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.  This curvature of intersubjective space that gives rise to a four separate vectors of relationship between the two parties that maintain the relationship such that different effects are produced within each repititon of his thematics.  Transformation of the ideas, of the constellations of metaphors in determinate manner -- four registers are loosely (a) inverter: I look up at the Other (b) subverter: The other looks down at me (c) perverter: I look down at the Other (d) reverter: the Other looks up at me.  Not a simple reflexivity but different effects are produced in this 
+
+Chronology
+----------
+
+Given that the production of the metaphorics of Levinas occur over time in his writing, as Jacques Rolland pointed out the repeat themsleves, it is useful to work through a chronology of the way that thematics are produced in his text.  Then the motifs are abstracted and transformed,  the etymological roots are extracted and reworked,  are articulated in the verbalization, putting the events of being into language.  At various junctures we will encouter terms which  were anticipated by previous works and conjencture to waht extent these further elaborations were deliberate, unconsicous expressions of the representations of dead works of other writers and speakers concretized in the materiality of language.     Directionality of the inheritance is at the question here.  Levinas speaks of this himself.  Inheritance of the past in the present or whether the future was anticipated by the present are the same question.  The question here is that of anterior posterity 
+ "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "
+
 
 
 PERSPECTIVISM
