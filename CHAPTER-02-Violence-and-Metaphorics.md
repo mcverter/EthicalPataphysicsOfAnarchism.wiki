@@ -445,6 +445,8 @@ What does it mean to affix a collective noun, a label or deisgnation or signific
 
 But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom. Did not Levinas begin a marrano writing, a mbwakela, a Jew hiding in plain sight. Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert" (Book of Margins, Edmond Jabes). Already the sand ruins the garden.
 
+Throughout his writing 
+
 PERSPECTIVISM
 . The relation between the self and the other is fundamentally asymmetrical and
 nonreciprocal. T
@@ -1511,6 +1513,25 @@ death.
 56 RESURRECTION
 In the totality of the historiographer the death of the other is an end,
 the point at which the separated being is cast into the totality,
+ and at which, consequently, dying can be passed through and past, the point from which the separated being will continue by virtue of the heritage his existence had amassed. 
+ But the psychism extracts an existence resistant
+to a fate that would consist in becoming “nothing but past” ; 
+ death is consequently not reduci­ble to the end of a being. W hat “still remains” is totally different from
+the future that one welcomes, that one projects forth and in a certain
+measure draws from oneself. where a triumph over death can have
+meaning. T his triumph is not a new possibility offered after the end of
+every possibility—but a resurrection in the son in whom the
+
+DEAD TIME
+consists in being between two times. W e propose to call this dimension
+dead time. T
+
+67 BURGLARY 
+interiority as though by burglary; the other is surprised in his intimacy,
+where, like the personages of history, he is, to be sure, exposed, but does
+not express himself.7 W orks signify their author, but indirectly, in the
+third person.
+
 
 
 
