@@ -491,28 +491,49 @@ Language correlates the Cartesian subjectivity with the positionality of substan
 Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted".  Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage.  and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it."  "We do not stand before the fact--we are this fact."  What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped.  We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
 
 
+RPH
+This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point.   The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism 
 
-7 56 135
-tfacticity: ♦ Faktizitat
-(fttu H . 7, 56, 135)
-H. 56, 59, 72 n. i, 120, 128, 135, 145,
-179,181,190-193, 222, 229, 231,
-250, 252, 275f, 284, 298, 314,
-316, 328, 348, 350, 404
-factual, factuality: ♦ tatsachlich
+The fait accompli, swept along by a
+fleeing present, forever evades man's control, but weighs heavily on his
+destiny. Time, which is a condition of human existence, is above all a
+condition that is irreparable. The fait accompli, swept along by a
+fleeing present, forever evades man's control, but weighs heavily on his
+destiny. True freedom, the true beginning would require a
+true present, which, always at the peak of a destiny, forever recom-
+mences that destiny.
+
+A variety of ways that this is responded to.  The Jewish way is remorse, a term that he will return to after a metaphorical-semantic meditation on the ethical phenomenology of eating, re0-morse.  
+"Remorse-the painful expression of a radical powerlessness to redeem the irreparable- heralds the repentence that generates the pardon that redeem"
+
+Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.  
+
+
+being bound to one's own body is the foundation of being
+ the adherence of the body to the self is "an adherence that one does not escape and that no metaphor can confuse with the presence of an external object"  note the odd placement of metaphor as a method of separation of externality.  
+The mysterious urgings of the blood, the appeals of heredity and the past for which the body serves as an enigmatic vehicle, Man's essence no longer lies in freedom,
+but in a kind of bondage [enchainement]
+
+SPIRIT IS NOT THE CONCRETE, ALTERNATIVE BEYOND IT ,  FACTICITY IS MAKING CONCRETE
+A society based on consanguinity immediately ensues from this concretization of the spirit. RACISM  just as he is linked by birth to all those who are of his blood.
+
+The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. 
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+==========
 poetic playfulness of the prose, both poetry and ethical are equally dimensions of the 
-
-
-
-
-
-
-
 
 
 
@@ -557,33 +578,7 @@ CHRONOLOGY
 
 EXPRESSIONS
 
-- CPS commentary
-  Levinas saw in Heidegger's
-  philosophy the primacy of concrete man.
 
-It is this experience of irremissible necessity, of anan-
-ke, of the impossibility of flight or refuge, which characterizes the experience of Jewish
-being.
-
-. Possibility, in its purest sense, and as end in
-itself, defines this sense of bondage, as in obligation as well as religion. For Heidegger,
-the concrete body and blood are religious.
-
-- Substitution quote on es gibt
-  irony as method
-  parody of term
-  Here is the path taken by the author of this book: an analysis
-  which feigns the disappearance of every existent - and even of the
-  cogito which thinks it - is overrun by the chaotic rumbling of an
-  anonymous 'to exist', which is an existence without existents and
-  which no negation manages to overcome. There is - impersonally -
-  like it is raining or it is night? None of the generosity which the
-  German term <es giht' is said to contain revealed itself between 1933
-  and 1945. This must be said! Enlightenment and meaning dawn
-  only with the existents rising up and establishing themselves in this
-  horrible neutrality of the there is. They are on the path which leads
-  from existence to the existent and from the existent to the Other, a
-  path which delineates time itself.4
 
 RPH
 elementary force, elementary feelings
@@ -607,8 +602,8 @@ binding
 to which he was bound was not added to him but formed the very foundation of his being. This paradoxical requirement is one that the experience of our bodies seems to
 fulfill.
 
-The is not a or accident that relates us to
-body only happy unhappy the implacable world of matter. Its adherence to the Self is of value in itself
+The body is not only  a happy or unhappy accident that relates us to
+ the implacable world of matter. Its adherence to the Self is of value in itself
 It is an adherence that one does not escape and that no metaphor can confuse with the presence of an external object;
 
 chained to the body.
@@ -624,6 +619,12 @@ Chained to his body, man sees himself refusing the power to escape
 from himself.
 
 . The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. Here the universal order is not established as a consequence of ideological expansion; it is that very expansion that constitutes the of a world of masters and slaves. Nietzsche's will to which unity power,modern Germany is rediscovering and glorifying, is not only a new ideal; it is an ideal that simultaneously brings with it its own form of universalization: war and conquest.
+
+
+
+On Escape 
+
+
 
 - On Escape
   ''And, thanks to Heidegger, our ears have been educated
@@ -876,6 +877,27 @@ ing feminine). Ambiguity arises because in the previous sentence
 "limitation" is also a feminine noun
 
 - Existence and Existents
+
+
+- Substitution quote on es gibt
+  irony as method
+  parody of term
+  FROM SUBSTITUTION 
+  Here is the path taken by the author of this book: an analysis
+  which feigns the disappearance of every existent - and even of the
+  cogito which thinks it - is overrun by the chaotic rumbling of an
+  anonymous 'to exist', which is an existence without existents and
+  which no negation manages to overcome. There is - impersonally -
+  like it is raining or it is night? None of the generosity which the
+  German term <es giht' is said to contain revealed itself between 1933
+  and 1945. This must be said! Enlightenment and meaning dawn
+  only with the existents rising up and establishing themselves in this
+  horrible neutrality of the there is. They are on the path which leads
+  from existence to the existent and from the existent to the Other, a
+  path which delineates time itself.4
+
+
+
 
 SUPERLATIVE , EX -- Later Note
 8 ex-cendence
