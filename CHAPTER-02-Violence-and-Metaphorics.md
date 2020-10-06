@@ -429,7 +429,7 @@ Look at etymological roots
 
 After Derrida's close reading of the metaphors Levinas uses in his first book, Levinas's second major work Otherwise Than Being displays a new level of self-awareness towards his use of language. Throughout the text, Levinas repeatedly meditates on linguistic parts of speech and seems to be dropping hints about "radical empiricism", the empiricism of word roots, which seemingly winks back to Derrida's discussion of "etymological empiricism". In this text, Levinas largely abandons the almost biblical storytelling of creation and resurrection but the narrative is always implicit in everything he writes and the same metaphorics reoccur under new transformations -- as mentioned above "hypostasis" reoccurs as "substitution". Additionally, Levinas explicitly refers to both metaphors and tropes in this work and uses each in a metaphorical or tropological manner.
 
-The semantics of these metaphors are mapped directly to etymological wordplay. For example the Indo-European etymological root "STA", to stand or set in place, has played a fundamental role in philosophy, rooting fundamental concepts such as "substance" and "existence" as well as "VorSTEllung" and specialized Hedgerows terminology such as "GeSTEll". Levinas employs these etymological roots in a deliberate manner, describing the Self in its material concreteness as a "hypostasis" but shifting towards "destitution" when describing the Other's materiality (NB: After inspecting the original, I see that "destitution" is the translator's rendering of "miser", so I will have to rework this example); in his later work Levinas refers to this same moment as a "substitution". It would be worthwhile to index within the work of Levinas (1) The etymological roots; (2) The morphological transformation of these roots; (3) The correspondence between semantic groupings (egg: metaphors of the family) and etymological roots; (4) the coordination of various constellations of terms. Most obviously Levinas arrays terms "amphibological" in the sense that each term is paired with its opposite, such that the Other is described both in terms of its Height and its Destitution. Beyond this, terms seem to be coordinated in specific ways that should be indexed. (5) I am currently developing a software project to map some of these interrelations. I could actually use some help with the envisioning of it. (https://github.com/mcverter/EthicalPataphysicsOfAnarchism/tree/master/RadicalEmpiricism)
+The semantics of these metaphors are mapped directly to etymological wordplay. For example the Indo-European etymological root "STA", to stand or set in place, has played a fundamental role in philosophy, rooting fundamental concepts such as "substance" and "existence" as well as "VorSTEllung" and specialized Hedgerows terminology such as "GeSTEll". Levinas employs these etymological roots in a deliberate manner, describing the Self in its material concreteness as a "hypostasis" but shifting towards "destitution" when describing the Other's materiality (NB: After inspecting the original, I see that "destitution" is the translator's rendering of "miser", so I will have to rework this example); in his later work Levinas refers to this same moment as a "substitution". It would be worthwhile to index within the work of Levinas (1) The etymological roots; (2) The morphological transformation of these roots; (3) The correspondence between semantic groupings (egg: metaphors of the family) and etymological roots; (4) the coordination of various constellations of terms. Most obviously Levinas arrays terms "amphibological" in the sense that each term is paired with its opposite, such that the Other is described both in terms of its Height and its Destitution. Beyond this, terms seem to be coordinated in specific ways that should be indexed. (5) I am currently developing a software project to map some of these interrelations. I could actually ugse some help with the envisioning of it. (https://github.com/mcverter/EthicalPataphysicsOfAnarchism/tree/master/RadicalEmpiricism)
 
 See [Exceptional Examples](#exceptional-examples) below
 
@@ -450,7 +450,8 @@ Throughout his writing , Levinas shows a great deal of attention to his language
 Cohen states that “the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (<em>EHG</em> 183).
 
 However, the apparent synchronic dimension is always/already perverted by a the historical materiality that betrays the diachrony of the words themselves.  Most obviously Levinas rei 
- Words signify beyond their conceptual semantics because they already mailtain their a material density unto themselves. We are born into a language
+ Words signify beyond their conceptual semantics because they already mailtain their a material density unto themselves. post-kantian in the sense that the theory of the and the thing there is a certain chasm.  thing in itself is fundamentally unknowable to us but because of its ultramateriality, that it is too dense with meaning.   
+  We are born into a language
 not that language is the house of being in a heideggerean sense but rather that whenever we speak we do so in words that have been an accretion, a concretization, sedimentary of speech and writing, the phrases of shakespeare becoming commonplace expressions, or the way that memes and phrases resonate and repeat throughout the web, and that occasional disputes crop up over who innovated a phrase.
 what speaks through language is the others and other peoples usage of language 
 When we speak or write, our sentences are born into a context where words already mean anything, where they contain a history and a materiality. The diachronic dimension  can be perceived on three axes: within the history of philosophy,  over the course of Levinas's publishing history, and within his texts.   Most obviosuly the material density of the Levinas's terminology is indicated by the fact that he picks technical vocabulary from the history of philosophy, either directly from Plato ("kath auto"), Heidegger (disclosure), or Hegel (totality)  either by directly adopting this words or by perverting their meanings or by translating them and perverting them. Most famously, Levinas adopts For example, Heidegger's notion of a generous *es gibt* (it gives) by translating it, romancing it into the the il y a (it has there "there is" in French) and describing it as a horror from which one seeks to exit, but also describes there own economy of gift within the public impersonal realm constituted by the field of forces.  More complicated, maxims such as "ethics are first philosphy" are already explicit terms in a dialogue with Aristotle's prote we must think through not only the metaphysical traditions of <em>protē philosophia</em> in Aristotle and <em>prima philosophia</em> in Descartes, as well as the entire terminology of "primordiality" or "fundamental" within Heidegger, and indicates his dialogue clearly with other Saussure and structuralism explicitly through his theory of signs and signification.   
@@ -465,36 +466,60 @@ but it is precisely in this repetition that it must be read. In this rep-
 etition, the writing does not progress, it deepens." At least in potential these ideas exist perhaps only in the strucutre of language itself -- these motifs of contnuous creation and "birth" is so commonplace even before he explicitly commences thematizing it even in the 30s whether this is an inheritance from Bergsonism and creation or simply the way we talk about things.  In later work he exlicitly thematizes it as such 
 
 
-Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  in determinate and specific order according to a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.  This curvature of intersubjective space that gives rise to a four separate vectors of relationship between the two parties that maintain the relationship such that different effects are produced within each repititon of his thematics.  Transformation of the ideas, of the constellations of metaphors in determinate manner -- four registers are loosely (a) inverter: I look up at the Other (b) subverter: The other looks down at me (c) perverter: I look down at the Other (d) reverter: the Other looks up at me.  Not a simple reflexivity but different effects are produced in this 
+Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  in determinate and specific order according to a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.  . The relation between the self and the other is fundamentally asymmetrical and
+nonreciprocal. T This curvature of intersubjective space that gives rise to a four separate vectors of relationship between the two parties that maintain the relationship such that different effects are produced within each repititon of his thematics.  Transformation of the ideas, of the constellations of metaphors in determinate manner -- four registers are loosely inverter (a) inverter: I look up at the Other (b) subverter: The other looks down at me (c) perverter: I look down at the Other (d) reverter: the Other looks up at me, correspondign to fourfold of the PaRDeS, religious erotic prophetic ethical.
+.  Not a simple reflexivity but different effects are produced in this 
 
 Chronology
 ----------
 
 Given that the production of the metaphorics of Levinas occur over time in his writing, as Jacques Rolland pointed out the repeat themsleves, it is useful to work through a chronology of the way that thematics are produced in his text.  Then the motifs are abstracted and transformed,  the etymological roots are extracted and reworked,  are articulated in the verbalization, putting the events of being into language.  At various junctures we will encouter terms which  were anticipated by previous works and conjencture to waht extent these further elaborations were deliberate, unconsicous expressions of the representations of dead works of other writers and speakers concretized in the materiality of language.     Directionality of the inheritance is at the question here.  Levinas speaks of this himself.  Inheritance of the past in the present or whether the future was anticipated by the present are the same question.  The question here is that of anterior posterity 
  "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "
+metaphorics at work in and through Levinas
+at a certain point he becomes conscious of them as such. metaphorics are derived from the writers he is considering and from the entirety of the philosophical history and linguistic history
+
+The most immediate language that Levinas reappropriates is from the authors who he is already engaged in discussion with.  The places to enter Levinas is probably Husserl but start with Heidegger, for whom Levinas was the first person to introduce into French to Sartre and others in his 1932 essay Martin Heidegger et l'ontologie.  In this essay Levinas is not thematizign language as such but an engagement with Heidegger is invitably a meditation on the resonances of languages and a curiousity about linguistic roots.  Levinas demonstrates several vectors of this linguistic curiousity.  He is self conscious about his own translation, apologizing for his   own language claiming that his argument "Obliged to resort to barbarisms, we translate" .  Awareness of the language of Heidegger is a barbarism, something that is foreign to language.  Another foreignnness of the language.  Etymological roots, 
+Thus Levinas extends this language of heidegger and to parody his concets, that these parodies of Heidegger's terminology are also parodies of his younger self and his own attempts to translate Heidegger into a French idiom.  Witin his translation, he states that he is aware and conscious of the etymological roots of words defending of his transation of Heidegger's Zuhandenheit ("ready-to-hand") as the french "maniabilité" by noting "We have taken this term in its etymological sense", to transpose the root of the german "hand" and to transfer it to a french root "main".  LInguistic roots somehow correspond to ontological events , explaining Heidegger's revelation of inauthentic temporaity structures in everydayness. 
+And already
+expressions such as "always already," "in front of," and "next to"-all charged with the
+tragic sense which is that of solicitude-allow us to discern in them the ontological root
+of that which one calls in everyday life, 
+
+This essay also sees the introduction of numerous motifs that will recur in various guises throughout his work. Certain motifs which echo more persistently in later texts, such as those of birth and the stranger, may be acquired from Bergson or Jewish liturgy or simply the common inheritance of everyday language.  The thematics of Zuhandenheit will be denied in the descriptions of enjoyment, the language of the hand will recur in his description of labor and possessions, as well as the dynamics of giving, the hand that takes breath even culminating in the hand that takes the bread from one's own mouth to give it to the other "the form of a hand that gives even the bread taken from its own mouth."
+Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below.  
+
+Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted".  Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage.  and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it."  "We do not stand before the fact--we are this fact."  What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped.  We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
+
+
+
+7 56 135
+tfacticity: ♦ Faktizitat
+(fttu H . 7, 56, 135)
+H. 56, 59, 72 n. i, 120, 128, 135, 145,
+179,181,190-193, 222, 229, 231,
+250, 252, 275f, 284, 298, 314,
+316, 328, 348, 350, 404
+factual, factuality: ♦ tatsachlich
+
+
+
+
+
+poetic playfulness of the prose, both poetry and ethical are equally dimensions of the 
+
+
+
+
+
+
+
 
 
 
 PERSPECTIVISM
-. The relation between the self and the other is fundamentally asymmetrical and
-nonreciprocal. T
 
-religious erotic prophetic ethical
-
-poetic playfulness of the prose
 
 poetic and ethical are the same in derash
-
-CLAIM
-our dual claim here
-metaphorics at work in and through Levinas
-at a certain point he becomes conscious of them as such
-birth and newness
-metaphorics are derived from the writers he is considering and from the entirety of the philosophical history and linguistic history
-
-. when we
-whether there is an external referent to the words, whether there is an onomatapiea match up is dfferent =. reference theory of the denotative thoery. levinas has something on denotative.  
-post-kantian in the sense that the theory of the and the thing there is a certain chasm
 
 BERGO
 ellipses marking the breakages
@@ -528,58 +553,9 @@ or grave, becomes oppressed by itself, smothers in itself -T
 CHRONOLOGY
 
 - 1930s
-  MH Ontology
-  parody of heidegger is
-  self parody too
-  levinas is a translator of heidegger. a substitituion, of his words. metaphor, carrying words over from language to language
-  Rooting through Routing through his work of levinas
 
-TECHNNIQUE NOTES;
-
-TOPIC NOTES:
-
-- SUBJECT, SUBSTANCE, POSITION The concept of the subject, understood as a substance having a specific position in
-  the entire domain of being,
-  subject having to transcend itself'
-
-Substitution, trnslation,
-Obliged to resort to barbarisms, we translate by the word "temporalize" the German
-expression sich zeitigen. Like its German equivalent, it serves to highlight better the specific sense
-of time, which is not a "something" that exists or unfolds, but which is the very "effectuating" of
-existence.
-(There is no felicitous way of distinguishing in English between the infinitive used as a verbal noun and the present participle used substantively as there is in both German and French.)
-
-high / low borrowed from MH
-lowness Dasein (being
-right-there) [l'etre ici-bas]
-that consciousness transcends itself throughout its existence.
-
-Aware of Etymology 17. We have taken this term in its etymological sense to translate the word Zu-hand-enheit
-[readiness-to-hand].
-etymology
-
-FACTICITY, RIVETEDNESS
-fective disposition shows us the fact that Dasein is riveted to
-its possibilities, that its "right-there" is imposed upon it. In existing,
-ctivity" [effectivited] (Faktizitaiit). And the understanding an
-s of effectivity" [Hermeneutique de
-l'effectivite] (Hermeneutik der Faktizitiit)
-We do not stand before the
-fact--we are this fact. In
-
-This leap toward the eternal does not transcend this drama
-that it may give a new birth to persons; it does not transfigure the eternal by an act of grace
-come from beyond.
-But in the fact of man, Heidegger was seeking not the "foreign" [l'dtranger],
-not the object that reveals the introspection of psychologists, but effective existence
-understanding itself throughout its effectivit
 
 EXPRESSIONS
-And already
-expressions such as "always already," "in front of," and "next to"-all charged with the
-tragic sense which is that of solicitude-allow us to discern in them the ontological root
-of that which one calls in everyday life, which is plunged into a trivialized and inoffensive
-time, the past, the future, and the presen
 
 - CPS commentary
   Levinas saw in Heidegger's
