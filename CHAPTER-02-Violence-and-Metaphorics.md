@@ -494,6 +494,7 @@ Most significantly, he translates the conceptuatlity of Heidegger's facticity in
 RPH
 This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point.   The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism 
 
+FAIT ACCOMPLIT -- FACticity, DESTINY , HERACLITYS
 The fait accompli, swept along by a
 fleeing present, forever evades man's control, but weighs heavily on his
 destiny. Time, which is a condition of human existence, is above all a
@@ -571,54 +572,8 @@ rather than a contradiction. The paradox is illuminated by the phe-
 nomenon of nausea, where being, which is always already weighty
 or grave, becomes oppressed by itself, smothers in itself -T
 
-CHRONOLOGY
-
-- 1930s
 
 
-EXPRESSIONS
-
-
-
-RPH
-elementary force, elementary feelings
-
-original decision that makes them possible
-
-FAIT ACCOMPLIT -- FACticity, DESTINY , HERACLITYS
-Time, which is a condition of human existence, is above all a
-condition that is irreparable. The fait accompli, swept along by a
-fleeing present, forever evades man's control, but weighs heavily on his
-destiny. Time, which is a condition of human existence, is above all a
-condition that is irreparable. The fait accompli, swept along by a
-fleeing present, forever evades man's control, but weighs heavily on his
-destiny. True freedom, the true beginning would require a
-true present, which, always at the peak of a destiny, forever recom-
-mences that destiny.
-
-finality, starring anew
-
-binding
-to which he was bound was not added to him but formed the very foundation of his being. This paradoxical requirement is one that the experience of our bodies seems to
-fulfill.
-
-The body is not only  a happy or unhappy accident that relates us to
- the implacable world of matter. Its adherence to the Self is of value in itself
-It is an adherence that one does not escape and that no metaphor can confuse with the presence of an external object;
-
-chained to the body.
-The mysterious urgings of the blood, the appeals of heredity and the past for which the body serves as an enigmatic vehicle, Man's essence no longer lies in freedom,
-but in a kind of bondage [enchainement
-
-MAKING CONCRETE OF FACTICITY
-A society based on consanguinity immediately ensues from this concretization of the spirit. And then, if race does not exist, one has to invent it!
-
-BOUND BY BIRTH
-He is already linked to a certain number of these ideas, just as he is linked by birth to all those who are of his blood.
-Chained to his body, man sees himself refusing the power to escape
-from himself.
-
-. The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. Here the universal order is not established as a consequence of ideological expansion; it is that very expansion that constitutes the of a world of masters and slaves. Nietzsche's will to which unity power,modern Germany is rediscovering and glorifying, is not only a new ideal; it is an ideal that simultaneously brings with it its own form of universalization: war and conquest.
 
 
 
