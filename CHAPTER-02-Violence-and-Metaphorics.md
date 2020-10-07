@@ -486,7 +486,7 @@ tragic sense which is that of solicitude-allow us to discern in them the ontolog
 of that which one calls in everyday life, 
 
 This essay also sees the introduction of numerous motifs that will recur in various guises throughout his work. Certain motifs which echo more persistently in later texts, such as those of birth and the stranger, may be acquired from Bergson or Jewish liturgy or simply the common inheritance of everyday language.  The thematics of Zuhandenheit will be denied in the descriptions of enjoyment, the language of the hand will recur in his description of labor and possessions, as well as the dynamics of giving, the hand that takes breath even culminating in the hand that takes the bread from one's own mouth to give it to the other "the form of a hand that gives even the bread taken from its own mouth."
-Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below.  
+Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below, which intends to refer to the world of Dasien but invokesthe lowness the depth or the an inversion of height..  
 
 Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted".  Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage.  and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it."  "We do not stand before the fact--we are this fact."  What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped.  We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
 
@@ -509,6 +509,28 @@ A variety of ways that this is responded to.  The Jewish way is remorse, a term 
 
 Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.  
 
+fact of self-positing
+ It is that through which all powers and
+all properties are posited. The escape we envisage should look
+to us like the inner structure of this fact of self-positing [le fait
+de se poser]. We will attempt to discover escape in a state of af-
+fairs where the fact of self-positing is laid bare, freed from any
+consideration of natures, qualities, or powe
+ This problem is dictated by all that is revolting in the
+positing of being.
+ Is the positing [posi-
+tion] contained in all theoretical thought not distinct from the
+assertion of being? 
+Thereby, nausea posits itself not only as some-
+thing absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all
+the rest, without windows onto other things. N
+. Nausea carries its
+center of attraction within itself. And the ground of this posi-
+tion consists in impotence before its own reality, which never-
+theless constitutes that reality itself. 
+
+Rolland:  "du moi asoi-meme" reads literally, "of the me to oneself." A few lines farther, Levinas adds, "It is therefore our intimacy, that is, our presence to ourselves [notre presence a nous-memes]." In the first instance, it is not my presence to my-self [moi-meme] that is in question, the soi- of soi-meme is not posited as our identity or our ego or our moi. Our soi-meme is paradoxically material-though not the way a thing or a body is material; it is mater-
 
 being bound to one's own body is the foundation of being
  the adherence of the body to the self is "an adherence that one does not escape and that no metaphor can confuse with the presence of an external object"  note the odd placement of metaphor as a method of separation of externality.  
@@ -521,120 +543,137 @@ A society based on consanguinity immediately ensues from this concretization of 
 The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. 
 
 
+Returns to this thematics of the Fait Accomplit in On Escape
+
+Therefore, the need for escape-whether filled with chi-
+merical hopes or not, no matter!-leads us into the heart of
+philosophy. It allows us to renew the ancient problem of being
+qua being. What is the structure of this pure being? Does it
+have the universality Aristotle conferred on it? Is it the ground
+and the limit of our preoccupations, as certain modern philoso-
+phers would have it? On the contrary, is it nothing else than the
+mark of a certain civilization, firmly established in the fait ac-
+compli of being and incapable of getting out of it? ? And, in
+these conditions, is excendence possible, and how would it be
+accomplished? What is the ideal of happiness and human dig-
+nity that it promises [see Rolland's Annotation 3]?
 
 
+The brutality of its assertion [that of the fact of being]
+is absolutely sufficient and refers to nothing else. 
+ Iden-
+tity is not a property of being, and it could not consist in the
+resemblance between properties that, in themselves, suppose
+identity. Rather, it expresses the sufficiency of the fact of being,
+whose absolute and definitive character no one, it seems, could
+place in doubt
 
-
-
-
-
-
-
-
-
-
-==========
-poetic playfulness of the prose, both poetry and ethical are equally dimensions of the 
-
-
-
-PERSPECTIVISM
-
-
-poetic and ethical are the same in derash
-
-BERGO
-ellipses marking the breakages
-
-1. Levinas ends the sentence with an ellipsis to indicate that the
-   ongoing concern of philosophy with transcendence will be inter-
-   rupted, here, historically and, as it were, syntactically. The begin-
-   ning of the following paragraph announces the interruption,
-   which is none other than the possible end of discourses on infinite
-   being, brought about by the "modern sensibility" in philosophy
-   and elsewhere. -Trans.
-   The feminine pronoun "elle" appears to refer to the
-   n6
-   Notes to Page 70
-   brutality of existence ("la brutalite de !'existence," both nouns be-
-   ing feminine). Ambiguity arises because in the previous sentence
-   "limitation" is also a feminine noun
-
-ro. The French reads: "Placer derriere l'etre le createur, conr,:u
-a son tour comme un etre, ce n'est pas non plus poser le com-
-mencement de l'etre en dehors des conditions de l'etre deja consti-
-tute." Levinas is enumerating two cases where the problem of ori-
-gin is highlighted by the contradiction implicit in defining the
-beginning of being-whether as event or as creation-as a func-
-tion of a preexisting cause or of some being that preexists the emer-
-gence of being itself He is looking, as he will say, for a paradox
-rather than a contradiction. The paradox is illuminated by the phe-
-nomenon of nausea, where being, which is always already weighty
-or grave, becomes oppressed by itself, smothers in itself -T
-
-
-
-
-
-
-On Escape 
-
-
-
-- On Escape
-  ''And, thanks to Heidegger, our ears have been educated
-  to hear being in its verbal resonance, an unusual and unforget-
-  table sonority." 1 (WHERE IS THIS Preface to Proper Names)
-
-firmly established in the fait accompli of being and in-
-capable of getting out of it? And, in these conditions, is excendence
-[rising out of] possible, and how would it be accomplished? What
-is the ideal of happiness and human dignity that it promises? (56) 14
-
-of being riveted to its possibilities, mo
-
-The fundamental disposition mani-
-festing being qua being, which is announced in the feeling of
-being riveted or held fast is nausea.
-
-In nausea-which amounts to an impossibility of
-being what one is-we are at the same time riveted to ourselves,
-enclosed in a tight circle that smothers.
-What nausea manifests, ultimately, is being as the
-there is [ii ya} of the there is being [ii ya de ntre], when there is
-nothing yet [qu
-
-the fact of self-positing [se poser] is laid bare,
-
-LEVINAS
-The simplicity of the subject lies beyond the
-struggles that tear it apart and that, within man, set the "I"
-[mot] against the "non-I" [non-mot].
-
-all that is unforeseeable in them. His instinct for possession is an instinct for integration, and his im-
-perialism is a search for security. H
-
-the individual who does not yet belong to
-himself, but an autonomous person who, on the solid terrain he has conquered, feels liable to be mobilized-in every sense
-of the term. 2 P
-
+What is
+caught up in the incomprehensible mechanism of the universal
+order is no longer the individual who does not yet belong to
+himself, but an autonomous person who, on the solid terrain
+he has conquered, feels liable to be mobilized-in every sense
+of the term. 2 Put into question, this person acquires the
+poignant consciousness of a final reality for which a sacrifice is
+asked of him. Temporal existence takes on the inexpressible fla-
+vor of the absolute. 
 The elementary truth that there is bein~a
-being that has value and weight-is revealed at a depth that measures its brutality and its seriousness.
+being that has value and weight-is revealed at a depth that
+measures its brutality and its seriousness. The pleasant game of
+life ceases to be just a game. It is not that the sufferings with
+which life threatens us render it displeasing; rather it is because
+the ground of suffering consists of the impossibility of inter-
+rupting it, and of an acute feeling of being held fast [rive1
 
-the ground of suffering consists of the impossibility of interrupting it, and of an acute feeling of being held fast [rive1.
 
-faire effort of producing is dead labor
+facticity: 
+Thus, escape is the need to get out of oneself, that is,
+to break that most radical and unalterably binding of chains, the
+fact that the I [moil is oneself[soi-meme}.
+the chains of the I to the self [du moi a soi]. It is being it- self or the "one-self" from which
+break the chains of the I to the self [du moi a soi]. It is being it-
+self or the "one-self" from which escape flees, and in no wise
+being's limitation. In escape the I flees itself, not in opposition
+to the infinity of what it is not or of what it will not become,
+but rather due to the very fact that it is or that it becomes.
+On the contrary, is it nothing else than the
+mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it?
+The escape we envisage should look
+to us like the inner structure of this fact of self-positing [le fait
+de se poser]. W
 
-Does the created being not be
-come a burden, qua event inscribed in a destiny, for its creator?
+The fault consists not in the lack of pro-
+priety but almost in the very fact of having a body, of being
+there [s
 
+
+POSITING action
+Thereby, nausea posits itself not only as some-
+thing absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all
+the rest, without windows onto other things. N
+
+self-recognition as naked or a
+Shame arises each time we are unable to make others forget [faire oublier] our basic nudity. It is related to everything we would like to hide and that we cannot bury or cover up. The timid man who is all arms and legs is ultimately incapable of
+covering the nakedness of his physical presence with his moral
+person. Poverty is not a vice, but it is shameful because, like the
+beggar's rags, it shows up the nakedness of an existence inca-
+pable of hiding itself.
+
+nakedness as a process of self-manifestation
+What shame discovers [decouvre] is the be-
+ing who uncovers himself [se decouvre].
+
+
+Introduces new ideas the superlative and the excess the ex-cendence
 The ground of this
 theme is constituted-if one will pardon the neologism-by
-the need for excendence.
+the need for excendence. 4 Thus, to the need for escape, being
+appears not only as an obstacle that free thought would have to
 
-past fate
-rather it appears as
-an imprisonment from which one must get out.
+
+
+On Escape
+ 55
+surmount, nor even as the rigidity that, by inviting us to rou-
+tine, demands an effort toward originality; rather it appears as
+an imprisonment from which one must get out
+
+surpass superlative relationship to oneself
+If, like a process that is far from closing up on itself, pleasure appears in a constant surpassing of oneself, it breaks just at the moment where it seems to get out absolutely. It
+
+
+The ne-
+cessity of fleeing, in order to hide oneself, is put in check by the
+impossibility of fleeing oneself. W
+
+ And this
+despair, this fact of being riveted, constitutes all the anxiety of
+nausea. In nausea-which amounts to an impossibility of be-
+ing what one is-we are at the same time riveted to ourselves,
+enclosed in a tight circle that smothers
+
+fait d'avoir
+The fault consists not in the lack of pro-
+priety but almost in the very fact of having a body, of being
+there [see 
+
+weight, materiality
+ in other words, the
+impossibility of distinguishing, in this being, what takes on the
+weight [ of being] from that weight itself.
+
+Therefore, one might say,
+nausea reveals to us the presence of being in all its impotence,
+which constitutes this presence as such. It is the impotence of
+pure being, in all its nakedness. Therefore, ultimately, nausea
+also appears as a fact of consciousness that is "exceptional."
+
+. Eternity is
+just the intensification, or radicalization, of the fatality of that
+being, which is riveted to itself [lui-meme]. And there is a deep
+truth in the myth that says that eternity weighs heavily upon
+the immortal gods [see Rolland's Annotation 9]
 
 identity as a doubling
 the identity of being reveals its nature as en-
@@ -645,191 +684,30 @@ fact that the I [moil is oneself[soi-meme}.
 
 the chains of the I to the self [du moi a soi]. It is being it- self or the "one-self" from which
 
-but rather due to the very fact that it is or that it becomes. Its
-
-On the contrary, is it nothing else than the
-mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it?
+but rather due to the very fact that it is or that it becomes. 
 
 The escape we envisage should look
 to us like the inner structure of this fact of self-positing [le fait
 de se poser]. W
 
-need will allow us to discover,
-not a limitation of that being that desires to surpass its limits in
-order to enrich and fulfill itself, but rather the purity of the fact
-of being, which already looks like an escape.
 
-a kind of dead weight in the
-depths of our being, whose satisfaction does not manage to rid
-us of it.
-
-Pleasure is a process; it is the
-process of departing from being [processus de sortie de letre].
-
-surpass superlative relationship to oneself
-If, like a process that is far
-from closing up on itself, pleasure appears in a constant sur-
-passing of oneself, it breaks just at the moment where it seems
-to get out absolutely. It
-
-nakedness of person
-function of mask
-identity as
-unalterable presence to self
-Shame arises each time we are unable to make others for-
-get [faire oublier] our basic nudity. It is related to everything we
-would like to hide and that we cannot bury or cover up. The
-timid man who is all arms and legs is ultimately incapable of
-covering the nakedness of his physical presence with his moral
-person. Poverty is not a vice, but it is shameful because, like the
-beggar's rags, it shows up the nakedness of an existence inca-
-pable of hiding itself.
-And the nakedness of our body is not that of a material thing, antithesis of spirit, but the nakedness of our total being in all
-its fullness and solidity, of its most brutal expression of which
-we could not fail to take note
-
-What shame discovers [decouvre] is the be-
-ing who uncovers himself [se decouvre].
-
-Yet this effort is always already characterized as desperate:
-in any case, it is so for any attempt to act or to think. And this
-despair, this fact of being riveted, constitutes all the anxiety of nausea.
-
-As such, nausea discovers only the nakedness of being in
-its plenitude and in its utterly binding presence.
-The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there [s
-
-POSITING action
-Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all
-the rest, without windows onto other things. N
-
-Eternity is
-just the intensification, or radicalization, of the fatality of that
-being, which is riveted to itself [lui-meme]
-
-this work was the rehabilitation of the pre-
-sent, as performed by Lavelle against the "German philoso-
-/phers" for whom "the flow of time laid out, in some sense, the
-opaque density of being: in the wake of a persistent, unelim-
-inable past and before a future that is unknown but threaten-
-ing, there was nothing but a fleeting present where nothing al-
-lowed us to catch our breath, or assert ourselves as our own
-masters."
-
-rehabilitation of the present is the sole means by
-which to break the tragic play of time. Yet for Mr. Lavelle, the vic-
-tory over time is a stepping outside of time [sortie en dehors du
-temps]. Although the being that supports the subject might be
-pure act and in no way a substance, Mr. Lavelle's present is intem-
-poral
-
-ntologism in its broadest meaning
-remained the fundamental dogma of all thought. Despite all its
-subtlety, it remained prisoner of an elementary and simple
-principle, according to which one could think and feel only
-that which exists or is supposed to exist. A principle more im-
-perious than that of non-contradiction, since here nothingness
-itself-to the degree that thinking encounters it-gets clothed
-with existence, and so we must without restriction state, against
-Parmenides, that non-being is.
-
-Every civi-
+ Every civi-
 lization that accepts being-with the tragic despair it contains
 and the crimes it justifies-merits the name "barbarian"
 
-Paganism is a radical
-powerlessness to get out ofthe world. It consists not in denying spir-
-its and gods but in situating chem in the world. The Prime Mover,
-which Aristotle nevertheless isolated from the universe, was able to
-carry to the heights only the poor perfection of created things. Pa-
-gan morality is only the consequence of this basic incapacity to
-transgress the limits of the world. The pagan is shut up in chis
-world, sufficient unto himself and closed upon himself. He finds it
-solid and firmly established. He finds it eternal. He orders his
 
-But the reflection on the body leads us
-to wonder, nevertheless, whether it might not have yet another
-origin: Jewishness-in the sense in which Nazi anti-Semitism
-was able brutally to unveil, during these years, its precisely non-
-remittable quality. We must return to this. We are thinking of
 
-The pathetic destiny of being Jewish becomes a fatality. One
+RIVETED in Jewish writings
+
+ "Hitlerism is the greatest trial-an in-
+comparable trial-through which Judaism has had to pass ....
+The patthetic destiny of being Jewish becomes a fatality. One
 can no longer flee it. The Jew is ineluctably riveted to his Ju-
-daism" (p. 4).
-"In the bar-
-barous and primitive symbol of race ... Hitler recalled that
-one does not desert Judaism."
-
+daism" (p. 4)
 Might one not
 think, then, that it is the brutal revelation of being-Jewish, as
 being-riveted-to-Judaism as to that which one cannot desert,
-being-riveted-to-being
 
-"reduction of the human to the task of being." "The essance of
-being or being-in-question is in question in the being-there as
-having-to-be, which is the being of man. Man is: this is equiva-
-lent to man has to be. The 'property' indicated in the having
-[avoir] of the having-to-be [de l'avoir-a-etre] measures all that
-which is irrecusable-irrecusable to the point of dying-in the
-strict obligation to be, included in the to of the to be. "4
-
-rosino defines in the following way: "Levinas's text repeats itself,
-but it is precisely in this repetition that it must be read. In this rep-
-etition, the writing does not progress, it deepens." See Silvano Pet-
-rosino and J. Rolland, La verite nomade (Paris: Editions la Decou-
-verte, 1984).
-
-This is how Levinas translates Heidegger's term Dasein, or be-
-ing-there, in this study.
-[Note, however, that Levinas's use of the term "ici-bas" (rather
-than simply "ici" or "la") to translate the German da-, generally
-rendered in English by "there," enriches this "there" in a useful
-way. The French "ici-bas" literally means "here below" or "here on
-earth," and so, obliquely, it refers both to the human world and to
-what defines it as "here below," i.e., the sky or the heavens. Lev-
-inas's intention is clearly to suggest by "ici-bas" the world in which
-Dasein finds itself and for which it feels concern. -Trans.]
-
-The French "du moi asoi-meme" reads literally, "of the me
-to oneself." A few lines farther, Levinas adds, "It is therefore our in-
-timacy, that is, our presence to ourselves [notre presence a nous-
-memes]." In the first instance, it is not my presence to my-self [moi-
-meme] that is in question, the soi- of soi-meme is not posited as our
-identity or our ego or our moi. Our soi-meme is paradoxically mate-
-rial-though not the way a thing or a body is material; it is mater-
-ial in the way exposure and vulnerability is 'material,' i.e., open to
-being touched or harmed, or ashamed. It is experienced through
-sensation and affect (nausea and shame) rather than reflectively.
-And in the moment of being experienced, it is not reflected in an
-idealist sense as I-am-I. Yet soi-meme is also not an object. Hence
-Levinas can mean the same thing when he writes "presence of the
-ego to itself" and "our presence to ourselves." In the later work Oth-
-erwise than Being or Beyond Essence, Levinas will write:
-What we are here calling oneself [soi-meme], or the other in
-the same, where inspiration arouses respiration, ... pre-
-cedes this empirical order, which is part of being, of the uni-
-verse, of the State.... Here we are trying to express the un-
-conditionality of a subject, which does not have the status of
-a principle .... The self is a sub-iectum; it is under the
-weight of the universe .... To be in-oneself, backed up
-against oneself ... is for the I to be in itself, lying in itself
-beyond essence.
-
-     Therefore, the need for escape—whether filled with chimerical hopes or not, no matter!—leads us into the heart of philosophy. It allows us to renew the ancient problem of being qua being. What is the structure of this pure being? Does it have the universality Aristotle conferred on it? Is it the ground and the limit of our preoccupations, as certain modern philosophers would have it? On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait ac-compii of being and incapable of getting out of it? And, in these conditions, is excendence possible, and how would it be accomplished? What is the ideal of happiness and human dignity that it promises [see Rolland s Annotation 3]?
-
-. The soi-meme receives empha-
-sis as vulnerability and suffering in OB. -
-
-The feminine pronoun "elle" appears to refer to the
-n6
-Notes to Page 70
-brutality of existence ("la brutalite de !'existence," both nouns be-
-ing feminine). Ambiguity arises because in the previous sentence
-"limitation" is also a feminine noun
 
 - Existence and Existents
 
@@ -1528,6 +1406,55 @@ third person.
 
 
 
+
+
+==========
+poetic playfulness of the prose, both poetry and ethical are equally dimensions of the 
+
+
+
+PERSPECTIVISM
+
+
+poetic and ethical are the same in derash
+
+BERGO
+ellipses marking the breakages
+
+1. Levinas ends the sentence with an ellipsis to indicate that the
+   ongoing concern of philosophy with transcendence will be inter-
+   rupted, here, historically and, as it were, syntactically. The begin-
+   ning of the following paragraph announces the interruption,
+   which is none other than the possible end of discourses on infinite
+   being, brought about by the "modern sensibility" in philosophy
+   and elsewhere. -Trans.
+   The feminine pronoun "elle" appears to refer to the
+   n6
+   Notes to Page 70
+   brutality of existence ("la brutalite de !'existence," both nouns be-
+   ing feminine). Ambiguity arises because in the previous sentence
+   "limitation" is also a feminine noun
+
+ro. The French reads: "Placer derriere l'etre le createur, conr,:u
+a son tour comme un etre, ce n'est pas non plus poser le com-
+mencement de l'etre en dehors des conditions de l'etre deja consti-
+tute." Levinas is enumerating two cases where the problem of ori-
+gin is highlighted by the contradiction implicit in defining the
+beginning of being-whether as event or as creation-as a func-
+tion of a preexisting cause or of some being that preexists the emer-
+gence of being itself He is looking, as he will say, for a paradox
+rather than a contradiction. The paradox is illuminated by the phe-
+nomenon of nausea, where being, which is always already weighty
+or grave, becomes oppressed by itself, smothers in itself -T
+
+
+"reduction of the human to the task of being." "The essance of
+being or being-in-question is in question in the being-there as
+having-to-be, which is the being of man. Man is: this is equiva-
+lent to man has to be. The 'property' indicated in the having
+[avoir] of the having-to-be [de l'avoir-a-etre] measures all that
+which is irrecusable-irrecusable to the point of dying-in the
+strict obligation to be, included in the to of the to be. "4
 
 
 
