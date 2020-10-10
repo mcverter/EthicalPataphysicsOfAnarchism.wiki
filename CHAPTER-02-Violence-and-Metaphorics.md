@@ -422,14 +422,20 @@ See [Exceptional Examples](#exceptional-examples) below
 BEGIN DRAFT
 /====================================/
 
-According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet. "Levinas’s literary endeavors to write novels and poems. began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published. Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
+According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet. "Levinas’s literary endeavors to write novels and poems began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published. Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
 
-Is Chungsoo J Lee a "Levinasian"? Certainly not. He loves Blanchot as well. 그는 시인이다.
+Already the question appears:  How do we introduce Chungsoo J. Lee? Is he a "Levinasian"? Certainly not. He loves Blanchot as well. 그는 시인이다.
 
 What does it mean to affix a collective noun, a label or deisgnation or signification, upon such a unique individual? A collective noun as patronym, indicating one's inheritance from The Father? What does "Levinasian" mean? It is a team. For play or for war? How do they contest against the sons of other derided paternities: "Derridian" "Heideggerean" "Nietzschean"? One invisions the label "Levinasian" written black fire upon white fire, upon a sweatshirt advertising the college they are affiliated with, either as hopeful, undergraduate, masters, phd, adjunct, associate, assistant, full, chair, honorary, emeritus. After they wrestle in the Collesium of Discourse, do they shake hands? Do they shake hands beforehand?
 
 
-But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom. Did not Levinas begin a marrano writing, a mbwakela, a Jew hiding in plain sight. Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert" (Book of Margins, Edmond Jabes). Already the sand ruins the garden.
+But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom. Did not Levinas begin a marrano writing, that of a Jew hiding in plain sight, who refers so often to other thoughts and other thinkers through a reverse-epithetical *mbwakela*? Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert" (Book of Margins, Edmond Jabes)? 
+
+Already sand ruins the garden of PaRaDiSe.
+"Existence seems to him to be both irremediably eternal and doomed to pain: unceasingly,
+alas, we shall perhaps have to upturn the stony soil in some unknown land and to push at the
+heavy spade with our naked and bleeding foot." (Levinas, Existence and Existents)
+
 
 
 /====================================/
