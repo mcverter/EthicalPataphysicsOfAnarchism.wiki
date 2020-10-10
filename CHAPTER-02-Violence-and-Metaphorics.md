@@ -502,7 +502,7 @@ topic: FOURFOLD STRUCTURE (perverter, inverter, subverter, reverter)
 Once we understand the way that Levinas’s perspectives bend, we can begin to reflect upon the metaphorical networks that illuminate his work. Most frequently, Levinas indicates the double-sidedness of a phenomenological event by reversing a perspective. For example, to claim only that the Other is situated in an elevated state as the “Most High” is to miss the full dynamic mobilization of this metaphor. The “height” of the other is the hyperbolic correlate and the perspectival reversal of the “the upsurge of the self (<em>le surgisment de soi</em>) One becomes a subject of being [by] an exaltation, an’above being’” (<em>TI</em> 119, <em>TeI</em> 123). Keeping in mind that the French root “<em>sur</em>” means “over,” we can then understand why Levinas insists that we experience history as a “SURvivor” (<em>TI</em> 57), why infinity “SURpasses itself” (<em>TI</em> 103), and why fecund temporality is a “reSURrection” (<em>TI</em> 56). Through a different perspectival reversal, this height of separation can also be expressed as “an abyss within enjoyment itself” (<em>TI</em> 141), which becomes articulated as my “hypostasis” (<em>TO</em> 54–55) and the Other’s “destitution” (<em>TI</em> 78).
 
 
-topic: generation of gendered generation
+topic: genesis is continuous creation, generation of gendered generation
 ===========================================
 from where does this generation of being arise? concept birth
 a genderation of gendered generations
