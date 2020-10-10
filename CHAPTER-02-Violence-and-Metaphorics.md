@@ -1511,7 +1511,7 @@ etition, the writing does not progress, it deepens." At least in potential these
 
 The same language occurs over and over again, such as the motifs of "riveted" or enchainement that start in the 30s in several different contexts, to describe the identity and also a freedom and also a linguistic relationship between two verbs and also a structure of language itself. Each of these motifs, eating breathing working standing height weight familiarity, is reiterated yet placed into different constellations with each other in determinate and specific order according to
 
-    a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.
+a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.
 
 here bring in perspectivism? seems like an easy win.
 
