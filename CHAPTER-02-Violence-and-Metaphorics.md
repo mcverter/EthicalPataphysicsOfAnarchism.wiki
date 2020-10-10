@@ -464,6 +464,8 @@ END DRAFT
 BEGIN TOPICS
 /====================================/
 
+Much text has been taken from [Levinas, Perverter](https://theanarchistlibrary.org/library/mitchell-cowen-verter-levinas-perverter)
+
 topic: dimensionality (height and weight)
 =========================================
 Already the articulation of a set of metaphors are already obvious from the outset. The thematics of
