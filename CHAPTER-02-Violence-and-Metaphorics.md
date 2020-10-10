@@ -36,25 +36,6 @@ concept as birth
   - [Exceptional Examples](#exceptional-examples)
 - [HIGH // LOW](#high--low)
   - [End notes](#end-notes)
-    - [0](#0)
-    - [1](#1)
-    - [2](#2)
-    - [3](#3)
-    - [31](#31)
-    - [32](#32)
-    - [33](#33)
-    - [4](#4)
-    - [41](#41)
-    - [5](#5)
-    - [6](#6)
-    - [7](#7)
-    - [8](#8)
-    - [9](#9)
-    - [10](#10)
-    - [11](#11)
-    - [15](#15)
-    - [27](#27)
-    - [28](#28)
 - [FOR AL LINGIS](#for-al-lingis)
 
 - [Exceptional Examples](#exceptional-examples)
@@ -275,7 +256,7 @@ of distance and dislocation by emphasising these.
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts. Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is _polemos_ and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)]. Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)] but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from _mac_: son in Scottish and _beth_: house in Hebrew [[11](#11)]. One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white. One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
-187.            The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
+187.               The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general. Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first _arche_[[15](#15)]? Or the dynamic of _polemos_ is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the _polis_, casting us out into exodus from the Republic!
 
@@ -437,7 +418,7 @@ See [Exceptional Examples](#exceptional-examples) below
 
 [Table of Contents](#table-of-contents)
 
-According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet.  "Levinas’s literary endeavors to write novels and poems. began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published.  Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
+According to Chungsoo J. Lee, a scholar of Levinas, a true member of the Levinas Talumidim, Levinas always wanted to be a poet. "Levinas’s literary endeavors to write novels and poems. began in earnest as early as 1943 and lasted, as far as we can tell, until 1961 when Totality and Infinity was published. Indications are that he abandoned the literary endeavors, once his philosophical project of articulating the ethical consumed his life. " (Chungsoo J. Lee "Metaphor as Levinas’s Method Where ‘the Poetic Said’ meets ‘the Prophetic Said’")
 
 Is Chungsoo J Lee a "Levinasian"? Certainly not. He loves Blanchot as well. 그는 시인이다.
 
@@ -445,65 +426,61 @@ What does it mean to affix a collective noun, a label or deisgnation or signific
 
 But did The Poet ever disappear fully into The Philosopher, the lover of Greek wisdom. Did not Levinas begin a marrano writing, a mbwakela, a Jew hiding in plain sight. Did The Poet not reemege in dialogue with Edmond Jabes: "Il n’ya de trace que dans le desert" (Book of Margins, Edmond Jabes). Already the sand ruins the garden.
 
-Throughout his writing , Levinas shows a great deal of attention to his language. Many translators and commentators have noted this prominent fact and have drawn out the many resonances of his terms,  yet we still require a systematic exploration of the process by which the genealogical development of Levinas's texts.  Once we do this, we begin to appreciate the parameters of Levinas's text, the semantic and etymological relations among them, and the functional transformation of these relationships.  Given that Levinas's writing so often resounds paradoxically, that one can juxtapose two sentences even within the same text that seem to imply the opposite, one must distinguish from the start Levinas's employment of logical relations from the mode in which they are used in standard Aristotelian logic.  First of all, negation already implies relationship, in which each term maintains its own specific gravity, so opposites don't cancel each other out.  For this reason, the negation of a negation is neither a tautology nor a direct reflextion but a warped image produced by the light refracted by this gravity.  For this reason, claiming that "the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (EHG 183) or to reduce his thought to the maxim "The Other is the Most High" occludes many of the dynamics within Levinas's wordplay.  The phrase "central claim" should already give readers pause, as the idea of centrality seems incongruous with a philosopher who discusses "decentering" or "denucleation" at length.  The center of Levinas's text is often hard to pinpoint, and to identify one point as being more central often results in an image distorted by weight of that particular constellation of terms. Terms do become more prominent in Levinas's text but this is a function of frequency of usage, their periodicity of appearance, and resonances with other terms.  When one reads a proclamation such as "The Other is Most High", one must immediately understand that the dimension of height is already in relation to the dimensional depth of gravitational weight and that the superlative excess of "most" both animates this dynamic and is also related to the terminology of abasement.  
+Throughout his writing , Levinas shows a great deal of attention to his language. Many translators and commentators have noted this prominent fact and have drawn out the many resonances of his terms, yet we still require a systematic exploration of the process by which the genealogical development of Levinas's texts. Once we do this, we begin to appreciate the parameters of Levinas's text, the semantic and etymological relations among them, and the functional transformation of these relationships. Given that Levinas's writing so often resounds paradoxically, that one can juxtapose two sentences even within the same text that seem to imply the opposite, one must distinguish from the start Levinas's employment of logical relations from the mode in which they are used in standard Aristotelian logic. First of all, negation already implies relationship, in which each term maintains its own specific gravity, so opposites don't cancel each other out. For this reason, the negation of a negation is neither a tautology nor a direct reflextion but a warped image produced by the light refracted by this gravity. For this reason, claiming that "the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (EHG 183) or to reduce his thought to the maxim "The Other is the Most High" occludes many of the dynamics within Levinas's wordplay. The phrase "central claim" should already give readers pause, as the idea of centrality seems incongruous with a philosopher who discusses "decentering" or "denucleation" at length. The center of Levinas's text is often hard to pinpoint, and to identify one point as being more central often results in an image distorted by weight of that particular constellation of terms. Terms do become more prominent in Levinas's text but this is a function of frequency of usage, their periodicity of appearance, and resonances with other terms. When one reads a proclamation such as "The Other is Most High", one must immediately understand that the dimension of height is already in relation to the dimensional depth of gravitational weight and that the superlative excess of "most" both animates this dynamic and is also related to the terminology of abasement.
 
-Second,  so the proclamation "Ethics is First philosophy" is dangerous to undersand as a proclamantion in itself without looking at the myriad relationships they imply.  As explained above the first as somehow superior to the secondary but these apparent opposites are already in a complex relationship of mutual refraction.   Beyond this, ordinality does not work according the the rules of mathematical logic : zero does not follow one or one follow two or two follow three in a simple sequence, where each successive term can be deduced by adding an increment to it, but each of these numeric transitions is already a specific ethical relationship.  The difference between zero and one is the birth of a subjective first person from nothingness; the difference between one and two is the dyadic relationship with a second person, the difference between two and three is the introduction of the third person into this intimacy and with him the multiplicity of generality.  
+Second, so the proclamation "Ethics is First philosophy" is dangerous to undersand as a proclamantion in itself without looking at the myriad relationships they imply. As explained above the first as somehow superior to the secondary but these apparent opposites are already in a complex relationship of mutual refraction. Beyond this, ordinality does not work according the the rules of mathematical logic : zero does not follow one or one follow two or two follow three in a simple sequence, where each successive term can be deduced by adding an increment to it, but each of these numeric transitions is already a specific ethical relationship. The difference between zero and one is the birth of a subjective first person from nothingness; the difference between one and two is the dyadic relationship with a second person, the difference between two and three is the introduction of the third person into this intimacy and with him the multiplicity of generality.
 
-The apparent signification that Levinas's terminology would obtain in a synchronic system of logic because they are always/already perverted by the historical materiality that betrays the diachronous dimension of the words themselves.  A chasm obtains not merely between knowledge and the object of knowledge but also between words and their thematic meaning because the themes and meanings are already weighed down by their concrete gravity.  We are born into a dialogical universe of language, a house already furnished by terms that have been used by other speakers and writers, such that each word always/already freighted down within a sedimentary accredion of associations, relations, implications and significations.  What speaks through language is not, as Heidegger would have it, the pervasiveness of Being in which man exists, but the dead weight of the living history of other users of language. When I speak or write, my sentences are born into a context where words already have a meaning due to this historical materiality.  Within the work of Levinas, this diachronic dimension can be read on at least three axes: (1) within the history of philsophy, (2) over the course of Levinas's publishing history, (3) along the spatial distance that separates the diachronous writing and reading of words within each synchronically-published text. Levinas displays the first type of diachrony by elocuting his argument through the technical vocabulary from past philosphers, either by straighforwardly adopting their terminology such as Plato's "kath auto" or by perverting their meanings through translation, as when he substitutes the generous "there is" of ontology implicit in Heidegger's German "es gibt" by translating it into the impersonal French of an "il y a" and transposes the semantics of giving onto the third-person public realm.  When Levinas proclaims "ethics is first philosophy", Levinas invokes dialogues not only with the traditions of protē philosophia in Aristotle and prima philosophia in Descartes, but also the terminology of "priority" and the "primordial" within Heidegger. 
+The apparent signification that Levinas's terminology would obtain in a synchronic system of logic because they are always/already perverted by the historical materiality that betrays the diachronous dimension of the words themselves. A chasm obtains not merely between knowledge and the object of knowledge but also between words and their thematic meaning because the themes and meanings are already weighed down by their concrete gravity. We are born into a dialogical universe of language, a house already furnished by terms that have been used by other speakers and writers, such that each word always/already freighted down within a sedimentary accredion of associations, relations, implications and significations. What speaks through language is not, as Heidegger would have it, the pervasiveness of Being in which man exists, but the dead weight of the living history of other users of language. When I speak or write, my sentences are born into a context where words already have a meaning due to this historical materiality. Within the work of Levinas, this diachronic dimension can be read on at least three axes: (1) within the history of philsophy, (2) over the course of Levinas's publishing history, (3) along the spatial distance that separates the diachronous writing and reading of words within each synchronically-published text. Levinas displays the first type of diachrony by elocuting his argument through the technical vocabulary from past philosphers, either by straighforwardly adopting their terminology such as Plato's "kath auto" or by perverting their meanings through translation, as when he substitutes the generous "there is" of ontology implicit in Heidegger's German "es gibt" by translating it into the impersonal French of an "il y a" and transposes the semantics of giving onto the third-person public realm. When Levinas proclaims "ethics is first philosophy", Levinas invokes dialogues not only with the traditions of protē philosophia in Aristotle and prima philosophia in Descartes, but also the terminology of "priority" and the "primordial" within Heidegger.
 
-Over the course of time, Levinas's terminology develops genealogically, with later works reappropriating and thematizing terms which had been given minor significance or mentioned in passing.  Richard Cohen explains how Levinas's writings from the 40s both derive concepts from Heidegger and anticipate the thematics of Totality and Infinity by remarking "the earliest published text containing what is perhaps the nascent kernel of Levinas' thought—hidden within the husks of Heideggerian ontology" This analysis not only commits itself to the most traditional Heideggerean language of the "hidden", but also resorts to the metaphor of the kernel and the husk, an opposition between what the center of life and the dead periphery, the acorn whose skin must dissolve in order to develop itself into the great oak tree. But the units of language are not concepts orbiting around a central abstraction but concrete metaphorics, the sedimentation of generated histories.  Each writing and rewriting is a relation to death of a life that immediately becomes a new life.  Whether I apprehend words in text or hear them spoken, I understand them as already dead husks woven together with dead husks in an established tapestries of signification. But behind each dead word glimmers the mystery the living speaker or writer whose past vitality produced it; even though each term of a terminology assumes a termination, its representation furnishes a shedded skin that bears witness to a life.  With each succeeding generation of language and thought, a new layer of skins is added to this metaphorical sedimentation.  I encounter this historical gravity not only when I engage in dialogue with another person who communicates in a general language used by others, but also when I consider the history of my own writing.  I encounter even my own words as the end-products of a living effort, and expropriate them like a theif for my present productions.  Whether I read writing from myself or from someone else, I encounter them as dead material that I can rearticulate into a new life, only for that expression to immediately die into a set of terms that can be usurped by a new set of writers and commentators, some of whom may be myself.  
+Over the course of time, Levinas's terminology develops genealogically, with later works reappropriating and thematizing terms which had been given minor significance or mentioned in passing. Richard Cohen explains how Levinas's writings from the 40s both derive concepts from Heidegger and anticipate the thematics of Totality and Infinity by remarking "the earliest published text containing what is perhaps the nascent kernel of Levinas' thought—hidden within the husks of Heideggerian ontology" This analysis not only commits itself to the most traditional Heideggerean language of the "hidden", but also resorts to the metaphor of the kernel and the husk, an opposition between what the center of life and the dead periphery, the acorn whose skin must dissolve in order to develop itself into the great oak tree. But the units of language are not concepts orbiting around a central abstraction but concrete metaphorics, the sedimentation of generated histories. Each writing and rewriting is a relation to death of a life that immediately becomes a new life. Whether I apprehend words in text or hear them spoken, I understand them as already dead husks woven together with dead husks in an established tapestries of signification. But behind each dead word glimmers the mystery the living speaker or writer whose past vitality produced it; even though each term of a terminology assumes a termination, its representation furnishes a shedded skin that bears witness to a life. With each succeeding generation of language and thought, a new layer of skins is added to this metaphorical sedimentation. I encounter this historical gravity not only when I engage in dialogue with another person who communicates in a general language used by others, but also when I consider the history of my own writing. I encounter even my own words as the end-products of a living effort, and expropriate them like a theif for my present productions. Whether I read writing from myself or from someone else, I encounter them as dead material that I can rearticulate into a new life, only for that expression to immediately die into a set of terms that can be usurped by a new set of writers and commentators, some of whom may be myself.
 
-Even though a given work is published synchronically in a singular work where the terms are stuck in their constellated relationships with each other, the space between each term manifests diachronously under the keyboard of the writer and the visual processing by the reader.  These intervals measure their periodic frequency and resonate them in relation to their neighboring terms.  Derrida recounts these rhythms “*Totality and Infinity*  proceeds with the infinite insistence of waves on a beach: return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting, as rhythmically repeating harmonic motifs. Articulated through these families of metaphorics, such as those of having and doing; those of orality (vomiting, eating, breathing, laughing, speaking); those of familiarity (orphan, widow, witches, sister soul of incest and substitution, fraternity, paternity, maternity, "relationship" in general); those of dimensionality (standing, position, depth, weight, height) -- and with it erection and virility; and so on, each term is rearticulated next to a new neighboring term into a new constellation of many terms, and each of these constellations are articulated within even wider constellations. 
+Even though a given work is published synchronically in a singular work where the terms are stuck in their constellated relationships with each other, the space between each term manifests diachronously under the keyboard of the writer and the visual processing by the reader. These intervals measure their periodic frequency and resonate them in relation to their neighboring terms. Derrida recounts these rhythms “_Totality and Infinity_ proceeds with the infinite insistence of waves on a beach: return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself” (WD 312, n7). That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting, as rhythmically repeating harmonic motifs. Articulated through these families of metaphorics, such as those of having and doing; those of orality (vomiting, eating, breathing, laughing, speaking); those of familiarity (orphan, widow, witches, sister soul of incest and substitution, fraternity, paternity, maternity, "relationship" in general); those of dimensionality (standing, position, depth, weight, height) -- and with it erection and virility; and so on, each term is rearticulated next to a new neighboring term into a new constellation of many terms, and each of these constellations are articulated within even wider constellations.
 
-Beyond the accretion of sedimentary layers of historical usage that weighs down the position of every term thematized into a system, the gravity of the materiality itself remains always refractory to light.  It is unclear how far back we must go to trace the birth of language and whether any origin myth could capture the miracle of its generation.  Following the work of Sabina Spielrein, we could imagine a midwife for language in materiality of the maternity, as evidenced by the usage of the bilabial nasal consonant "m" throughout a variety of human languages. Spielrein invites us to notice how the nursing baby, at home enjoying nourishments, its mouth both eating and kissing, respires in a cry of hunger and a call of desire, utters a vocalization, babbling repeatedly momommomomoomo.  Even with this explanation, materiality itself is still both too dense with mystery and too open to ready for appropriation: we can only ever conceptualize this matter through a form.  In this context, it can be useful to trace semantic meanings of words through their formal characteristics. Derrida indicates this question in Levinas by remarkng “everything which Levinas designates as’formal logic’ is contested in its root. This root would not only be the root of our language, but the root of all western philosophy” (WD 91).  Derrida’s hint suggests that the easiest place to begin looking at Levinas’s immanent wordplay would be in his etymological roots. For example, the Indo-European root “STA” has a long tradition in philosophy, articulated aleady in the Greek term  *hypoSTAsis*, which was transformed into Latin as *subSTAntia*. Whereas Heidegger considers  this translation of philosophical terms to be one of the primordial stages in the forgetting of Being (BW 153), Levinas romances this root back into a French through a series of substitutions, reflecting on the "STAnce" of the me-as-self in hypostasis, an ethical-phenomenological event which is later rewritten as "subSTItution." Not only are "hypostasis" and "substitution" rooted in the same morpheme "sta", connoting standing, but also the prefixes are translations of the same semantic reference -- "hypo" and "sub" both connote a being underneath.  Not only do we have to look at the prefixes but also the morphological qualities as a whole. 
+Beyond the accretion of sedimentary layers of historical usage that weighs down the position of every term thematized into a system, the gravity of the materiality itself remains always refractory to light. It is unclear how far back we must go to trace the birth of language and whether any origin myth could capture the miracle of its generation. Following the work of Sabina Spielrein, we could imagine a midwife for language in materiality of the maternity, as evidenced by the usage of the bilabial nasal consonant "m" throughout a variety of human languages. Spielrein invites us to notice how the nursing baby, at home enjoying nourishments, its mouth both eating and kissing, respires in a cry of hunger and a call of desire, utters a vocalization, babbling repeatedly momommomomoomo. Even with this explanation, materiality itself is still both too dense with mystery and too open to ready for appropriation: we can only ever conceptualize this matter through a form. In this context, it can be useful to trace semantic meanings of words through their formal characteristics. Derrida indicates this question in Levinas by remarkng “everything which Levinas designates as’formal logic’ is contested in its root. This root would not only be the root of our language, but the root of all western philosophy” (WD 91). Derrida’s hint suggests that the easiest place to begin looking at Levinas’s immanent wordplay would be in his etymological roots. For example, the Indo-European root “STA” has a long tradition in philosophy, articulated aleady in the Greek term _hypoSTAsis_, which was transformed into Latin as _subSTAntia_. Whereas Heidegger considers this translation of philosophical terms to be one of the primordial stages in the forgetting of Being (BW 153), Levinas romances this root back into a French through a series of substitutions, reflecting on the "STAnce" of the me-as-self in hypostasis, an ethical-phenomenological event which is later rewritten as "subSTItution." Not only are "hypostasis" and "substitution" rooted in the same morpheme "sta", connoting standing, but also the prefixes are translations of the same semantic reference -- "hypo" and "sub" both connote a being underneath. Not only do we have to look at the prefixes but also the morphological qualities as a whole.
 
-Already in his very earliest published works, Levinas displays extraordinary attention to language.  In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate  Heidegger's *Zuhandenheit*, the way the world already offers itself for our manipulation, as *maniabilite*, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense" (19n17)  Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the *logos* of language.  Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident thorughout Levinas's text, even before he begins to thematize language explicitly.  
+Already in his very earliest published works, Levinas displays extraordinary attention to language. In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate Heidegger's _Zuhandenheit_, the way the world already offers itself for our manipulation, as _maniabilite_, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense" (19n17) Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the _logos_ of language. Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident thorughout Levinas's text, even before he begins to thematize language explicitly.
 
+Often times one of Levinas's thematics will taken on a myriad of linguistic forms, transmuting from a verbality to a nominative to a suffix to a prefix, each of which accrues additional layers of semantic sedimentation as it becomes layered together with other motifs from correlated thematic families. One such example are the thematics that emerge as Levinas discovers a _having_ and a _doing_ behind _being_, the French verb "avoir" and "faire" behind "etre".
 
-// end draft 
+These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.
 
+These metaphorics
+// end draft
 
+Already the articulation of a set of metaphors are already obvious from the outset. The thematics of
 occupy space has dimensionality of height, and corre and weight
 In addition to these morphological considerations, we must attend to the semantic connections between various etymological networks. For example, words rooted in “STA” (e.g. stand), must be correlated with other etymological networks connoting position and proximity, as well as those connoting height and depth. The very word “origin” comes from <em>oriri,</em> to rise: for Levinas, man has “overcome” the “destitution” of his “animal needs” (<em>TI</em> 116–17) to become <em>homo erectus,</em> already erect and masterful and virile.
 
-from where does this generation of being arise? concept  birth 
+from where does this generation of being arise? concept birth
 a genderation of gendered generations
 genesis
 
 Since the inauguration of modern French feminism in Simone DeBeauvoir’s <em>The Second Sex,</em> Emmanuel Levinas has been criticized for the way his thought employs gendered, familial tropes. In response, this paper argues that, although this does constitute a very real and urgent <em>problematic</em> in Levinas’s thought, it only becomes a <em>problem</em> when his writing is read in a hermeneutically “straight” manner. Beneath the apparent hetero-normative veneer of Levinas’s prose lurk traces of queerness. By closely tracing the motifs that Levinas correlates with gender, this paper will illustrate how, at each instant in the ethical relationship, the Self is always transforming between masculine- and feminine-gendered performances for a feminine- or masculine-gendered Other. Rather than embodying a conservative and essentialist view of sexuality, Levinas articulates an existential performative perversity.[See my paper Levinas Peverter)Levinas-Perverter]
 
-
-
 the materiality of language itself already protests to be hheard.  
 our subversive and radical reading will attempt to reveal the immanent roots, the poetic dimension within Levinas’s hyperbolic, transcendental prose.[7] Such a reading will show that, although Levinas deliberately uses filial tropes throughout his work, this would only constitute a “problem” if it were read in a hermeneutically “straight” manner. Beneath the apparent hetero-normative veneer of Levinas’s prose lurk traces of queerness. The ethical relationship is directed not simply from masculine Self to feminine Other, but is everywhere perverted.
 Rather than focusing exclusively on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors. Derrida slyly indicates this problem when he explains that “everything which Levinas designates as’formal logic’ is contested in its root. This root would not only be the root of our language, but the root of all western philosophy” (<em>WD</em> 91).
 
-
-
-
 Let us trace here the basics of reflection and negation .  
 Not being towards death but a being-towards-life
 
-But more generally, I have figured out some basic tenets of Levinas's logic and am trying to understand where to fit this into the history of logic.  I don't know whether to use as a foil Aristotle or Hegel or logical positivism or what.  For now I am going with "standard logic"
+But more generally, I have figured out some basic tenets of Levinas's logic and am trying to understand where to fit this into the history of logic. I don't know whether to use as a foil Aristotle or Hegel or logical positivism or what. For now I am going with "standard logic"
 
 The basic axioms of logic are:
 (1) Negation: A != NOT-A
-(2) Reflection:  A := NOT-(NOT-A)
+(2) Reflection: A := NOT-(NOT-A)
 
-Levinas draws attention to the fact that each term already exists in a relationship --  "related" as "families" to each other as "fraternal" concepts.  Each term within the binary relationship maintains its own gravity, the weight of its own material density.  According to Einstein, a bending of light occurs around objects with mass.  Levinas repeatedly alludes to this as "the curvature of intersubjective space" (Totality and Infinity, 291) 
+Levinas draws attention to the fact that each term already exists in a relationship -- "related" as "families" to each other as "fraternal" concepts. Each term within the binary relationship maintains its own gravity, the weight of its own material density. According to Einstein, a bending of light occurs around objects with mass. Levinas repeatedly alludes to this as "the curvature of intersubjective space" (Totality and Infinity, 291)
 
-Thus the axioms of Levinas's logic are 
+Thus the axioms of Levinas's logic are
 (1) Positivity: A != PLUS-A
 (2) Refraction/Non-Reflection: A != PLUS-(PLUS-A)
 
-
 perspectivism
-What animates Levinas’s corpus is that each new analysis gives us a new perspective on this singular situation. I would in fact argue that the notion of “perspectivism” is as important for understanding Levinas’s work as it is for Nietzsche’s.[10] Although the dialogical relation of speech surmounts the theoretical stance of vision, Levinas still retains the notion of perspective, explaining that “ethics itself is an optics” (<em>TI</em> 23). He does not abandon visuality, but instead warps it, perverts it.[11] “The differences between the Other and me  are due to the I-Other conjuncture, to the inevitable <em>orientation</em> of being’starting from oneself’ towards’the Other.’ The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work” (<em>TI</em> 215).[12]
+What animates Levinas’s corpus is that each new analysis gives us a new perspective on this singular situation. I would in fact argue that the notion of “perspectivism” is as important for understanding Levinas’s work as it is for Nietzsche’s.[10] Although the dialogical relation of speech surmounts the theoretical stance of vision, Levinas still retains the notion of perspective, explaining that “ethics itself is an optics” (<em>TI</em> 23). He does not abandon visuality, but instead warps it, perverts it.[11] “The differences between the Other and me are due to the I-Other conjuncture, to the inevitable <em>orientation</em> of being’starting from oneself’ towards’the Other.’ The priority of this orientation over the terms that are placed in it (and which cannot arise without this orientation) summarizes the theses of the present work” (<em>TI</em> 215).[12]
 
 FOURFOLD STRUCTURE
-Once we understand the way that Levinas’s perspectives bend, we can begin to reflect upon the metaphorical networks that illuminate his work. Most frequently, Levinas indicates the double-sidedness of a phenomenological event by reversing a perspective. For example, to claim only that the Other is situated in an elevated state as the “Most High” is to miss the full dynamic mobilization of this metaphor. The “height” of the other is the hyperbolic correlate and the perspectival reversal of the “the upsurge of the self (<em>le surgisment de soi</em>)  One becomes a subject of being  [by] an exaltation, an’above being’” (<em>TI</em> 119, <em>TeI</em> 123). Keeping in mind that the French root “<em>sur</em>” means “over,” we can then understand why Levinas insists that we experience history as a “SURvivor” (<em>TI</em> 57), why infinity “SURpasses itself” (<em>TI</em> 103), and why fecund temporality is a “reSURrection” (<em>TI</em> 56). Through a different perspectival reversal, this height of separation can also be expressed as “an abyss within enjoyment itself” (<em>TI</em> 141), which becomes articulated as my “hypostasis” (<em>TO</em> 54–55) and the Other’s “destitution” (<em>TI</em> 78).
-
-
+Once we understand the way that Levinas’s perspectives bend, we can begin to reflect upon the metaphorical networks that illuminate his work. Most frequently, Levinas indicates the double-sidedness of a phenomenological event by reversing a perspective. For example, to claim only that the Other is situated in an elevated state as the “Most High” is to miss the full dynamic mobilization of this metaphor. The “height” of the other is the hyperbolic correlate and the perspectival reversal of the “the upsurge of the self (<em>le surgisment de soi</em>) One becomes a subject of being [by] an exaltation, an’above being’” (<em>TI</em> 119, <em>TeI</em> 123). Keeping in mind that the French root “<em>sur</em>” means “over,” we can then understand why Levinas insists that we experience history as a “SURvivor” (<em>TI</em> 57), why infinity “SURpasses itself” (<em>TI</em> 103), and why fecund temporality is a “reSURrection” (<em>TI</em> 56). Through a different perspectival reversal, this height of separation can also be expressed as “an abyss within enjoyment itself” (<em>TI</em> 141), which becomes articulated as my “hypostasis” (<em>TO</em> 54–55) and the Other’s “destitution” (<em>TI</em> 78).
 
 ======
 
@@ -512,13 +489,11 @@ Now that we have a preliminary understanding of Levinas’s particular usage of 
 
 Filiality does not emerge simply as a social construction, but rather constitutes a responsibility for other human beings independently of unifying structures such as Hegelian Spirit or Heideggerean Being. Writing from within the phenomenological tradition, Levinas most pointedly questions the reductive universalization of Husserl’s <em>genus</em> (<em>TI</em> 194–96), a term derived from the Indo-European GEN, signifying “birth.”[13] For Levinas, the generative family demonstrates that, rather than merely issuing from an origin, existence is a continuous creation: “the discontinuity of Cartesian time, which requires a continuous creation, indicates the very dispersion and plurality of created being” (<em>TI</em> 58).[14]
 
-There is a sense in which <em>Totality and Infinity</em> may be read as if were the first Book of Moses, Genesis or בְּרֵאשִׁית, [15] the story of the engendering of generations. It tells a story of life stage development, from birth through mature home ownership, through old age, through sex and death, to rebirth. Levinas employs the terminology of birth repeatedly to describe a variety of interconnected phenomenological events such as the “latent birth” of the subject (<em>OTB</em> 139), the “birth of love” in Eros (<em>TI</em> 277), and the “birth of thought, consciousness, justice, and philosophy  of a meaning” through the third party (<em>OTB</em> 128).
+There is a sense in which <em>Totality and Infinity</em> may be read as if were the first Book of Moses, Genesis or בְּרֵאשִׁית, [15] the story of the engendering of generations. It tells a story of life stage development, from birth through mature home ownership, through old age, through sex and death, to rebirth. Levinas employs the terminology of birth repeatedly to describe a variety of interconnected phenomenological events such as the “latent birth” of the subject (<em>OTB</em> 139), the “birth of love” in Eros (<em>TI</em> 277), and the “birth of thought, consciousness, justice, and philosophy of a meaning” through the third party (<em>OTB</em> 128).
 
 In the life-stage narrative of <em>Totality and Infinity</em>, the event of birth is explored through the opening section on enjoyment, “the very production of a being that is born, that breaks the tranquil eternity of its seminal or uterine existence to enclose itself in a person” (<em>TI</em> 147).[16] The motifs Levinas employs in this original section are connected to other metaphorical networks throughout his work. In addition to being a member of the biblical triad of destitution along with the stranger and the widow (<em>TI</em> 77), the “orphan” describes a particular aspect of this production of being, “an orphan by birth” (<em>OTB</em> 105). This orphan event occurs because the child is born separated, after the erotic death of the mother and the father, “having absolved oneself from relations” (<em>TI</em> 195), separated from all relatives, constantly menaced by neediness. One reversal of this concept--this conception--of the orphan is the concept of the work, which Levinas describes as “always in a certain sense an <em>abortive</em> action” (<em>TI</em> 228, my italics), a doubling of birth and death.
 
-As mentioned above, this continuous GENesis must be understood as a creative enGENdering, and thus gender informs all phenomenological matters. As with the family, gender is essential for overcoming a unifying totality. Levinas asserts, “The difference between the sexes is a formal structure, but one that carves up reality in another sense and conditions the very possibility of reality as multiple, against the unity of being proclaimed by Parmenides” (<em>TO</em> 44). For Levinas, gender is essential for breaking with “the neuter (the sole gender formal logic knows)” (<em>TI</em> 256), and with the neutral, Heideggerean Being that Blanchot criticizes (<em>TI</em> 298). Unlike German and English which do have neuter cases, the French language gives all proper nouns a masculine or feminine gender. For example, “<em>le sujet</em>” is masculine in French, just as human subjectivity and political citizenship have traditionally been figured as masculine by male philosophers.
-======
-
+# As mentioned above, this continuous GENesis must be understood as a creative enGENdering, and thus gender informs all phenomenological matters. As with the family, gender is essential for overcoming a unifying totality. Levinas asserts, “The difference between the sexes is a formal structure, but one that carves up reality in another sense and conditions the very possibility of reality as multiple, against the unity of being proclaimed by Parmenides” (<em>TO</em> 44). For Levinas, gender is essential for breaking with “the neuter (the sole gender formal logic knows)” (<em>TI</em> 256), and with the neutral, Heideggerean Being that Blanchot criticizes (<em>TI</em> 298). Unlike German and English which do have neuter cases, the French language gives all proper nouns a masculine or feminine gender. For example, “<em>le sujet</em>” is masculine in French, just as human subjectivity and political citizenship have traditionally been figured as masculine by male philosophers.
 
 Cardinality
 Seconds
@@ -527,7 +502,7 @@ Now that we have begun to understand what the theme of gender signifies for Levi
 
 There are multiple reasons why it is useful to express the Feminine as being named “Beth.” In Hebrew, “Beth” signifies not only a proper name, but also the second letter of the alphabet, בּ. It can function as a locative prefix indicating “inside,” perhaps even “interiority.” Although בּ is the second letter of the alphabet, it is the first letter of creation, the first letter in the first word of the first parshah of the first book of Torah: <strong>בְּ</strong>רֵאשִׁית, “In the beginning.” Already in this very word, the root רֹאשׁ--which can be translated as “head” or “first” or even “ἀρχή”-- is preceded by the secondary letter בּ. “Beth” in Hebrew signifies not only the letter בּ, but also the word בַּיִת, which translates as “house,” even as “dwelling.” For this reason, “Beth” is the most frequently used feminine name in the Bible, as a locative signifier in place names such as “Bethel” and “Beth Israel.” Again, the first word of Torah, <strong>בְּ</strong>רֵאשׁ<strong>ִ</strong><strong>ית</strong>, houses the primary רֹאשׁ within the בַּיִת.
 
-In addition to these various linguistic meanings, בּ also has a mathematical signification: Because Hebrew uses letters to represent numbers, בּ also signifies the number 2. One of the motifs that most pervasively underlies the Levinas’s work is the question of number. Like many philosophers before him, Levinas confronts a perennial mathematical problem: when we think of a certain quantity of things, we generally conceive of a singularity rather than a multiplicity. That is, when we contemplate “twenty dogs,” we typically consider this as a single group of twenty rather than thinking the twenty-ness of the twenty itself. Levinas expresses this problem through meditations on plurality and multiplicity “The plural  is given to a number. Unity alone is ontologically privileged. Multiple is, but in synthesis is no more” (<em>TI</em> 274).
+In addition to these various linguistic meanings, בּ also has a mathematical signification: Because Hebrew uses letters to represent numbers, בּ also signifies the number 2. One of the motifs that most pervasively underlies the Levinas’s work is the question of number. Like many philosophers before him, Levinas confronts a perennial mathematical problem: when we think of a certain quantity of things, we generally conceive of a singularity rather than a multiplicity. That is, when we contemplate “twenty dogs,” we typically consider this as a single group of twenty rather than thinking the twenty-ness of the twenty itself. Levinas expresses this problem through meditations on plurality and multiplicity “The plural is given to a number. Unity alone is ontologically privileged. Multiple is, but in synthesis is no more” (<em>TI</em> 274).
 
 At the risk of implicating Emmanuel Levinas in paganism or kabbalah, let me state that there is something almost Pythagorean in his thought, in the sense that numbers are not used merely for counting, but themselves describe certain configurations of Being. A thorough investigation will require additional study, but we can begin to account for his numbers here.
 
@@ -541,7 +516,7 @@ Arithmetical transformations can be illustrated most clearly through the number 
 
 It is necessary to meditate on this entire network encompassed by the motif of “one” before evaluating Levinas’s assertion that morality is “first philosophy” (<em>TI</em> 304) or to address the problem that he “privileges” masculinity.
 
-Just as there is a certain masculinity associated with the single, femininity is typically manifested as double. Levinas most explicitly refers to the duality of gender in his Judaic writings. “Did not God give the name’Adam’ to man and woman joined together as if the two were one, as if the unity of the person were able to triumph over the dangers lying in wait for it only by virtue of a duality inscribed in its essence” (<em>DF</em> 33). Levinas distinguishes yet relates this biblical story of gender division from the tale of sexual mitosis and nostalgia that Aristophanes recounts in the <em>Symposium</em>, which he instead uses to illustrate the “incestuous” character of Eros (<em>TI</em> 254). Beyond this, 2, by being the first plural after the singular 1, first opens up plurality as such. Thus, Levinas asserts that the vital impulse “presupposes the intervals of sexuality and a specific dualism in its articulation.  Sexuality is in us neither knowledge nor power, but the very plurality of our existence” (<em>TI</em> 276).
+Just as there is a certain masculinity associated with the single, femininity is typically manifested as double. Levinas most explicitly refers to the duality of gender in his Judaic writings. “Did not God give the name’Adam’ to man and woman joined together as if the two were one, as if the unity of the person were able to triumph over the dangers lying in wait for it only by virtue of a duality inscribed in its essence” (<em>DF</em> 33). Levinas distinguishes yet relates this biblical story of gender division from the tale of sexual mitosis and nostalgia that Aristophanes recounts in the <em>Symposium</em>, which he instead uses to illustrate the “incestuous” character of Eros (<em>TI</em> 254). Beyond this, 2, by being the first plural after the singular 1, first opens up plurality as such. Thus, Levinas asserts that the vital impulse “presupposes the intervals of sexuality and a specific dualism in its articulation. Sexuality is in us neither knowledge nor power, but the very plurality of our existence” (<em>TI</em> 276).
 
 This theme of doubleness applies not only to gender but to absolutely every movement in Levinas’s thought--the very notion of alterity implies secondariness.[18] Levinas’s entire analysis is built upon changes in direction, so duality enters any time he uses the Latin root <em>verter</em>, to turn,[19] in terms such as “reversion” and “inversion.” This structure of doubling is already within all terms prefixed by “equi,” “ambi,” “amphi,” or “dia,” such as “equivocation,” “ambiguity,” “amphibology,” “ambiguity,” and “diachrony.” The double indicates the dynamic tension of the “non-assemblable duality” (<em>OTB</em> 69), and of the diachronic interval “between two times” (<em>TI</em> 58). Doubleness articulates the orientation between every trope, such as the relation between masculine Height and its hyperbolic correlate, feminine Depth. This dynamic reversal occurs not just between the genders in sexuality, but also as the homosocial “man to man,” the ethical “face to face” (<em>TI</em> 79–81). Through enjoyment and recursion, this doubling is produced even in the relationship between the ego and the self, the <em>moi</em> and the <em>soi</em> (<em>TO</em> 56), the nominative “I” and the accusative “me” (<em>OTB</em> 112).
 
@@ -553,38 +528,35 @@ Even more than his linking of womanhood with domesticity, Levinas’s descriptio
 
 This explication does not necessarily blunt the feminist critique of his thought, but it complicates the issue considerably. Simone De Beauvoir is precisely correct: Levinas <em>does</em> “privilege” the masculine. For him, tropes signifying one-ness and first-ness refer to the masculine, and tropes signifying duality and two-ness refer to the feminine. However, it is unclear whether we should necessarily reach from these facts the conservative conclusion that primacy is “better” than secondariness or that masculinity is “better” than femininity.
 
-In <em>Gender Trouble,</em> Judith Butler takes this problem of gender even further by questioning the very binary division of sexuality. “Power appeared to operate in the production of that very binary frame for thinking about gender  that binary relation between’men’ and’women’” (xxviii). Those attempting to overcome binary gender divisions will find that, in many ways, gender is the binarism of binarisms for Levinas, that it could perhaps be considered the paradigm for all other binarisms. I would argue, however, that sexuality is already so overdetermined for Levinas that it already anticipates or includes within it the movements of deconstruction and dialectic, and thus a deconstructive or dialectical critique must proceed carefully.[22]
+In <em>Gender Trouble,</em> Judith Butler takes this problem of gender even further by questioning the very binary division of sexuality. “Power appeared to operate in the production of that very binary frame for thinking about gender that binary relation between’men’ and’women’” (xxviii). Those attempting to overcome binary gender divisions will find that, in many ways, gender is the binarism of binarisms for Levinas, that it could perhaps be considered the paradigm for all other binarisms. I would argue, however, that sexuality is already so overdetermined for Levinas that it already anticipates or includes within it the movements of deconstruction and dialectic, and thus a deconstructive or dialectical critique must proceed carefully.[22]
 
-Levinas explains repeatedly that the dualism of gender is related to but not reducible to the biological division between the sexes. Thus, we could perhaps use his thought to open up the categories of “masculinity” and “femininity” for various biological genders; to oppose, along with Judith “Jack” Halberstam, the fact that “masculinity  has been reserved for people with male bodies and has been actively denied to people with female bodies” (269). Ultimately, for Levinas, no matter the biological or ontological gender, both the Self and the Other always embody both feminine and masculine traits in a state of metaphysical ambisexuality.
+Levinas explains repeatedly that the dualism of gender is related to but not reducible to the biological division between the sexes. Thus, we could perhaps use his thought to open up the categories of “masculinity” and “femininity” for various biological genders; to oppose, along with Judith “Jack” Halberstam, the fact that “masculinity has been reserved for people with male bodies and has been actively denied to people with female bodies” (269). Ultimately, for Levinas, no matter the biological or ontological gender, both the Self and the Other always embody both feminine and masculine traits in a state of metaphysical ambisexuality.
 
 // end draft
 
-Chronology
-----------
+## Chronology
 
-maybe  talk about "birth" in MH and ontology.  not thematized
+maybe talk about "birth" in MH and ontology. not thematized
 
-
-Given that the production of the metaphorics of Levinas occur over time in his writing, as Jacques Rolland pointed out the repeat themsleves, it is useful to work through a chronology of the way that thematics are produced in his text.  Then the motifs are abstracted and transformed,  the etymological roots are extracted and reworked,  are articulated in the verbalization, putting the events of being into language.  At various junctures we will encouter terms which  were anticipated by previous works and conjencture to waht extent these further elaborations were deliberate, unconsicous expressions of the representations of dead works of other writers and speakers concretized in the materiality of language.     Directionality of the inheritance is at the question here.  Levinas speaks of this himself.  Inheritance of the past in the present or whether the future was anticipated by the present are the same question.  The question here is that of anterior posterity 
- "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "
+Given that the production of the metaphorics of Levinas occur over time in his writing, as Jacques Rolland pointed out the repeat themsleves, it is useful to work through a chronology of the way that thematics are produced in his text. Then the motifs are abstracted and transformed, the etymological roots are extracted and reworked, are articulated in the verbalization, putting the events of being into language. At various junctures we will encouter terms which were anticipated by previous works and conjencture to waht extent these further elaborations were deliberate, unconsicous expressions of the representations of dead works of other writers and speakers concretized in the materiality of language. Directionality of the inheritance is at the question here. Levinas speaks of this himself. Inheritance of the past in the present or whether the future was anticipated by the present are the same question. The question here is that of anterior posterity
+"The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "
 metaphorics at work in and through Levinas
 at a certain point he becomes conscious of them as such. metaphorics are derived from the writers he is considering and from the entirety of the philosophical history and linguistic history
 
-The most immediate language that Levinas reappropriates is from the authors who he is already engaged in discussion with.  The places to enter Levinas is probably Husserl but start with Heidegger, for whom Levinas was the first person to introduce into French to Sartre and others in his 1932 essay Martin Heidegger et l'ontologie.  In this essay Levinas is not thematizign language as such but an engagement with Heidegger is invitably a meditation on the resonances of languages and a curiousity about linguistic roots.  Levinas demonstrates several vectors of this linguistic curiousity.  He is self conscious about his own translation, apologizing for his   own language claiming that his argument "Obliged to resort to barbarisms, we translate" .  Awareness of the language of Heidegger is a barbarism, something that is foreign to language.  Another foreignnness of the language.  Etymological roots, 
-Thus Levinas extends this language of heidegger and to parody his concets, that these parodies of Heidegger's terminology are also parodies of his younger self and his own attempts to translate Heidegger into a French idiom.  Witin his translation, he states that he is aware and conscious of the etymological roots of words defending of his transation of Heidegger's Zuhandenheit ("ready-to-hand") as the french "maniabilité" by noting "We have taken this term in its etymological sense", to transpose the root of the german "hand" and to transfer it to a french root "main".  LInguistic roots somehow correspond to ontological events , explaining Heidegger's revelation of inauthentic temporaity structures in everydayness. 
+The most immediate language that Levinas reappropriates is from the authors who he is already engaged in discussion with. The places to enter Levinas is probably Husserl but start with Heidegger, for whom Levinas was the first person to introduce into French to Sartre and others in his 1932 essay Martin Heidegger et l'ontologie. In this essay Levinas is not thematizign language as such but an engagement with Heidegger is invitably a meditation on the resonances of languages and a curiousity about linguistic roots. Levinas demonstrates several vectors of this linguistic curiousity. He is self conscious about his own translation, apologizing for his own language claiming that his argument "Obliged to resort to barbarisms, we translate" . Awareness of the language of Heidegger is a barbarism, something that is foreign to language. Another foreignnness of the language. Etymological roots,
+Thus Levinas extends this language of heidegger and to parody his concets, that these parodies of Heidegger's terminology are also parodies of his younger self and his own attempts to translate Heidegger into a French idiom. Witin his translation, he states that he is aware and conscious of the etymological roots of words defending of his transation of Heidegger's Zuhandenheit ("ready-to-hand") as the french "maniabilité" by noting "We have taken this term in its etymological sense", to transpose the root of the german "hand" and to transfer it to a french root "main". LInguistic roots somehow correspond to ontological events , explaining Heidegger's revelation of inauthentic temporaity structures in everydayness.
 And already
 expressions such as "always already," "in front of," and "next to"-all charged with the
 tragic sense which is that of solicitude-allow us to discern in them the ontological root
-of that which one calls in everyday life, 
+of that which one calls in everyday life,
 
-This essay also sees the introduction of numerous motifs that will recur in various guises throughout his work. Certain motifs which echo more persistently in later texts, such as those of birth and the stranger, may be acquired from Bergson or Jewish liturgy or simply the common inheritance of everyday language.  The thematics of Zuhandenheit will be denied in the descriptions of enjoyment, the language of the hand will recur in his description of labor and possessions, as well as the dynamics of giving, the hand that takes breath even culminating in the hand that takes the bread from one's own mouth to give it to the other "the form of a hand that gives even the bread taken from its own mouth."
-Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below, which intends to refer to the world of Dasien but invokesthe lowness the depth or the an inversion of height..  
+This essay also sees the introduction of numerous motifs that will recur in various guises throughout his work. Certain motifs which echo more persistently in later texts, such as those of birth and the stranger, may be acquired from Bergson or Jewish liturgy or simply the common inheritance of everyday language. The thematics of Zuhandenheit will be denied in the descriptions of enjoyment, the language of the hand will recur in his description of labor and possessions, as well as the dynamics of giving, the hand that takes breath even culminating in the hand that takes the bread from one's own mouth to give it to the other "the form of a hand that gives even the bread taken from its own mouth."
+Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below, which intends to refer to the world of Dasien but invokesthe lowness the depth or the an inversion of height..
 
-Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted".  Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage.  and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it."  "We do not stand before the fact--we are this fact."  What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped.  We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
-
+Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted". Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage. and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped. We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
 
 RPH
-This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point.   The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism 
+This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point. The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism
 
 FAIT ACCOMPLIT -- FACticity, DESTINY , HERACLITYS
 The fait accompli, swept along by a
@@ -596,23 +568,23 @@ destiny. True freedom, the true beginning would require a
 true present, which, always at the peak of a destiny, forever recom-
 mences that destiny.
 
-A variety of ways that this is responded to.  The Jewish way is remorse, a term that he will return to after a metaphorical-semantic meditation on the ethical phenomenology of eating, re0-morse.  
+A variety of ways that this is responded to. The Jewish way is remorse, a term that he will return to after a metaphorical-semantic meditation on the ethical phenomenology of eating, re0-morse.  
 "Remorse-the painful expression of a radical powerlessness to redeem the irreparable- heralds the repentence that generates the pardon that redeem"
 
-Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.  
+Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.
 
 fact of self-positing
- It is that through which all powers and
+It is that through which all powers and
 all properties are posited. The escape we envisage should look
 to us like the inner structure of this fact of self-positing [le fait
 de se poser]. We will attempt to discover escape in a state of af-
 fairs where the fact of self-positing is laid bare, freed from any
 consideration of natures, qualities, or powe
- This problem is dictated by all that is revolting in the
+This problem is dictated by all that is revolting in the
 positing of being.
- Is the positing [posi-
+Is the positing [posi-
 tion] contained in all theoretical thought not distinct from the
-assertion of being? 
+assertion of being?
 Thereby, nausea posits itself not only as some-
 thing absolute, but as the very act of self-positing: it is the af-
 firmation itself of being. It refers only to itself, is closed to all
@@ -620,20 +592,19 @@ the rest, without windows onto other things. N
 . Nausea carries its
 center of attraction within itself. And the ground of this posi-
 tion consists in impotence before its own reality, which never-
-theless constitutes that reality itself. 
+theless constitutes that reality itself.
 
-Rolland:  "du moi asoi-meme" reads literally, "of the me to oneself." A few lines farther, Levinas adds, "It is therefore our intimacy, that is, our presence to ourselves [notre presence a nous-memes]." In the first instance, it is not my presence to my-self [moi-meme] that is in question, the soi- of soi-meme is not posited as our identity or our ego or our moi. Our soi-meme is paradoxically material-though not the way a thing or a body is material; it is mater-
+Rolland: "du moi asoi-meme" reads literally, "of the me to oneself." A few lines farther, Levinas adds, "It is therefore our intimacy, that is, our presence to ourselves [notre presence a nous-memes]." In the first instance, it is not my presence to my-self [moi-meme] that is in question, the soi- of soi-meme is not posited as our identity or our ego or our moi. Our soi-meme is paradoxically material-though not the way a thing or a body is material; it is mater-
 
 being bound to one's own body is the foundation of being
- the adherence of the body to the self is "an adherence that one does not escape and that no metaphor can confuse with the presence of an external object"  note the odd placement of metaphor as a method of separation of externality.  
+the adherence of the body to the self is "an adherence that one does not escape and that no metaphor can confuse with the presence of an external object" note the odd placement of metaphor as a method of separation of externality.  
 The mysterious urgings of the blood, the appeals of heredity and the past for which the body serves as an enigmatic vehicle, Man's essence no longer lies in freedom,
 but in a kind of bondage [enchainement]
 
-SPIRIT IS NOT THE CONCRETE, ALTERNATIVE BEYOND IT ,  FACTICITY IS MAKING CONCRETE
-A society based on consanguinity immediately ensues from this concretization of the spirit. RACISM  just as he is linked by birth to all those who are of his blood.
+SPIRIT IS NOT THE CONCRETE, ALTERNATIVE BEYOND IT , FACTICITY IS MAKING CONCRETE
+A society based on consanguinity immediately ensues from this concretization of the spirit. RACISM just as he is linked by birth to all those who are of his blood.
 
-The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest. 
-
+The person who exerts force does not abandon it. Force does not disappear among those who submit to it. It is attached to the personality or society exerting it, enlarging that person or society while subordinating the rest.
 
 Returns to this thematics of the Fait Accomplit in On Escape
 
@@ -650,10 +621,9 @@ these conditions, is excendence possible, and how would it be
 accomplished? What is the ideal of happiness and human dig-
 nity that it promises [see Rolland's Annotation 3]?
 
-
 The brutality of its assertion [that of the fact of being]
-is absolutely sufficient and refers to nothing else. 
- Iden-
+is absolutely sufficient and refers to nothing else.
+Iden-
 tity is not a property of being, and it could not consist in the
 resemblance between properties that, in themselves, suppose
 identity. Rather, it expresses the sufficiency of the fact of being,
@@ -668,7 +638,7 @@ he has conquered, feels liable to be mobilized-in every sense
 of the term. 2 Put into question, this person acquires the
 poignant consciousness of a final reality for which a sacrifice is
 asked of him. Temporal existence takes on the inexpressible fla-
-vor of the absolute. 
+vor of the absolute.
 The elementary truth that there is bein~a
 being that has value and weight-is revealed at a depth that
 measures its brutality and its seriousness. The pleasant game of
@@ -677,8 +647,7 @@ which life threatens us render it displeasing; rather it is because
 the ground of suffering consists of the impossibility of inter-
 rupting it, and of an acute feeling of being held fast [rive1
 
-
-facticity: 
+facticity:
 Thus, escape is the need to get out of oneself, that is,
 to break that most radical and unalterably binding of chains, the
 fact that the I [moil is oneself[soi-meme}.
@@ -698,7 +667,6 @@ The fault consists not in the lack of pro-
 priety but almost in the very fact of having a body, of being
 there [s
 
-
 POSITING action
 Thereby, nausea posits itself not only as some-
 thing absolute, but as the very act of self-positing: it is the af-
@@ -716,17 +684,14 @@ nakedness as a process of self-manifestation
 What shame discovers [decouvre] is the be-
 ing who uncovers himself [se decouvre].
 
-
 Introduces new ideas the superlative and the excess the ex-cendence
 The ground of this
 theme is constituted-if one will pardon the neologism-by
 the need for excendence. 4 Thus, to the need for escape, being
 appears not only as an obstacle that free thought would have to
 
-
-
 On Escape
- 55
+55
 surmount, nor even as the rigidity that, by inviting us to rou-
 tine, demands an effort toward originality; rather it appears as
 an imprisonment from which one must get out
@@ -734,12 +699,11 @@ an imprisonment from which one must get out
 surpass superlative relationship to oneself
 If, like a process that is far from closing up on itself, pleasure appears in a constant surpassing of oneself, it breaks just at the moment where it seems to get out absolutely. It
 
-
 The ne-
 cessity of fleeing, in order to hide oneself, is put in check by the
 impossibility of fleeing oneself. W
 
- And this
+And this
 despair, this fact of being riveted, constitutes all the anxiety of
 nausea. In nausea-which amounts to an impossibility of be-
 ing what one is-we are at the same time riveted to ourselves,
@@ -748,10 +712,10 @@ enclosed in a tight circle that smothers
 fait d'avoir
 The fault consists not in the lack of pro-
 priety but almost in the very fact of having a body, of being
-there [see 
+there [see
 
 weight, materiality
- in other words, the
+in other words, the
 impossibility of distinguishing, in this being, what takes on the
 weight [ of being] from that weight itself.
 
@@ -776,22 +740,19 @@ fact that the I [moil is oneself[soi-meme}.
 
 the chains of the I to the self [du moi a soi]. It is being it- self or the "one-self" from which
 
-but rather due to the very fact that it is or that it becomes. 
+but rather due to the very fact that it is or that it becomes.
 
 The escape we envisage should look
 to us like the inner structure of this fact of self-positing [le fait
 de se poser]. W
 
-
- Every civi-
+Every civi-
 lization that accepts being-with the tragic despair it contains
 and the crimes it justifies-merits the name "barbarian"
 
-
-
 RIVETED in Jewish writings
 
- "Hitlerism is the greatest trial-an in-
+"Hitlerism is the greatest trial-an in-
 comparable trial-through which Judaism has had to pass ....
 The patthetic destiny of being Jewish becomes a fatality. One
 can no longer flee it. The Jew is ineluctably riveted to his Ju-
@@ -800,7 +761,6 @@ Might one not
 think, then, that it is the brutal revelation of being-Jewish, as
 being-riveted-to-Judaism as to that which one cannot desert,
 
-
 - Existence and Existents
 
 In Existence and Existents, his first published article after the war, he expresses a continuity and a discontinuity.
@@ -808,37 +768,34 @@ These studies begun before the war were continued and written down for the most 
 captivity. The stalag is evoked here not as a guarantee of profundity nor as a claim to indulgence,
 but as an explanation for the absence of any consideration of those philosophical works
 published, with so much impact, between 1940 and 1945.
-After the war, Levinas returned to the philosophical community afer having his been imprisoned in a labor cmp and having lost family and friends in the death camps of the holocaust.  Levinas declares his need to leave the environment of Heidegger's thought.  
+After the war, Levinas returned to the philosophical community afer having his been imprisoned in a labor cmp and having lost family and friends in the death camps of the holocaust. Levinas declares his need to leave the environment of Heidegger's thought.  
 If at the beginning our reflections are in large measure inspired by the philosophy of Martin
 Heidegger, where we find the concept of ontology and of the relationship which man sustains
 with Being, they are also governed by a profound need to leave the climate of that philosophy,
 and by the conviction that we cannot leave it for a philosophy that would be pre-Heideggerian
 
+In this book, Levinas formally thematizes the phrase "il y a" which he will refer to throughout his later works as an understood concept. It is important to view this as a step in his understanding of translation of Heidegger. In the Martin Heidegger and Ontology tranaslation was viewed as a self-conscious trying to preserve the etymological and ontological roots of Heidegger's work, but also apologizing for the barbarism -- the density of language, that prevented perfect substitution or recognized the unintelligibility of the translation, incomprehensibility within the heart of language itself. However, the translation of "es gibt" as "il y a" seems a more radical posture, a deliberate parody of Heidegger, an ironic refashionng, both completely faithful but also a perversion. , Judaism contains within it a “heretic hermeneutic [that] can be part of tradition while simultaneously rebelling against it” (201). Levinas himself speaks of this in later texts. "There is - impersonally - like it is raining or it is night? None of the generosity which the German term (es giht) is said to contain revealed itself between 1933 and 1945.
 
-In this book, Levinas formally thematizes the phrase "il y a" which he will refer to throughout his later works as an understood concept.  It is important to view this as a step in his understanding of translation of Heidegger.  In the Martin Heidegger and Ontology tranaslation was viewed as a self-conscious trying to preserve the etymological and ontological roots of Heidegger's work, but also apologizing for the barbarism -- the density of language, that prevented perfect substitution or recognized the unintelligibility of the translation, incomprehensibility within the heart of language itself.  However, the translation of "es gibt" as "il y a" seems a more radical posture, a deliberate parody of Heidegger, an ironic refashionng, both completely faithful but also a perversion. , Judaism contains within it a “heretic hermeneutic [that] can be part of tradition while simultaneously rebelling against it” (201). Levinas himself speaks of this in later texts.  "There is - impersonally - like it is raining or it is night? None of the generosity which the German term (es giht) is said to contain revealed itself between 1933 and 1945. 
-
-The translation can already be identified to see its parodic function.  Both the French "il y a" and "es gibt" are everyday phrases that commonly are translated as "there is".   Translated literally they have a different connotation of the meaning.  German "es gibt" as "it gives" connotation of giving that the idea that the given of our situation is something that occurs within the context of our relationship to Being, that we are given the Being, the possiblitites which we are delivered unto are things that define our very being.  Levinas will expand upon the metaphorics of giving in his later work to show that it is in the political realm of alienated labor and expropriated possessions that is characteristic of the political or the third.
+The translation can already be identified to see its parodic function. Both the French "il y a" and "es gibt" are everyday phrases that commonly are translated as "there is". Translated literally they have a different connotation of the meaning. German "es gibt" as "it gives" connotation of giving that the idea that the given of our situation is something that occurs within the context of our relationship to Being, that we are given the Being, the possiblitites which we are delivered unto are things that define our very being. Levinas will expand upon the metaphorics of giving in his later work to show that it is in the political realm of alienated labor and expropriated possessions that is characteristic of the political or the third.
 Already in EE, Levinas confronts the being as not a generosity but a generality and a genus, a question of birth.  
-Literaly french is an "it has there".  The thematics of having are and the placement of an there an "y".  Positionality and the having are defined in reference to the "it", one is bound to it already and the place of it .  No independent stance outside of it.  Already its possession and domination.  
- Levinas transforms the semantics of the Being of Heidegger's generous German "es gibt" (translated literally: "it gives") by translating it, carrying it from one language to another, sromancing it into French, substituting one set of terms for another, as the impersonal posession of an "il y a" (translated literally: "it has there"). 
+Literaly french is an "it has there". The thematics of having are and the placement of an there an "y". Positionality and the having are defined in reference to the "it", one is bound to it already and the place of it . No independent stance outside of it. Already its possession and domination.  
+ Levinas transforms the semantics of the Being of Heidegger's generous German "es gibt" (translated literally: "it gives") by translating it, carrying it from one language to another, sromancing it into French, substituting one set of terms for another, as the impersonal posession of an "il y a" (translated literally: "it has there").
 Not just the supplanting of the giving with an impersonal having but also the dynamics of doing and of facts.  
  with the pure fact that there is Being, the nakedness of this bare
-fact. 
+fact.
 
-the struggle for biological life as the source of human existence and the life as the prototype of being rather understanding the relationship as birth .  birth as a relationship.  and as a refusal. the predominance of the prefix "re" to indicate a repitition already in this underlying the positionality.  "Its movement of existence which might
+the struggle for biological life as the source of human existence and the life as the prototype of being rather understanding the relationship as birth . birth as a relationship. and as a refusal. the predominance of the prefix "re" to indicate a repitition already in this underlying the positionality. "Its movement of existence which might
 be pure and straightforward is bent and caught up in itself, showing that the verb to be is
 a reflexive verb: it is not just that one is, one is oneself [on s'est]."
 
-
-
-positionality and hte having.  The maintenance of a position in the being.  It has there.  How is the htere maintianed in the "it has there" of the "il y a".  How does it escape the being had as a there within being 
-Levinas introduces thhe idea of hypostasis.  A personal place and space .  Here Levinas starts with the idea of "stance" of maintaining a position in being.  THe stance of the instant analyze the notion of the present and of position, in which a
-being, a subject, an existent, arises in impersonal Being, though a hypostasis. Note here that the metaphorics of "arising" are here definitive of the subject.  also described as an "upsurge"   This activity of
+positionality and hte having. The maintenance of a position in the being. It has there. How is the htere maintianed in the "it has there" of the "il y a". How does it escape the being had as a there within being
+Levinas introduces thhe idea of hypostasis. A personal place and space . Here Levinas starts with the idea of "stance" of maintaining a position in being. THe stance of the instant analyze the notion of the present and of position, in which a
+being, a subject, an existent, arises in impersonal Being, though a hypostasis. Note here that the metaphorics of "arising" are here definitive of the subject. also described as an "upsurge" This activity of
 inactivity is not a paradox; it is the act of positing oneself on ground, it is rest inasmuch
 as rest is not a pure negation but this very tension of a position, the bringing about of a
 here. The fundamental activity of rest, foundation, conditioning, thus appears to be the
-very relationship with being, the upsurge of an existent into existence, a hypostasis. 
-It is positionality which makes possible the relationship of the self to the given, to the generosity of the world.  and to give themself  
+very relationship with being, the upsurge of an existent into existence, a hypostasis.
+It is positionality which makes possible the relationship of the self to the given, to the generosity of the world. and to give themself  
 . Desire as a relationship with the world
 involves both a distance between me and the desirable, and consequently a time ahead of me, and
 also a possession of the desirable which is prior to the desire. This position of the desirable,
@@ -847,12 +804,6 @@ before and after the desire, is the fact that it is given. And the fact of being
 Inversion is key to this relationship with the light of theoretical possession.
 The antithesis of the a priori and the a posteriori, like that of
 contemplation and desire, is overcome in the moment of light.
-
-
-
-
-
-
 
 SUPERLATIVE , EX -- Later Note
 8 ex-cendence
@@ -889,7 +840,6 @@ thought. It is to
 Now life figures as the prototype of the relationship between an existent and existence.
 . The new and fundamental idea is that this belongingness is
 the very struggle for life.
-
 
 peculiar relationship one has
 with existence — birth as a relationship — must not be confused with a judgment.
@@ -931,12 +881,10 @@ Seeing objects as "material" — in the sense that we speak of
 "war material" — he has included them in the care for existing, which for him is the very putting
 of the ontological problem.
 
-
 n, in detaching the quality from
 this object reference. Instead of arriving at the object, the intention gets lost in the
 sensation itself, and it is this wandering about in sensation, in aisthesis, that produces the
 aesthetic effect. Se
-
 
 positivity behind negativity
 To shake hands with a friend is to express one's friendship for him, but it is to
@@ -966,7 +914,7 @@ Instead of arriving at the object, the intention gets lost in the
 sensation itself, and it is this wandering about in sensation, in aisthesis, that produces the
 aesthetic effect
 
-EX exoticism exceptional 
+EX exoticism exceptional
 exceptional aesthetics, the particular
 Reality is posited in them in its
 exotic nakedness as a worldless reality, arising from a shattered world.
@@ -975,32 +923,32 @@ exocitism in artistic reality, to banish from it that soul to which
 the visible forms were subjected, and to remove from represented objects their servile
 function as expressions.
 
-32 sinsiter es gibt sinister There Is , Es Gibt.  Look at Giving 
+32 sinsiter es gibt sinister There Is , Es Gibt. Look at Giving
 consummation holocaust adding everything up together
 n. Behind the luminosity of
 forms, by which being already relate to our "inside," matter is the very fact of the there is
 
- yet inextinguishable "consummation" of being, which murmurs in the depths
+yet inextinguishable "consummation" of being, which murmurs in the depths
 of nothingness itself we shall designate by the term there is
 
 It is no long given.
 It is no longer a world. What we call the I is itself submerged by the night, invaded,
 depersonalized, stifled by it. The disappearance of all things and of the I leaves what
 cannot disappear, the sheer fact of being in which one participates whether one wants to
-or not, without having taken the initiative, anonymously. Being remains, 
+or not, without having taken the initiative, anonymously. Being remains,
 
- were swimming in the chaos of their existence.
+were swimming in the chaos of their existence.
 
 "Nausea," as a feeling for existence, is not yet a depersonalization; but
 horror turns the subjectivity of the subject, his particularity qua entity, inside out.
 
- To kill, like to die, is to seek an escape from being, to go where freedom and negation
+To kill, like to die, is to seek an escape from being, to go where freedom and negation
 operate
 
 its phantom return through the fissures
 through which one has driven it
 
-here is nothing, but there is being, like a field of forces. 
+here is nothing, but there is being, like a field of forces.
 
 to take refuge in oneself so as to withdraw from being,
 
@@ -1008,16 +956,16 @@ hallucinations of levinas insomnia
 
 In certain awakenings of delirium, in certain
 paradoxes of madness, we can surprise this impersonal "consciousness" into which insomnia
-sinks. 
+sinks.
 
-negation 
+negation
 39 opposition
 y. Consciousness, in its opposition to the unconscious, is not constituted by the
 opposition, but by this proximity, this communication with its contrary:
 
 40 standing
- There is here something that stands out against knowing, that is a condition for
-knowing. 
+There is here something that stands out against knowing, that is a condition for
+knowing.
 
 HAVING
 Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
@@ -1033,10 +981,10 @@ beginning of the very notion of beginning
 It is not situated in a space given beforehand; it is the irruption in anonymous
 being of localization itself.
 
- takes place in consciousness as position. But position is the
+takes place in consciousness as position. But position is the
 very event of the instant as a present.
 
- The
+The
 present is then a situation in being where there is not only being in general, but there is a
 being, a subject. Because the present refers only to itself, starts with itself
 
@@ -1044,7 +992,7 @@ If it lasted,
 it would make a legacy of itself. It would already have derived its being from a heritage
 and not from itself.
 
-each of these moments has a dignity unto its own 
+each of these moments has a dignity unto its own
 
 It thus can have no continuity.
 
@@ -1054,14 +1002,14 @@ current and flux with which we explain it are applicable to beings in time, and 
 itself. Time does not flow like a river. But the present brings about the exceptional
 situation where we can give to an instant a name, and conceive it as a substantive.
 
- The instant in which existence is both born and dies is followed by an
+The instant in which existence is both born and dies is followed by an
 instant in which existence is born, which inherits its legacy.
 
 The theory of continuous creation in Descartes and Malebranche refers, on the
 phenomenal level, to the incapacity of an instant to join up itself with the following
 instant
 
-. Each instant is a beginning, a birth. 
+. Each instant is a beginning, a birth.
 
 it remains that of itself an instant is a relationship, a conquest,
 although this relationship does not refer to any future or past, nor to any being or event
@@ -1077,32 +1025,31 @@ What is essential is an instant is its stance. Yet this stop harbors an event.
 imprisons it in an
 identification. The present, free with respect to the past, but a captive of itself,
 
-It is the mobilization and coordination of sets of metaphor.  With respect to free and liberated, past and present, each of these terms has configurations 
+It is the mobilization and coordination of sets of metaphor. With respect to free and liberated, past and present, each of these terms has configurations
 
 The return of the present to itself is the affirmation of the already riveted to itself, already
 doubled up with a self.
 
-
- The present —
+The present —
 the occurrence of an origin — turns into a being.
 
 first person, postion of instant
 . But at the same time the personal
 form of the cogito, the "I" of the "I think," imposes that certainty. The cogito is not a
 meditation on the essence of thought, but the inward relationship between the ego and its
-act, the unique relationship of the “I” with a verb in the first person form. 
+act, the unique relationship of the “I” with a verb in the first person form.
 
-This self-reference of the present instant is possible through a stance taken at a site. 
+This self-reference of the present instant is possible through a stance taken at a site.
 
-"FIRST SYLLABLE" -- ex 
- To the notion of existence, where the emphasis is put on the first
+"FIRST SYLLABLE" -- ex
+To the notion of existence, where the emphasis is put on the first
 syllable, we are opposing the notion of a being whose very advent is a folding back upon
 itself, a being which, contrary
 
 It is not a relationship with an object,
-but with the verb to be, with the action of being. 
+but with the verb to be, with the action of being.
 
- we question
+we question
 whether ecstasy is in fact the original mode of existence, whether the relationship
 currently called a relationship between the ego and being is a movement toward an
 outside, whether the ex is the principle root of the verb to exist.
@@ -1116,14 +1063,14 @@ is not only the apparition of a new grammatical category; it signifies the suspe
 the anonymous there is, the apparition of a private domain, of a noun.
 
 first person subject
- An
+An
 entity — that which is — is a subject of the verb to be, and thus exercises a mastery over
 the fatality of Being, which has become its attribute.
 Consciousness, position, the present, the "I," are not initially — although they are finally
 — existents. They are events by which the unnameable verb to be turns into substantives.
 They are hypostasis.
 
-subject's mastery, power, or virility are 
+subject's mastery, power, or virility are
 
 riveted
 This impossibility for the ego to not be a
@@ -1132,16 +1079,16 @@ own being
 
 accidents
 In the flow of consciousness which constitutes our life in the world the ego maintains
-itself as something identical across the changing multiplicity of becoming. 
+itself as something identical across the changing multiplicity of becoming.
 
 It is there that the concept of
 knowing makes it possible to maintain the identity of substance under the variation of
 accidents
 
-verbal and nominal to be and to have 
- For
+verbal and nominal to be and to have
+For
 identity is something that belongs not to the verb to be, but to that which is, to a noun
-which has detached itself from the anonymous rustling of the there is. 
+which has detached itself from the anonymous rustling of the there is.
 Identification is in
 fact the very positing of an entity in the heart of the anonymous and all-invading being.
 
@@ -1154,13 +1101,12 @@ but that its death in the empty interval will have
 been the condition for a new birth
 
 RE-commencement
- It is an exigency for a recommencement of being, and a hope in each
+It is an exigency for a recommencement of being, and a hope in each
 recommencement of its non-definitiveness.
-
 
 disruption of simple negativity 58
 . He is what I am not
- Intersubjective space is initially
+Intersubjective space is initially
 asymmetrical.
 that social exteriority is an original form of
 exteriority and takes us beyond the categories of unity and multiplicity which are valid
@@ -1169,12 +1115,12 @@ for things
 I myself the poor the weak the pitiful
 For the
 intermediary of a father is required in order that we enter into fraternity, and in order that
-I be myself the poor one, the weak and pitiful. 
+I be myself the poor one, the weak and pitiful.
 
- To
+To
 simply say that the ego leaves itself is a contradiction, since, in quitting itself the ego
 carries itself along — if it does not sink into the impersonal.
- Asymmetrical
+Asymmetrical
 intersubjectivity is the locus of transcendence in which the subject,
 
 pregnant
@@ -1187,9 +1133,9 @@ effecting of ...," aim to convey this transmutation of a verb into a substantive
 express beings at the instant of their hypostasis, in which while still in movement they are
 already substances.
 
- The true substantiality of a subject consists in its substantivity: in
+The true substantiality of a subject consists in its substantivity: in
 the fact that there is not only, anonymously, being in general, but there are beings capable
-of bearing names. 
+of bearing names.
 
 fact
 In other words, the present is the very fact that there is an existent.
@@ -1206,10 +1152,10 @@ dominates existence.
 hreshold of a door
 behind which one can retire,
 
-Bataille 
+Bataille
 An entire philosophy, neglected only for pragmatic reasons, has as
 its aim the establishing of values that would permit individuals to raise them-
-selves above human class conditions. 
+selves above human class conditions.
 
 Therefore it was necessary not only
 to create new values, but more precisely values able to fill the void left by God:
@@ -1220,9 +1166,9 @@ tains, of course, the predominance of higher ethereal values (clearly expressed
 by the addition of the prefix sur, the trap into which Nietzsche had already fallen
 with superman)
 
-* time and the other
+- time and the other
 
-a   Its way of signi­
+a Its way of signi­
 fying, marked by the mystery of death, makes a detour by
 entering into the ethical adventure of the relationship to the
 other person.
@@ -1240,24 +1186,17 @@ me as a difference contrasting strongly with other differ-
 enees, not merely as a quality different from all others, but
 as the very quality of difference
 
-
 Time and the Other
 
 It
-
-
-
-
-
 
 is thus the being in me, the fact that I exist, my existing, that
 constitutes the absolutely intransitive element, something
 without intentionality or relationship.
 
-
 . •The Latin word substantia, from which
 the English term is derived, is a literal translation of the Greek word hypos-
-tasis ("standing under"). 
+tasis ("standing under").
 
 Jemeinigkeit10 precisely expresses the fact
 that existing is always possessed by someone
@@ -1274,12 +1213,11 @@ there to be an existent in this anonymous existing, it is nec­
 essary that a departure from self and a return to self—that
 is, that the very work of identity—become possible.
 
-
 the present is a way of accom-
 plishing30 the "starting out from itself"
 
 One cannot come from oneself otherwise than by re­
-ceiving nothing from the past. 
+ceiving nothing from the past.
 
 The hypos­
 tasis of the present, however, is only one moment of hypos­
@@ -1295,18 +1233,16 @@ existence occurs. Th
 not only a despair and an abandonment, but also a virility,
 a pride and a sovereignty.
 
- it is also a return to self
+it is also a return to self
 
- 3 the relationship with a double chained to
+3 the relationship with a double chained to
 the ego, a viscous, heavy, stupid double, but one the ego [le
 moi] is with precisely because it is me [moi]. This with is
 manifest in the fact that it is necessary to be occupied with
 oneself.
 
-
- My being doubles with a hav­
+My being doubles with a hav­
 ing; I am encumbered by myself.
-
 
 The first freedom resultant from the fact that in
 anonymous existing an existent arises, includes as its price
@@ -1331,21 +1267,19 @@ we want both to recognize material life and its triumph over
 the anonymity of existing, and the tragic finality to which it
 is bound by its very freedom
 
- When one smells a flower, it is
-the smell that limits the finality of the act. 
+When one smells a flower, it is
+the smell that limits the finality of the act.
 
 It is absorp­
 tion of the object, but also distance with regard to it.
 The subject separates from itself
 
-9 It does not have a fundamental strange­ness. Its transcendence is wrapped in immanence. 
-
+9 It does not have a fundamental strange­ness. Its transcendence is wrapped in immanence.
 
 ubject The alone, with solitude alone the due of existing the to the subject very over
 which it is master. This mastery over existing is the power'
 of beginning, of starting out from itself, starting out from
 itself neither to act nor to think, but to be.
-
 
 s an enchainment to self, the
 very enchainment of identification. Concretely, the rela­
@@ -1353,25 +1287,22 @@ tionship of identification is the encumbrance of the ego by
 the self, the care that the ego takes of itself, or materiality.
 
 The subject is ab­sorbed in the object it absorbs, and nevertheless keeps a distance with regard to that object
- 
 
-wrong metaphors; cohen  the nascent kernel of Levinas' thought—hidden within the husks of Heideggerian ontology
+wrong metaphors; cohen the nascent kernel of Levinas' thought—hidden within the husks of Heideggerian ontology
 
- but to the fact that death is ungraspable, that it marks the end of the subject's virility and heroism
+but to the fact that death is ungraspable, that it marks the end of the subject's virility and heroism
 
- Had not the witches predicted that a man of woman born could do
+Had not the witches predicted that a man of woman born could do
 nothing against Macbeth? But here is Macduff, who was not of woman born. Deat
-STILL LOOK UP MACBETH  son of life
+STILL LOOK UP MACBETH son of life
 
 To die is to
 return to this state of irresponsibility, to be the infantile
 shaking of sobbing.
 
+Death be­ comes the limit of the subject's virility the virility made possible by the hypostasis at the heart of anonymous be­ing,
 
- Death be­ comes the limit of the subject's virility the virility made possible by the hypostasis at the heart of anonymous be­ing,
-
-
- we are no longer able to be able [nous ne 'pouvons plus pouvoir']A It is exactly thus that the subject loses its very mastery as a subject.
+we are no longer able to be able [nous ne 'pouvons plus pouvoir']A It is exactly thus that the subject loses its very mastery as a subject.
 
 A plurality insinuates itself into the very exist­ing of the existent,
 
@@ -1379,20 +1310,20 @@ approach of death remained one of the mo­dalities
 
 u­ture is totally different from spatial exteriority precisely through the fact that the future is absolutely surprising.
 
- It is a matter of showing that creation itself pre­supposes an opening onto a mystery. T
+It is a matter of showing that creation itself pre­supposes an opening onto a mystery. T
 
- time is essentially a new birth.
+time is essentially a new birth.
 
 alterity appears as a nonreciprocal relationship—that is, as contrasting strongly with contemporaneousness. The Other as Other is not only
 an alter ego: the Other is what I myself am not
 
- the weak, the poor, "the
+the weak, the poor, "the
 widow and the orphan,"64 whereas I am the rich or the
 powerful.
 
-cohen:  To grasp alterity outside even negativity, and thus in a truly positive "sense," is perhaps the essence of Levinas' entire effort. See, in particular, the section entitled "Transcen­dence is Not Negativity" in Totality and Infinity, pp. 40-42; and the Preface,
+cohen: To grasp alterity outside even negativity, and thus in a truly positive "sense," is perhaps the essence of Levinas' entire effort. See, in particular, the section entitled "Transcen­dence is Not Negativity" in Totality and Infinity, pp. 40-42; and the Preface,
 
- Is there not a situation where alterity would be borne by a being in a positive sense, as essence? 
+Is there not a situation where alterity would be borne by a being in a positive sense, as essence?
 
 ??? The difference
 between the sexes is a formal structure, but one that carves
@@ -1405,12 +1336,12 @@ presuppose a preexisting whole
 but a mode of being that consists
 in slipping away from the light.
 
- The feat of being refractory to our power is not a power
+The feat of being refractory to our power is not a power
 greater than ours.
 
- The transcendence of the feminine consists in withdrawing elsewhere, which is a movement opposed to the movement of consciousness.
- 
- If one could possess, grasp, and
+The transcendence of the feminine consists in withdrawing elsewhere, which is a movement opposed to the movement of consciousness.
+
+If one could possess, grasp, and
 know the other, it would not be other. Possessing, know­
 ing, and grasping are synonyms of power.
 
@@ -1420,11 +1351,10 @@ come other to itself? Th
 The son is an ego, a person. Lastly, the alterity of the son is
 not that of an alter ego. P
 
-* TI
+- TI
 
- Can one thus undo the inevitable dogmatism that gathers
-up and gauges an exposition in pursuit of its theme? 
-
+Can one thus undo the inevitable dogmatism that gathers
+up and gauges an exposition in pursuit of its theme?
 
 perspectivism
 a term can remian absolutely at the point of departure of relationship only as I
@@ -1447,16 +1377,16 @@ T h e I is identical in its very alterations.
 50-51 FACE OF OTHER DEFINED AS EXCESS
 
 T he way in which the other presents
-himself, exceeding the idea of the other in me, we here name face. 
+himself, exceeding the idea of the other in me, we here name face.
 
 but expression: the existent breaks
 through all the envelopings and generalities of Being to spread out in
 its “form” the totality of its “content,” finally abolishing the distinc­
 tion between form and content.
 
- I t expresses itself.
+I t expresses itself.
 
- This moral experience, so commonplace, indicates a metaphysical
+This moral experience, so commonplace, indicates a metaphysical
 asymmetry: the radical impossibility of seeing oneself from the outside
 and of speaking in the same sense of oneself and of the others, and
 consequently the impossibility of totalization— and, on the plane of social
@@ -1465,51 +1395,51 @@ that leads to that social experience and endows it with meaning (as, to
 believe the phenomenologists, perception, impossible to conjure away,
 endows scientific experience with meaning)
 
-LEVINAS DESCRIBES TWO TYPES OF SEPARATIONS OF MOMENT: FROM MOMENT TO MOMENT.  WITHIN EACH MOMENT
+LEVINAS DESCRIBES TWO TYPES OF SEPARATIONS OF MOMENT: FROM MOMENT TO MOMENT. WITHIN EACH MOMENT
 T h at there could be a chronological order
 distinct from the “logical” order, that there could be several moments
 in the progression, that there is a progression—here is separation.
 
-54  FIRST MOMENT, SECOND MOMENT  
+54 FIRST MOMENT, SECOND MOMENT  
 nt. T he posteriority of the anterior— an in­
 version logically absurd— is produced, one would say, only by memory
 or by thought.
 
 the A fter or
 the Effect conditions the Before or the Cause: the Before appears and
-is only welcomed. 
+is only welcomed.
 
 T h at there could
 be this instant of sheer youth,
 
 T he being that thinks at first seems to present itself, to a gaze that
 conceives it, as integrated into a whole. In reality it is so integrated only
-once it is dead. 
+once it is dead.
 
- Totalization is accom­
+Totalization is accom­
 plished only in history—in the history of the historiographers, that is,
 among the survivors. I t rests on the affirmation and the conviction
 that the chronological order of the history of the historians outlines the
-plot of being in itself, analogous to nature. 
+plot of being in itself, analogous to nature.
 
- for the totalization of history to not be the ultimate schema of
+for the totalization of history to not be the ultimate schema of
 being, it is necessary that death which for the survivor is an end be not
 only this end; it is necessary that there be in dying another direction than
 that which leads to the end as to a point of impact in the duration of
-survivors. 
+survivors.
 
 56 MEMORY AS REMEMBRANCE REBIRTH
 
 Memory recaptures and reverses and suspends what is already accom­plished in birth — in nature. Fecundity escapes the punctual instant of
-death. 
+death.
 
 56 RESURRECTION
 In the totality of the historiographer the death of the other is an end,
 the point at which the separated being is cast into the totality,
- and at which, consequently, dying can be passed through and past, the point from which the separated being will continue by virtue of the heritage his existence had amassed. 
- But the psychism extracts an existence resistant
-to a fate that would consist in becoming “nothing but past” ; 
- death is consequently not reduci­ble to the end of a being. W hat “still remains” is totally different from
+and at which, consequently, dying can be passed through and past, the point from which the separated being will continue by virtue of the heritage his existence had amassed.
+But the psychism extracts an existence resistant
+to a fate that would consist in becoming “nothing but past” ;
+death is consequently not reduci­ble to the end of a being. W hat “still remains” is totally different from
 the future that one welcomes, that one projects forth and in a certain
 measure draws from oneself. where a triumph over death can have
 meaning. T his triumph is not a new possibility offered after the end of
@@ -1519,58 +1449,33 @@ DEAD TIME
 consists in being between two times. W e propose to call this dimension
 dead time. T
 
-67 BURGLARY 
+67 BURGLARY
 interiority as though by burglary; the other is surprised in his intimacy,
 where, like the personages of history, he is, to be sure, exposed, but does
 not express himself.7 W orks signify their author, but indirectly, in the
 third person.
 
+# NOTES UNUSED
 
+who knows of a spread. who knows the vectors of communication
 
+Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors. in determinate and specific order according to a fourfold structure determined by the the curvature of intersubjective space, the bending of light by gravity, prevents beyond any simple reflexivity. . The relation between the self and the other is fundamentally asymmetrical and
+nonreciprocal. T This curvature of intersubjective space that gives rise to a four separate vectors of relationship between the two parties that maintain the relationship such that different effects are produced within each repititon of his thematics. Transformation of the ideas, of the constellations of metaphors in determinate manner -- four registers are loosely inverter (a) inverter: I look up at the Other (b) subverter: The other looks down at me (c) perverter: I look down at the Other (d) reverter: the Other looks up at me, correspondign to fourfold of the PaRDeS, religious erotic prophetic ethical.
+. Not a simple reflexivity but different effects are produced in this
 
+poetic playfulness of the prose, both poetry and ethical are equally dimensions of the
 
-
-
-
-
-
-
-
-
-
-
-
-
-NOTES UNUSED
-==========
-
-who knows of a spread.  who knows the vectors of communication 
-
-Rather than focusing on the obvious rhetorical gestures Levinas makes, a radical reading must look carefully at the immanent play of tropes within his work. Levinas’s writing can only be understood through a close investigation of the interconnections and transformation between clusters of metaphors.  in determinate and specific order according to a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.  . The relation between the self and the other is fundamentally asymmetrical and
-nonreciprocal. T This curvature of intersubjective space that gives rise to a four separate vectors of relationship between the two parties that maintain the relationship such that different effects are produced within each repititon of his thematics.  Transformation of the ideas, of the constellations of metaphors in determinate manner -- four registers are loosely inverter (a) inverter: I look up at the Other (b) subverter: The other looks down at me (c) perverter: I look down at the Other (d) reverter: the Other looks up at me, correspondign to fourfold of the PaRDeS, religious erotic prophetic ethical.
-.  Not a simple reflexivity but different effects are produced in this 
-
-
-
-poetic playfulness of the prose, both poetry and ethical are equally dimensions of the 
-
-
- At a certain point he may become more or less conscius of his usages of the terms but they are operative from the start or them but many of them are at "Levinas's text repeats itself,
+At a certain point he may become more or less conscius of his usages of the terms but they are operative from the start or them but many of them are at "Levinas's text repeats itself,
 but it is precisely in this repetition that it must be read. In this rep-
-etition, the writing does not progress, it deepens." At least in potential these ideas exist perhaps only in the strucutre of language itself -- these motifs of contnuous creation and "birth" is so commonplace even before he explicitly commences thematizing it even in the 30s whether this is an inheritance from Bergsonism and creation or simply the way we talk about things.  In later work he exlicitly thematizes it as such 
+etition, the writing does not progress, it deepens." At least in potential these ideas exist perhaps only in the strucutre of language itself -- these motifs of contnuous creation and "birth" is so commonplace even before he explicitly commences thematizing it even in the 30s whether this is an inheritance from Bergsonism and creation or simply the way we talk about things. In later work he exlicitly thematizes it as such
 
+The same language occurs over and over again, such as the motifs of "riveted" or enchainement that start in the 30s in several different contexts, to describe the identity and also a freedom and also a linguistic relationship between two verbs and also a structure of language itself. Each of these motifs, eating breathing working standing height weight familiarity, is reiterated yet placed into different constellations with each other in determinate and specific order according to
 
-   The same language occurs over and over again, such as the motifs of "riveted" or enchainement that start in the 30s in several different contexts, to describe the identity and also a freedom and also a linguistic relationship between two verbs and also a structure of language itself.  Each of these motifs, eating breathing working standing height weight familiarity, is reiterated yet placed into different constellations with each other in determinate and specific order according to
-   
-   
-    a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity. 
+    a fourfold structure determined by the the curvature of intersubjective space,  the bending of light by gravity,  prevents beyond any simple reflexivity.
 
-
-here bring in perspectivism? seems like an easy win. 
-
+here bring in perspectivism? seems like an easy win.
 
 PERSPECTIVISM
-
 
 poetic and ethical are the same in derash
 
@@ -1603,7 +1508,6 @@ rather than a contradiction. The paradox is illuminated by the phe-
 nomenon of nausea, where being, which is always already weighty
 or grave, becomes oppressed by itself, smothers in itself -T
 
-
 "reduction of the human to the task of being." "The essance of
 being or being-in-question is in question in the being-there as
 having-to-be, which is the being of man. Man is: this is equiva-
@@ -1612,17 +1516,9 @@ lent to man has to be. The 'property' indicated in the having
 which is irrecusable-irrecusable to the point of dying-in the
 strict obligation to be, included in the to of the to be. "4
 
-
-
-
-
-
-
-
-
 - Jean Wahl 1947
   Levinas demonstrates explicit awareness to language in the 40s
-Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
+  Thus, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases.
 
 Look at Blanchot on the "ex" in exodus. Blanchot indicates the current post-World War 2 problematics for European hegemony antisemitism and anticonolonialism by discussing two of the leading thinkiers of the topic, Albert Memmi and Jean-Paul Satre . Blanchot's observation of the "ex" occurs after this statement, of "exist", "exodus", "exile", "experience", "exigency", "extending", "extreme", "excluded", "exercise", "exterior"
 "To speak, in a word, is to seek the source of meaning in the prefix that the words exile, exodus, existence, exteriority, and estrangement are committed to unfolding in various modes of experience; a prefix that for us designates distance and separation as the origin of all “positive value.”" [[41](#41)](128)
