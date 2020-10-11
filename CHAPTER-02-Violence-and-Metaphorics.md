@@ -229,6 +229,7 @@ Instead of accepting this, let us consider these opponets
 > (People know what Im talking about) 
 > Soki nalobi bokokanga ngai ndoki 
 > (If I reveal it all, youd call me a sorcerer)
+
 -- Lyrics to "Tailleur" by Franco AKA AKA Franco Luambo Makiadi AKA L’Okanga La Ndju Pene Luambo Makiadi AKA Aboubakar Sidiki AKA the Sorcerer of the Guitar AKA Le Fou (the Crazy) AKA Franco de Mi Amor (Franco My Love) AKA Officer of the National Order of the Leopard AKA Grand Maître of Zairean Music AKA the Balzac of African Music AKA Grand Maître AKA Yorgho (Godfather) and  *Tout puissant orchestre Kinois* (Most powerful orchestra in Kinshasa) Jazz
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them. For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia. Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
