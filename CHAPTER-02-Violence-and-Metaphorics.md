@@ -230,7 +230,10 @@ Instead of accepting this, let us consider these opponets
 > Soki nalobi bokokanga ngai ndoki 
 > (If I reveal it all, youd call me a sorcerer)
 
--- Lyrics to "Tailleur" by Franco AKA AKA Franco Luambo Makiadi AKA L’Okanga La Ndju Pene Luambo Makiadi AKA Aboubakar Sidiki AKA the Sorcerer of the Guitar AKA Le Fou (the Crazy) AKA Franco de Mi Amor (Franco My Love) AKA Officer of the National Order of the Leopard AKA Grand Maître of Zairean Music AKA the Balzac of African Music AKA Grand Maître AKA Yorgho (Godfather) and  *Tout puissant orchestre Kinois* (Most powerful orchestra in Kinshasa) Jazz
+-- Lyrics to "Tailleur (Mokolo Tonga)" by Franco AKA AKA Franco Luambo Makiadi AKA L’Okanga La Ndju Pene Luambo Makiadi AKA Aboubakar Sidiki AKA the Sorcerer of the Guitar AKA Le Fou (the Crazy) AKA Franco de Mi Amor (Franco My Love) AKA Officer of the National Order of the Leopard AKA Grand Maître of Zairean Music AKA the Balzac of African Music AKA Grand Maître AKA Yorgho (Godfather) and  *Tout puissant orchestre Kinois* (Most powerful orchestra in Kinshasa) Jazz
+
+Click picture to play song:
+[![Tailleur (Mokolo Tonga) (Franco) - Franco & le T.P. O.K. Jazz 1981](http://img.youtube.com/vi/mI2_rvPFO_M/0.jpg)](https://www.youtube.com/watch?v=mI2_rvPFO_M "Tailleur (Mokolo Tonga) (Franco) - Franco & le T.P. O.K. Jazz 1981")
 
 Levinas uses philosophical terms to indicate a certain genealogy of metaphorics, histories of tropological concepts, often emanating from the name of the writer who first described them. For example, the slogan "ethics is first philosophy" immediately evokes the memory of Aristotle's prote philosophe and Descartes' prima philospohia. Similarly, whenever Levinas uses the term "Totality" as a literal metonym for "Hegel", a direct address with illocutionary force, and uses the metaphoric to interrogate an entire metaphorical-conceptual structure implicit throughout the history of Western philosophy since its Greek beginning. Levinas widens the scope of Hegel's term too widely in this effort to encompass a broad metaphorics within the text of philosophy, the the point that his polemic against Hegel becomes demonstrably unfair. [[3](#3)]
 
@@ -266,14 +269,11 @@ of distance and dislocation by emphasising these.
 
 m. Franco was also the master of allegorical lyrics; his use of Mbwakela – the art of criticising without being easily understood – was a mainstay in his oeuvre. In 1966, he released Luvumbu Ndoki, a threnody for the victims of Mobutu’s public executions, which had been carried out in that same year. This was a clear rebuke against the ruling regime and, resultantly, throughout his career, certain songs of his were censored.
 
-Within the folds of his many-layered, shape-shifting persona was his conversion to Islam. In the throes of the illness that led to his death, he reverted back to Catholicism. In tandem with these shifts, he went through various name changes over the course of his lifetime, moving from his Christian name, indigenised as  and, in accordance with his conversion to Islam, adopting the name . In addition, he was referred to by many nicknames; among them, 
-
 TONALITY -- franco
 The melody follows the tonality of Lingala, the guitar parts are African and so is the rumba rhythm. W
 
 Levinas calls out to Nietzsche through various metaphorics throughout his texts. Most importantly, Nietzsche's question "Are we lied to by morality" is posed at the preface, the pre-face, the pre-original of Totality and Infinity, where Nietzsche's question of whether we are "duped by morality" [[4](#4)], merely the masquerade of a Will to Power, followed by Heraclitus's threat that being is _polemos_ and thus all philosophy is war [[5](#5)], followed by protests against Hegel's totality and Aristotelian plastic [[6](#6)], followed by the cries to justice of Marx and Nietzsche [[7](#7)]. Levinas calls out Nietzsche by name in several places, referring to him as the astonishing continuous rebirth of subjectivity, its Eternal Return, in Otherwise than Being, obviously referring in the "laughter that refuses language" (as well as the playful writing of Derrida) [[8](#8)] but also in the laughter of the madman and the witches of Macbeth [[9](#9)], the old chiless barren old spinsters who control the future, that a powerful man shall not harmed by "none of woman born"[10](#10), from _mac_: son in Scottish and _beth_: house in Hebrew [[11](#11)]. One can also hear Nietzsche hidden in plain sight whenever Levinas refers to "masks" under the problematics of appearance -- also Fanon in black and white. One of the way that Levinas engages most clearly with Nietzsche is through his usage and explicit discussions of "metaphor", a carrying over or a bearing outwards.
 
-187.               The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
 
 Before we take up the matter, the materiality, of metaphor, we must first discuss the matter of poetic speech in general. Poetry has a long and storied history within the text of philosophy. But did not Thales discover the materiality of water as a metaphor, before Aristotle subsumbed this as the first _arche_[[15](#15)]? Or the dynamic of _polemos_ is the first metaphor for the first philosopher Heraclitus? But then Plato the playwright will punish us for our poetry, expelling us, excising us from the _polis_, casting us out into exodus from the Republic!
 
@@ -480,6 +480,13 @@ Often times one of Levinas's thematics will taken on a myriad of linguistic form
 
 These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.
 
+Heidegger transforms he German word "Fakt" into the term "facticity" as a way of drawing attention to the way one ordinarily speaks about "the fact that" our everyday existence is a certain definite way.  In Being and Time, Heidegger argues that thes apparently inert facts are produced by a temporal dynamic in which the possibilities of the past have been projected as the current moment we find ourselves thrown into.  Levinas articlates Heidegger's analysis by writing "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." In this exposition, Levinas correlates two motifs with facticity that accrue layers of meaning as he piles material upon them in his later work: (1) the relationship of "riveted" or "imposed" (2) the "stance" that separates from factual being.  
+
+First, the 
+
+
+
+
 These metaphorics
 
 /====================================/
@@ -498,7 +505,10 @@ topic: faire and avoir
 A: Verb: FAIRE 
 
 1. Facticity in Heidegger
-Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted". Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage. and the mood into the terminolgoy of "riveted" to oneself "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." What is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped. We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
+
+
+
+Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted". Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage. and the mood into the terminolgoy of "riveted" to oneself hat is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped. We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
 1a. RPH
 This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point. The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism
 
@@ -546,25 +556,13 @@ topic: stance position -- also height, below
 topic: dimensionality (height and weight)
 =========================================
 
-It is that through which all powers and
-all properties are posited. The escape we envisage should look
-to us like the inner structure of this fact of self-positing [le fait
-de se poser]. We will attempt to discover escape in a state of af-
-fairs where the fact of self-positing is laid bare, freed from any
+It is that through which all powers and all properties are posited. The escape we envisage should look to us like the inner structure of this fact of self-positing [le fait de se poser]. We will attempt to discover escape in a state of affairs where the fact of self-positing is laid bare, freed from any
 consideration of natures, qualities, or powe
-This problem is dictated by all that is revolting in the
-positing of being.
-Is the positing [posi-
-tion] contained in all theoretical thought not distinct from the
-assertion of being?
-Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all
-the rest, without windows onto other things. N
-. Nausea carries its
-center of attraction within itself. And the ground of this posi-
-tion consists in impotence before its own reality, which never-
-theless constitutes that reality itself.
+This problem is dictated by all that is revolting in the positing of being.
+Is the positing [position] contained in all theoretical thought not distinct from the assertion of being?
+Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. 
+. Nausea carries its center of attraction within itself. And the ground of this position consists in impotence before its own reality, which nevertheless constitutes that reality itself.
 
 
 
@@ -654,73 +652,52 @@ nakedness as a process of self-manifestation
 What shame discovers [decouvre] is the be-
 ing who uncovers himself [se decouvre].
 
-mastery and weight, materiality
-consists in the mastery the existent exercises on existence, but also in the weight
-of existence on the existent.
+mastery and weight, 
+materiality consists in the mastery the existent exercises on existence, but also in the weight of existence on the existent.
 
 What is essential is an instant is its stance. Yet this stop harbors an event.
 
-imprisons it in an
-identification. The present, free with respect to the past, but a captive of itself,
+imprisons it in an identification. The present, free with respect to the past, but a captive of itself,
 
 
 
 
 POSITING action
-Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all
-the rest, without windows onto other things. N
+Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the affirmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. N
 
-The escape we envisage should look
-to us like the inner structure of this fact of self-positing [le fait
-de se poser]. W
+The escape we envisage should look to us like the inner structure of this fact of self-positing [le fait de se poser]. W
 
-yet inextinguishable "consummation" of being, which murmurs in the depths
-of nothingness itself we shall designate by the term there is
+yet inextinguishable "consummation" of being, which murmurs in the depths of nothingness itself we shall designate by the term there is
 
 avoir
 =====
 
 
-The here we are starting with, the here of position, precedes every act
-of understanding, every horizon and all time. It
+The here we are starting with, the here of position, precedes every act of understanding, every horizon and all time. It
 
-but of its stance, the
-event of its position, which refers only to itself and is the origin of fixity in general — the
-beginning of the very notion of beginning
+but of its stance, the event of its position, which refers only to itself and is the origin of fixity in general — the beginning of the very notion of beginning
 
-It is not situated in a space given beforehand; it is the irruption in anonymous
-being of localization itself.
+It is not situated in a space given beforehand; it is the irruption in anonymous being of localization itself.
 
-takes place in consciousness as position. But position is the
-very event of the instant as a present.
+takes place in consciousness as position. But position is the very event of the instant as a present.
 
 
 
 HAVING
-Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
-encumbering, but is a condition: consciousness is here. Th
+Consciousness "has" a base, it "has" a place. This is the only sort of having that is not encumbering, but is a condition: consciousness is here. Th
 
 
 BEING AND HAVING
 BEING AND DOING
-To clarify the connection we have caught sight of between being and action when we found a
-"one has to be" at the bottom of the "one has to do," and when the beginning of an action seemed
-to contain the fundamental structure of existence doubling up into being and having and
-succumbing under the burden of its having, we have to go further in the analysis of fatigue.
+To clarify the connection we have caught sight of between being and action when we found a "one has to be" at the bottom of the "one has to do," and when the beginning of an action seemed to contain the fundamental structure of existence doubling up into being and having and succumbing under the burden of its having, we have to go further in the analysis of fatigue.
 
 hypostasis: having being doing
 19 hypostasis having and being
-If the present is thus constituted by the taking charge of the present, if the time-lag of fatigue
-creates the interval in which the event of the present can occur, and if this event is equivalent to
-the upsurge of an existent for which to be means to take up being, the existence of an existent is
-by essence an activity. An existent must be in act, even when it is inactive.
+If the present is thus constituted by the taking charge of the present, if the time-lag of fatigue creates the interval in which the event of the present can occur, and if this event is equivalent to the upsurge of an existent for which to be means to take up being, the existence of an existent is by essence an activity. An existent must be in act, even when it is inactive.
 
-it is the act of positing oneself on ground, it is rest inasmuch
-as rest is not a pure negation but this very tension of a position, the bringing about of a
-here.
-he fundamental activity of rest, foundation, conditioning, thus appears to be the
+it is the act of positing oneself on ground, it is rest inasmuch as rest is not a pure negation but this very tension of a position, the bringing about of a here. 
+
+The fundamental activity of rest, foundation, conditioning, thus appears to be the
 very relationship with being, the upsurge of an existent into existence, a hypostasis. This
 entire essay intends only to draw out the implications of this fundamental situation.
 
@@ -754,10 +731,7 @@ It is positionality which makes possible the relationship of the self to the giv
 
 
 
-. Desire as a relationship with the world
-involves both a distance between me and the desirable, and consequently a time ahead of me, and
-also a possession of the desirable which is prior to the desire. This position of the desirable,
-before and after the desire, is the fact that it is given. And the fact of being given is the world.
+. Desire as a relationship with the world involves both a distance between me and the desirable, and consequently a time ahead of me, and also a possession of the desirable which is prior to the desire. This position of the desirable, before and after the desire, is the fact that it is given. And the fact of being given is the world.
 
 
 topic: subversive/perversive/inversive/reversive reading
@@ -793,6 +767,8 @@ negation
 y. Consciousness, in its opposition to the unconscious, is not constituted by the
 opposition, but by this proximity, this communication with its contrary:
 
+Hegel Phenomenology of Spirit 187.   The presentation of itself, however, as the pure abstrae-tion of self-consciousness consists in showing itself as the pure negation of its objective mode, or in showing that it is not attached to any specific existence, not to the individuality common to existence as such, that it is not attached to life. This presentation is a twofold action : action on the part of the other, and action on its own part. In so far as it is the action of the other, each seeks the death of the other. But in doing so, the second kind of action, action on its own part, is also involved ; for the former involves the staking of its own life. Thus the relation of the two self-conscious individuals is such that they prove themselves and each other through a life-and-death struggle. They must engage in this struggle, for they must raise their certainty of being for themselves to truth, both in the case of the other and in their own case. And it is only through staking one’s life that freedom is won; only thus is it proved that for selfconsciousness, its essential being is not [just] being, not the immediate form in which it appears, not its submergence in the expanse of life, but rather that there is nothing present in it which could not be regarded as a vanishing moment, that it is only pure beingfor-self The individual who has not risked his life may well be recognized as a person, but he has not attained to the truth of this recognition as an independent selfconsciousness. Similarly, just as each stakes his own life, so each must seek the other’s death, for it values the other no more than itself; its essential being is present to it in the form of an ‘other’, it is outside of itself and must rid itself of its self-externality. The other is an immediate consciousness entangled in a variety of relationships, and it must regard its otherness as a pure being-for-self or as an absolute negation.
+
 
 Let us trace here the basics of reflection and negation .  
 Not being towards death but a being-towards-life
@@ -814,7 +790,6 @@ Without properly articulating what the terms "good" and "evil" mean in Levinas's
 
 Hegel 187
 
-But more generally, I have figured out some basic tenets of Levinas's logic and am trying to understand where to fit this into the history of logic. I don't know whether to use as a foil Aristotle or Hegel or logical positivism or what. For now I am going with "standard logic"
 
 The basic axioms of logic are:
 (1) Negation: A != NOT-A
@@ -954,8 +929,6 @@ tragic sense which is that of solicitude-allow us to discern in them the ontolog
 of that which one calls in everyday life,
 
 
-
-
 EXCEPTION, Nominative interrelations only for dead time.  exception  pataphysical 
 Of itself time resists any hypo-stasis; the images of
 current and flux with which we explain it are applicable to beings in time, and not to time
@@ -974,8 +947,6 @@ subject's mastery, power, or virility are
 Being me involves a bond' with
 oneself, an impossibility of undoing oneself. To be sure, a subject creates a distance from
 itself, but this stepping back is not a liberation.
-
-
 
 
 Hypostasis, the apparition of a substantive,
