@@ -479,10 +479,19 @@ Already in his very earliest published works, Levinas displays extraordinary att
 
 topic birth of subject, substance, subject, separation 
 ==================================================
+
+Rendering In this article, Levinas presents the Heidegger's conception of authentic temporal existence as an overcoming of the solution totheproblematics raisedinidealism, from Descartes to contemporary neo-Kantians.
+
+concepts from 
+Heidegger's well deserved 
+
+thematics which Levinas will return to throughout his later work appear as the deprecated foils to the terminology and conceptuatlity innovated by the heralded new philosophy of Heidegger . 
+
 Stance and substance relationality proposed by philosohy from ancient times and taken over by the problematic of subjectivity and subject object distinciton at the heart of idealism
 The concept of the subject, understood as a substance having a specific position in the entire domain of being, presents us with difficulties of two kinds. First, how do we understand this leave-taking from the self which the thinking substance brings about and which displays an entirely original aspect? 
 
-In this article, thematics which Levinas will return to throughout his later work appear as the deprecated foils to the terminology and conceptuatlity innovated by the heralded new philosophy of Heidegger .  THe problematic of the subject's correspondence with the object, how the subjet eleaves itself to attain the object A question of the birth of the subject,  concept as a conception. The problem of correspondence between thing and thought presupposes a free activity of thought and its isolation in relation to the object  "Its true source is thus the concept of "subject" as elaborated by modern philosophy. The cogito presided over the subject's birth.  The cogito was the affirmation of the privileged nature of the subject's immanent sphere, of its unique place in existence; "  Subject is correlated with substance and substantive "The concept of the subject, understood as a substance having a specific position in the entire domain of being"  "Such reflection is a basic requirement for a subjectivity enclosed within itself which must search within its own interior for signs of its conformity with being. and its conformace with extended substance"
+
+ THe problematic of the subject's correspondence with the object, how the subjet eleaves itself to attain the object A question of the birth of the subject,  concept as a conception. The problem of correspondence between thing and thought presupposes a free activity of thought and its isolation in relation to the object  "Its true source is thus the concept of "subject" as elaborated by modern philosophy. The cogito presided over the subject's birth.  The cogito was the affirmation of the privileged nature of the subject's immanent sphere, of its unique place in existence; "  Subject is correlated with substance and substantive "The concept of the subject, understood as a substance having a specific position in the entire domain of being"  "Such reflection is a basic requirement for a subjectivity enclosed within itself which must search within its own interior for signs of its conformity with being. and its conformace with extended substance"
 "can that subject be called a substance and can it have being except in a purely nominal sense? "   .  "   The progress toward the eternal, which Western consciousness believes to have accomplished with the supertemporal point of view of the sciences, is not a victory achieved by spirit over concrete and temporal existence, but a moment of the very drama of this existence. This leap toward the eternal does not transcend this drama that it may give a new birth to persons; it does not transfigure the eternal by an act of grace come from beyond. But, by virtue of the integrating element of existence, this leap is completely dominated by the leitmotiv of this drama." 
 
 
