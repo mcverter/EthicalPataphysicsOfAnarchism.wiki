@@ -473,18 +473,178 @@ Even though a given work is published synchronically in a singular work where th
 
 Beyond the accretion of sedimentary layers of historical usage that weighs down the position of every term thematized into a system, the gravity of the materiality itself remains always refractory to light. It is unclear how far back we must go to trace the birth of language and whether any origin myth could capture the miracle of its generation. Following the work of Sabina Spielrein, we could imagine a midwife for language in materiality of the maternity, as evidenced by the usage of the bilabial nasal consonant "m" throughout a variety of human languages. Spielrein invites us to notice how the nursing baby, at home enjoying nourishments, its mouth both eating and kissing, respires in a cry of hunger and a call of desire, utters a vocalization, babbling repeatedly momommomomoomo. Even with this explanation, materiality itself is still both too dense with mystery and too open to ready for appropriation: we can only ever conceptualize this matter through a form. In this context, it can be useful to trace semantic meanings of words through their formal characteristics. Derrida indicates this question in Levinas by remarkng “everything which Levinas designates as’formal logic’ is contested in its root. This root would not only be the root of our language, but the root of all western philosophy” (WD 91). Derrida’s hint suggests that the easiest place to begin looking at Levinas’s immanent wordplay would be in his etymological roots. For example, the Indo-European root “STA” has a long tradition in philosophy, articulated aleady in the Greek term _hypoSTAsis_, which was transformed into Latin as _subSTAntia_. Whereas Heidegger considers this translation of philosophical terms to be one of the primordial stages in the forgetting of Being (BW 153), Levinas romances this root back into a French through a series of substitutions, reflecting on the "STAnce" of the me-as-self in hypostasis, an ethical-phenomenological event which is later rewritten as "subSTItution." Not only are "hypostasis" and "substitution" rooted in the same morpheme "sta", connoting standing, but also the prefixes are translations of the same semantic reference -- "hypo" and "sub" both connote a being underneath. Not only do we have to look at the prefixes but also the morphological qualities as a whole.
 
-Already in his very earliest published works, Levinas displays extraordinary attention to language. In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate Heidegger's _Zuhandenheit_, the way the world already offers itself for our manipulation, as _maniabilite_, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense" (19n17) Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the _logos_ of language. Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). E&E "whether the ex is the principle root of the verb to exist."
- Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident thorughout Levinas's text, even before he begins to thematize language explicitly.
-
-Often times one of Levinas's thematics will taken on a myriad of linguistic forms, transmuting from a verbality to a nominative to a suffix to a prefix, each of which accrues additional layers of semantic sedimentation as it becomes layered together with other motifs from correlated thematic families. One such example are the thematics that emerge as Levinas discovers a _having_ and a _doing_ behind _being_, the French verb "avoir" and "faire" behind "etre".
-
-These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.
-
-Heidegger transforms he German word "Fakt" into the term "facticity" as a way of drawing attention to the way one ordinarily speaks about "the fact that" our everyday existence is a certain definite way.  In Being and Time, Heidegger argues that thes apparently inert facts are produced by a temporal dynamic in which the possibilities of the past have been projected as the current moment we find ourselves thrown into.  Levinas articlates Heidegger's analysis by writing "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." In this exposition, Levinas correlates two motifs with facticity that accrue layers of meaning as he piles material upon them in his later work: (1) the relationship of "riveted" or "imposed" (2) the "stance" that separates from factual being.  
-
-First, the 
+Already in his very earliest published works, Levinas displays extraordinary attention to language. In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate Heidegger's _Zuhandenheit_, the way the world already offers itself for our manipulation, as _maniabilite_, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense" (19n17) Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the _logos_ of language. Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). E&E "whether the ex is the principle root of the verb to exist."   Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident thorughout Levinas's text, even before he begins to thematize language explicitly.
 
 
+topic birth of subject, substance, subject, separation 
+==================================================
+Stance and substance relationality proposed by philosohy from ancient times and taken over by the problematic of subjectivity and subject object distinciton at the heart of idealism
+The concept of the subject, understood as a substance having a specific position in the entire domain of being, presents us with difficulties of two kinds. First, how do we understand this leave-taking from the self which the thinking substance brings about and which displays an entirely original aspect? 
+
+In this article, thematics which Levinas will return to throughout his later work appear as the deprecated foils to the terminology and conceptuatlity innovated by the heralded new philosophy of Heidegger .  THe problematic of the subject's correspondence with the object, how the subjet eleaves itself to attain the object A question of the birth of the subject,  concept as a conception. The problem of correspondence between thing and thought presupposes a free activity of thought and its isolation in relation to the object  "Its true source is thus the concept of "subject" as elaborated by modern philosophy. The cogito presided over the subject's birth.  The cogito was the affirmation of the privileged nature of the subject's immanent sphere, of its unique place in existence; "  Subject is correlated with substance and substantive "The concept of the subject, understood as a substance having a specific position in the entire domain of being"  "Such reflection is a basic requirement for a subjectivity enclosed within itself which must search within its own interior for signs of its conformity with being. and its conformace with extended substance"
+"can that subject be called a substance and can it have being except in a purely nominal sense? "   .  "   The progress toward the eternal, which Western consciousness believes to have accomplished with the supertemporal point of view of the sciences, is not a victory achieved by spirit over concrete and temporal existence, but a moment of the very drama of this existence. This leap toward the eternal does not transcend this drama that it may give a new birth to persons; it does not transfigure the eternal by an act of grace come from beyond. But, by virtue of the integrating element of existence, this leap is completely dominated by the leitmotiv of this drama." 
+
+
+Often times one of Levinas's thematics will taken on a myriad of linguistic forms, transmuting from a verbality to a nominative to a suffix to a prefix, each of which accrues additional layers of semantic sedimentation as it becomes layered together with other motifs from correlated thematic families. One such example are the thematics that emerge as Levinas discovers a _having_ and a _doing_ behind _being_, the French verb "avoir" and "faire" behind "etre".  These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.  Heidegger transforms he German word "Fakt" into the term "facticity" as a way of drawing attention to the way one ordinarily speaks about "the fact that" our everyday existence is a certain definite way.  In Being and Time, Heidegger argues that thes apparently inert facts are produced by a temporal dynamic in which the possibilities of the past have been projected as the current moment we find ourselves thrown into.  Levinas articlates Heidegger's analysis by writing "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." In this exposition, Levinas correlates two motifs with facticity that accrue layers of meaning as he piles material upon them in his later work: (1) the relationship of "riveted" or "imposed" (2) the "stance" of separation.  In Heidegger's ontology, we are in a sense trapped in our deepest being, unable to extract ourselves. In his 1934 essay "Quelques réflexions sur la philosophie de l'hitlérisme" written for a Catholic journal shorty after Pope Pius had signed *concordats* with the Nazi regime, Levinas expresses this idea of "the fact", "le fait" in French, a  as the "fait accomplit": "The fait accompli, swept along by a fleeing present, forever evades man's control, but weighs heavily on his destiny. True freedom, the true beginning would require a true present, which, always at the peak of a destiny, forever recommences that destiny."  Here introduces several motifs alongside the the terminology of facts:  the weight of the facts of fate, and the idea of re-starting, of beginning anew.  Within this article, Levinas details remarks that Jewish response to this brutality of facts is through expression of radical powerlessness as "remorse", a word that will take on additional significations as Levinas develops his metaphorics of eating and other modes of orality.  In a 1935 issue of *Paix et Droit*, the journal of the *Alliance Israelite Universelle*, Levinas reflects upon the gravity of being rivited fate into a fatality, the possibility of death under Hitler: "The pathetic destiny of being Jewish becomes a fatality. One can no longer flee it. The Jew is ineluctably riveted to his Judaism. ..., Hitlerism discovers all the gravity of the fact of being Jewish"
+
+In his 1935 article "De L'evasion" published in Recherches Philosophiques, Levinas rearticulates the nominal fact (*le fait*) and even seems to transform it into a verb to do (*faire*), expands its correlate metaphorics such being rivited, having gravity, and taking a stance, and begins to thematize the terminology of "birth" that was latent in his 1932 translation of Heidegger's ontologiy into French.  In this earlier piece, he refers only briefly to the "
+
+/* transition here to On Escape */
+rolland  "To philosophize: Is this to decipher a hidden writing in a
+palimpsest?" 1 The task incumbent on us is perhaps the inverse
+of this. It should consist of reading in an early text the inscrip-
+tion of a future writing-if only obliquely [en creux]-of a
+book "to come,
+
+ A movement altogether characteristic ofLevinasian writing,
+which will appear above all in his great works and, no doubt most
+powerfully, in OB. This is a revolving movement that Silvano Pet-
+rosino defines in the following way: "Levinas's text repeats itself,
+but it is precisely in this repetition that it must be read. In this rep-
+etition, the writing does not progress, it deepens." See Silvano Pet-
+rosino and J. Rolland, La verite nomade (Paris: Editions la Decou-
+verte, 1984).
+
+
+self-positing is a faire, a doing 
+
+ On the other hand, it seemed interesting
+to us to multiply the references to Levinas's later work, to show
+how he was able later on to take up, develop, modify, or simply
+abandon certain of the analyses and intuitions here. I
+
+What nausea manifests, ultimately, is being as the
+there is [ii ya} of the there is being [ii ya de ntre], when there is
+nothing yet [quand ii n'y a pas encore] or
+
+. Some-
+thing that is neither a subject, nor a substantive. T
+
+All this meditation on being riveted and on
+the escape whose need it elicits is also a meditation on the body,
+
+
+ Rather, it expresses the sufficiency of the fact of being,
+whose absolute and definitive character no one, it seems, could
+place in doubt.
+
+ Rather, it expresses the sufficiency of the fact of being,
+whose absolute and definitive character no one, it seems, could
+place in doubt.
+
+ an acute feeling of being held fast [rive1. The
+impossibility of getting out of the game and of giving back to
+things their toy-like uselessness heralds the precise instant at
+which infancy comes to an end, and defines the very notion of
+seriousness. W
+
+ Does the created being not be-
+54
+ On Escape
+come a burden, qua event inscribed in a destiny, for its creator?
+
+n. The ground of this
+theme is constituted-if one will pardon the neologism-by
+the need for excendence. 4 Thus, to the need for escape, being
+appears not only as an obstacle that free thought would have to
+On Escape
+ 55
+surmount, nor even as the rigidity that, by inviting us to rou-
+tine, demands an effort toward originality; rather it appears as
+an imprisonment from which one must get out.
+
+ Thus, escape is the need to get out of oneself, that is,
+to break that most radical and unalterably binding of chains, the
+fact that the I [moil is oneself[soi-meme}.
+
+ In escape the I flees itself, not in opposition
+to the infinity of what it is not or of what it will not become,
+but rather due to the very fact that it is or that it becomes. I
+
+
+ The escape we envisage should look
+to us like the inner structure of this fact of self-positing [le fait
+de se poser]
+
+ On the contrary, need will allow us to discover,
+not a limitation of that being that desires to surpass its limits in
+order to enrich and fulfill itself, but rather the p. 
+
+We note in the phenomenon of malaise a different
+and perhaps superior demand: a kind of dead weight in the
+depths of our being, whose satisfaction does not manage to rid
+us of it.
+
+It is nev-
+ertheless fair to say that pleasure is not the goal of need, for
+pleasure is not an end [terme]. Pleasure is a process; it is the
+process of departing from being [processus de sortie de letre]
+
+If, like a process that is far
+from closing up on itself, pleasure appears in a constant sur-
+passing of oneself, it breaks just at the moment where it seems
+to get out absolutely. 
+
+
+ What shame discovers [decouvre] is the be-
+ing who uncovers himself [se decouvre].
+
+self-vomiting
+
+nk. And this
+despair, this fact of being riveted, constitutes all the anxiety of
+nausea. In nausea-which amounts to an impossibility of be-
+ing what one is-we are at the same time riveted to ourselves,
+enclosed in a tight circle that smothers. We
+
+ The fault consists not in the lack of pro-
+priety but almost in the very fact of having a body, of being
+there 
+
+ Thereby, nausea posits itself not only as some-
+thing absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all
+the rest, without windows onto other thing
+
+The banal observation that man is by birth engaged in an
+existence he neither willed nor chose must not be limited to the
+case of man as a finite being. H
+
+ or, in other words, the
+impossibility of distinguishing, in this being, what takes on the
+weight [ of being] from that weight itself. 
+
+t it is not in view of eternity that escape is made. Eternity is
+just the intensification, or radicalization, of the fatality of that
+being, which is riveted to itself [lui-meme]. And there is a deep
+truth in the myth that says that eternity weighs heavily upon
+the immortal gods [see Rolland's
+
+
+Every civi-
+lization that accepts being-with the tragic despair it contains
+and the crimes it justifies-merits the name "barbarian" [
+
+These dyamics of riveted to the facts and the contradicitons of facticity and the dynamics of 
+"Thus, escape is the need to get out of oneself, that is, to break that most radical and unalterably binding of chains, the fact that the I [moil is oneself[soi-meme}, the chains of the I to the self [du moi a soi]. It is being itself or the "one-self" from which escape flees"
+Not in reaction ot the void of death of nothingnes sor nighinilms
+"On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it? ? And, in these conditions, is excendence possible, and how would it be accomplished?" 
+"ex" adopting the from Heidegger's argument that 
+us in a manner totally different than does
+
+the lie or dishonesty. The fault consists not in the lack of pro-
+priety but almost in the very fact of having a body, of being
+there [see 
+
+positing, position
+It is that through which all powers and all properties are posited. The escape we envisage should look to us like the inner structure of this fact of self-positing [le fait de se poser]. We will attempt to discover escape in a state of affairs where the fact of self-positing is laid bare, freed from any
+consideration of natures, qualities, or powe
+
+This problem is dictated by all that is revolting in the positing of being.
+Is the positing [position] contained in all theoretical thought not distinct from the assertion of being?
+Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. 
+. Nausea carries its center of attraction within itself. And the ground of this position consists in impotence before its own reality, which nevertheless constitutes that reality itself.
 
 
 These metaphorics
@@ -506,43 +666,11 @@ A: Verb: FAIRE
 
 1. Facticity in Heidegger
 
-
-
-Most significantly, he translates the conceptuatlity of Heidegger's facticity into a language theat will take on an increasing significance of things in his work of being "riveted". Heidegger innovates the term "facticitiy" to draw attention to our common parlance "the fact that" as an everyday occurence to demonstrate that the facts as we know it which are determined by the affective mood and the concrete situaiton and circumstances we find ourselves are the possibiliites we have been delivered unto which itself is a product of the futural projection of a heritage. and the mood into the terminolgoy of "riveted" to oneself hat is being emphasized here is that the inevitability of a fate or a possibility. It is imposed upon us, we are trapped. We do not have the separateness of our standing before it, there is no position separate from it, but it is inexorably linked to our deepest being.
-1a. RPH
-This language of rivetedness and the connection to the fact and to the verb faire will be traced from this point. The wrod is linked in the Reflextions on the PHilosoy oof Hitlerism
-
 2. FAIT ACCOMPLIT -- FACticity, DESTINY , HERACLITYS
-The fait accompli, swept along by a fleeing present, forever evades man's control, but weighs heavily on his destiny. Time, which is a condition of human existence, is above all a condition that is irreparable. The fait accompli, swept along by a fleeing present, forever evades man's control, but weighs heavily on his
-destiny. True freedom, the true beginning would require a
-true present, which, always at the peak of a destiny, forever recom-
-mences that destiny.
-
-A variety of ways that this is responded to. The Jewish way is remorse, a term that he will return to after a metaphorical-semantic meditation on the ethical phenomenology of eating, re0-morse.  
-"Remorse-the painful expression of a radical powerlessness to redeem the irreparable- heralds the repentence that generates the pardon that redeem"
-
-Therefore, the need for escape -whether filled with chimerical hopes or not, no matter!-leads us into the heart of philosophy. It allows us to renew the ancient problem of being qua being. What is the structure of this pure being?.   Is it the ground and the limit of our preoccupations, as certain modern philosophers would have it? On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it? ? And, in these conditions, is excendence possible, and how would it be accomplished? What is the ideal of happiness and human dignity that it promises [see Rolland's Annotation 3]?
-
 
 Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.
 
 3. fact of self-positing
-
-
-facticity of self-positing, the I to the self.
-Thus, escape is the need to get out of oneself, that is, to break that most radical and unalterably binding of chains, the fact that the I [moil is oneself[soi-meme}, the chains of the I to the self [du moi a soi]. It is being it- self or the "one-self" from which break the chains of the I to the self [du moi a soi]. It is being it-
-self or the "one-self" from which escape flees, and in no wise being's limitation. In escape the I flees itself, not in opposition to the infinity of what it is not or of what it will not become, but rather due to the very fact that it is or that it becomes. On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it? The escape we envisage should look
-to us like the inner structure of this fact of self-positing [le fait de se poser]. W
-
-The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there [s
-
-
-fait d'avoir
-The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there [see
 
 
 
@@ -556,13 +684,6 @@ topic: stance position -- also height, below
 topic: dimensionality (height and weight)
 =========================================
 
-It is that through which all powers and all properties are posited. The escape we envisage should look to us like the inner structure of this fact of self-positing [le fait de se poser]. We will attempt to discover escape in a state of affairs where the fact of self-positing is laid bare, freed from any
-consideration of natures, qualities, or powe
-This problem is dictated by all that is revolting in the positing of being.
-Is the positing [position] contained in all theoretical thought not distinct from the assertion of being?
-Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. 
-. Nausea carries its center of attraction within itself. And the ground of this position consists in impotence before its own reality, which nevertheless constitutes that reality itself.
 
 
 
@@ -1157,17 +1278,6 @@ de se poser]. W
 Every civi-
 lization that accepts being-with the tragic despair it contains
 and the crimes it justifies-merits the name "barbarian"
-
-RIVETED in Jewish writings
-
-"Hitlerism is the greatest trial-an in-
-comparable trial-through which Judaism has had to pass ....
-The patthetic destiny of being Jewish becomes a fatality. One
-can no longer flee it. The Jew is ineluctably riveted to his Ju-
-daism" (p. 4)
-Might one not
-think, then, that it is the brutal revelation of being-Jewish, as
-being-riveted-to-Judaism as to that which one cannot desert,
 
 - Existence and Existents
 
