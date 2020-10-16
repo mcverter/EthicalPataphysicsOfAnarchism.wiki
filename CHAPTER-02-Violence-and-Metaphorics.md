@@ -130,265 +130,14 @@ Often times one of Levinas's thematics will taken on a myriad of linguistic form
 
 In his 1935 article "De L'evasion" published in *Recherches Philosophiques*, Levinas rearticulates his previous metaphorics of stance and position, birth, nominal facts (*le fait*) and verbal doing (*faire*), and being riveted by gravity.  In his introduction to this essay, Jacques Rolland proposes that the task incumbent upon readers of Levinas is to "read in an early text the inscription of a future writing -- if only *en creux* (in hollow) -- of a book 'to come'" (OE 3, translation modified).  Whether Rolland himself intends his metaphor of the hollow to remind us of the womb, it seems clear that Levinas's writing proceeds "genealogically", a metaphor which John Llewlyn's reminded us can be taken in a variety of senses: (1) metaphorics of the family (2) the generation of these and other figures as ethical-phenomenological events, (3) situaton of his work as an event within an inheritance of philosophy including of Nietzsche and of the concept of generality, (4) the way his writing develops from one publication to another. (ELGE: 1)  How should we characterize the historical development of Levinas's texts?  THe metaphorics from the agricultural domain, such as the husks that conceal the kernel or the acorn that anticipates the tree, seem already committed to the concepts of potentiality and possibility in such a way that, a logic of production which Levinas compares to the operation of a machine in which "one can just as well say that the result is the final cause, or the effect, of the first movement." (TI 167)  Instead, Levinas's discussion of an "anterioir posteriority" can the way that the heritae of the genoalogical past can be appropriated by the rebirth of a present moment.  "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "  The sequential model of history as a series of cause-and-effects in inverted in the event of the event of anterior posterioiry, in which the present momemnt assumes the past through retrospection. However the past generates the present, the generation of the present is also a separate moment unto itself, which generates its own tradition to account for its origination. When considering the trajectory of Levinas's work, we must therefore realize both that the each past work materializes a metaphorical and conceptual constellation that can furnishes raw material for new creation and also that each new creation creates a genealogy for itself retrospectively reassembling the past into a synchronic represeantation, from the perspective of its own position, in the moment of its creation.  He declares that traditional philosphy revolted against the ontological primacy of Being because 
 
-In contrast to his 1932 philosohpical article whcih dramatically endorsed the well-deserved spell-binding popularity of Heidegger's disciplined genius, the urgency of getting out of the ontological element expressed by his 1935 article "De L'evasion" echoes the tone of "Reflectoins on the PHilosophy of Hitlerism" which implored its readers to affirm the humanity of man over the Germanic assertion of a will-to-power that exerts a force that remains attached to the one who exerts it and subordinates those subject to it, that universalizes through war and conquest.  The introductory sentence Its introductory section frames this "revolt" against the against the ontological conception of the facts, referring to it in the first sentence as the "brutal fact of being that assaults [human] freedom" and warning in the last paragraph about a the dangers of a "certain civilization, firmly established in the *fait accompli* of being and incapable of getting out of it."  Levinas draws on the literary notion of the escape the from literary world for the way that it the individual no longer belongs to himself but is swept up by the universal order, rivited by the elementary truth that there is being (*il y a l'etre*), in all its brutality and gravity.  Rather than committing to this ontological "fact of being", a genitive phrase that indicates both the fact that there being dominates and that being is manifested as facts, Levinas echoes his previous metaphorics of the idealist subject "standing before the facts" in his analysis of "the fact of self-positing" which also resembles the escape from oneself.  The event of self-positing, felt most nakedly in states like shame and nauseau, reveals that the "me", the first-person, is riveted not to the universal  of being, but to the third person of the "self", the "fact that the I [moi] is oneself[soi-même]"  The "me" who is the subject of experience is also experienced as the reflection of a *même* in the thing of a *soi* posited in the world, a naked materiality, "almost in the very fact of having a body, of being-there." By using the phrase "being-there", Levinas obviously means to parody Heidegger's effort to replace human subjectivity with *Dasein*, "being-there" in German. Levinas thus indicates that the location where humans exist is not determined by facts revealed the destiny of Being but rather by the establishment of the position of a nakedly material self. In affirming me as a self who maintains my own position unto myself, my self imposes "a kind of dead weight", both gravity and death, as an enchainment to my self.  
+In contrast to his 1932 philosohpical article whcih dramatically endorsed the well-deserved spell-binding popularity of Heidegger's disciplined genius, the urgency of getting out of the ontological element expressed by his 1935 article "De L'evasion" echoes the tone of "Reflectoins on the PHilosophy of Hitlerism" which implored its readers to affirm the humanity of man over the Germanic assertion of a will-to-power that exerts a force that remains attached to the one who exerts it and subordinates those subject to it, that universalizes through war and conquest.  The introductory sentence Its introductory section frames this "revolt" against the against the ontological conception of the facts, referring to it in the first sentence as the "brutal fact of being that assaults [human] freedom" and warning in the last paragraph about a the dangers of a "certain civilization, firmly established in the *fait accompli* of being and incapable of getting out of it."  Levinas draws on the literary notion of the escape the from literary world for the way that it the individual no longer belongs to himself but is swept up by the universal order, rivited by the elementary truth that there is being (*il y a l'etre*), in all its brutality and gravity.  Rather than committing to this ontological "fact of being", a genitive phrase that indicates both the fact that there being dominates and that being is manifested as facts, Levinas echoes his previous metaphorics of the idealist subject "standing before the facts" in his analysis of "the fact of self-positing" which also resembles the escape from oneself.  The event of self-positing, felt most nakedly in states like shame and nauseau, reveals that the "me", the first-person, is riveted not to the universal  of being, but to the third person of the "self", the "fact that the I [moi] is oneself[soi-même]"  The "me" who is the subject of experience is also experienced as the reflection of a *même* in the thing of a *soi* posited in the world, the "identity of the I", the entity of self-sameness, a naked materiality, "almost in the very fact of having a body, of being-there." By using the phrase "being-there", Levinas obviously means to parody Heidegger's effort to replace human subjectivity with *Dasein*, "being-there" in German. Levinas thus indicates that the location where humans exist is not determined by facts revealed the destiny of Being but rather by the establishment of the position of a nakedly material self. In affirming me as a self who maintains my own position unto myself, my self imposes "a kind of dead weight", both gravity and death, as an enchainment to my self.  
 
-In addition to reappropriating the metaphorics attributed previously to Heidegger's facticity and idealist subjectivity in his analysis of the self-positing of the me as self, Levinas's analysis of escape both echoes Heidegger and will resound in his future metaphorics.  Levinas takes from Heidegger his redesicovery of *becoming* as "our first model of being", but his articulation of temporality as a unity of ecstasis, which Heidegger derives from the Greek *EKSTASTIS*, meaning literally outside (EK) standiing (STASIS)   "Temporality is not, prior to this, an entity which first emerges from itself; its essence is a process of temporalizing in the unity of the ecstases."  In contrast, Levinas's discussions of various modes of escape describe precisely the way I can take leave of my self, of how emergence from self takes place.  Levinas expresses this becoming from out of oneself through the prefixes "ex" and "sur", calling the need to get out of oneself a "need for excendence" which is manifested also in pleasure as "a constant surpassing of oneself." This trajectory of this evasion is charted through his usage of the prefix "re", as needs are "reborn", expressed by the "refusal" to remain in bondage to the facts of being-there and by the "revolt" for human freedom, the same "revolt" that was announced in the first line as the philisiphical "revolt ... against the idea of being."  Although Levinas employs the metaphors of creation and rebirth within this article, written from a powerlessness to escape the very present possiblity of brutality, the only revolt Levinas articluates is the being "revolted from the inside", as a nauseau that precedes vomiting, an mode of purging from oneself through one's orality. 
+In addition to reappropriating the metaphorics attributed previously to Heidegger's facticity and idealist subjectivity in his analysis of the self-positing of the me as self, Levinas's analysis of escape both echoes Heidegger and will resound in his future metaphorics.  Levinas takes from Heidegger his redesicovery of *becoming* as "our first model of being", but his articulation of temporality as a unity of ecstasis, which Heidegger derives from the Greek *EKSTASTIS*, meaning literally outside (EK) standiing (STASIS)   "Temporality is not, prior to this, an entity which first emerges from itself; its essence is a process of temporalizing in the unity of the ecstases."  In contrast, Levinas's discussions of various modes of escape describe precisely the way I can take leave of my self, of how emergence from self takes place.  Levinas expresses this becoming from out of oneself through the prefixes "ex" and "sur", calling the need to get out of oneself a "need for excendence" which is manifested also in pleasure as "a constant surpassing of oneself." This trajectory of this evasion is charted through his usage of the prefix "re", as needs are "reborn", expressed by a "refusal", the "refusal to remain there", in the "there" where the facts are, the *Da* of Heidegger's *Dasein*, the *y* of the French *il y a* as in  *il y a de l'etre* there is being" (OE); to remain in bondage to the facts of being-there and by the "revolt" for human freedom, the same "revolt" that was announced in the first line as the philisiphical "revolt ... against the idea of being."  Although Levinas employs the metaphors of creation, rebirth, and infancy within this article, written from the despair of naked powerlessness to escape the very present possiblity of brutality, the only affirmation Levinas articluates is the being "revolted from the inside", as the embodied mailaise of nauseau that precedes vomiting, an mode of purging from oneself through one's orality. 
 
 
 /=== end draft ===/
 
-
-
-
-negation
- Ontologism in its broadest meaning remained the fundamental dogma of all thought. Despite all its subtlety, it remained prisoner of an elementary and simple principle, according to which one could think and feel only that which exists or is supposed to exist. A principle more imperious than that of non-contradiction, since here nothingness itself-to the degree that thinking encounters it-gets clothed with existence, and so we must without restriction state, against Parmenides, that non-being is.
-
-
-Every civi-
-lization that accepts being-with the tragic despair it contains
-and the crimes it justifies-merits the name "barbarian" [
-
-
-
-
-In On Evasion, Levinas discusses a lot of diferent facts:
-
-? On the contrary, is it nothing else than the
-mark of a ?
-
-Consequently, the only path open for us to satisfy ideal-
-ism's legitimate demands without nevertheless entering into its
-erring wa
-
-
-In escape the I flees itself, not in opposition
-to the infinity of what it is not or of what it will not become,
-but rather due to the very fact that it is or that it becomes. I
-
-The escape we envisage should look
-to us like the inner structure of this fact of self-posmments/frpb1o/earth_mage_negative_speed/]
-
-On the contrary, need will allow us to discover,
-not a limitation of that being that desires to surpass its limits in
-order to enrich and fulfill itself, but rather the purity of the fact
-of being, which already looks like an escape.
-
-The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there [see Roll
-
-
-self-positing
-=============
- Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all
-the rest, without windows onto other things.
-
-Therefore, one might say,
-nausea reveals to us the presence of being in all its impotence,
-which constitutes this presence as such. It is the impotence of
-pure being, in all its nakedness. Therefore, ultimately, nausea
-also appears as a fact of consciousness that is "exceptional
-
-
-Every civi-
-lization that accepts being-with the tragic despair it contains
-and the crimes it justifies-merits the name "barbarian" [
-
-need for excendence
-==================
-. The ground of this
-theme is constituted-if one will pardon the neologism-by
-the need for excendence. 4
-
-surpass  superlative relationship to oneself
- If, like a process that is far
-from closing up on itself, pleasure appears in a constant sur-
-passing of oneself, it breaks just at the moment where it seems
-to get out absolutely. It d
-
-self-vomiting
-
-There is in nausea a refusal to remain there, an effort to get
-out. 
-
-il y a l'etre  being held, weight
-=============
-a kind of dead weight in the
-depths of our being,
-
- or, in other words, the
-impossibility of distinguishing, in this being, what takes on the
-weight [ of being] from that weight itself. 
-
-
-esperate:
-in any case, it is so for any attempt to act or to think. And this
-despair, this fact of being riveted, constitutes all the anxiety of
-nausea. In nausea-which amounts to an impossibility of be-
-ing what one is-we are at the same time riveted to ourselves,
-enclosed in a tight circle that smothers.
-
-
-
- in no way fixes its ends in ad-
-vance but creates them instead. Does the created being not be-
-54
- On Escape
-come a burden, qua event inscribed in a destiny, for its creator?
-It is precisely from all that is weighty in being that escaping sets
-forth
-
-
- In the iden-
-tity of the I [mot], the identity of being reveals its nature as en-
-chainment, for it appears in the form of suffering and invites us
-to escape. Thus, escape is the need to get out of oneself, that is,
-to break that most radical and unalterably binding of chains, the
-fact that the I [moil is oneself[soi-meme}
-
-it shows up the nakedness of an existence inca-
-pable of hiding itself. 
-
-
-g, for her
-body appears to her with that exteriority to self that serves as a
-form of cover.
-
-
-end
-
 self-positing is a faire, a doing 
-
-
- Rather, it expresses the sufficiency of the fact of being,
-whose absolute and definitive character no one, it seems, could
-place in doubt.
-
- Rather, it expresses the sufficiency of the fact of being,
-whose absolute and definitive character no one, it seems, could
-place in doubt.
-
- an acute feeling of being held fast [rive1. The
-impossibility of getting out of the game and of giving back to
-things their toy-like uselessness heralds the precise instant at
-which infancy comes to an end, and defines the very notion of
-seriousness. W
-
-54
- On Escape
-
- Does the created being not be-
-come a burden, qua event inscribed in a destiny, for its creator?
-
-n. The ground of this
-theme is constituted-if one will pardon the neologism-by
-the need for excendence. 4 Thus, to the need for escape, being
-appears not only as an obstacle that free thought would have to
-On Escape
- 55
-surmount, nor even as the rigidity that, by inviting us to rou-
-tine, demands an effort toward originality; rather it appears as
-an imprisonment from which one must get out.
-
- Thus, escape is the need to get out of oneself, that is,
-to break that most radical and unalterably binding of chains, the
-fact that the I [moil is oneself[soi-meme}.
-
- In escape the I flees itself, not in opposition
-to the infinity of what it is not or of what it will not become,
-but rather due to the very fact that it is or that it becomes. I
-
-
- The escape we envisage should look
-to us like the inner structure of this fact of self-positing [le fait
-de se poser]
-
- On the contrary, need will allow us to discover,
-not a limitation of that being that desires to surpass its limits in
-order to enrich and fulfill itself, but rather the he purity of the fact
-of being, which already looks like an escape.
- 
-
-We note in the phenomenon of malaise a different
-and perhaps superior demand: a kind of dead weight in the
-depths of our being, whose satisfaction does not manage to rid
-us of it.
-
-It is nev-
-ertheless fair to say that pleasure is not the goal of need, for
-pleasure is not an end [terme]. Pleasure is a process; it is the
-process of departing from being [processus de sortie de letre]
-
-If, like a process that is far
-from closing up on itself, pleasure appears in a constant sur-
-passing of oneself, it breaks just at the moment where it seems
-to get out absolutely. 
-
-
- What shame discovers [decouvre] is the be-
-ing who uncovers himself [se decouvre].
-
-self-vomiting
-
-nk. And this
-despair, this fact of being riveted, constitutes all the anxiety of
-nausea. In nausea-which amounts to an impossibility of be-
-ing what one is-we are at the same time riveted to ourselves,
-enclosed in a tight circle that smothers. We
-
- The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there 
-
- Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all
-the rest, without windows onto other thing
-
-The banal observation that man is by birth engaged in an
-existence he neither willed nor chose must not be limited to the
-case of man as a finite being. H
-
- or, in other words, the
-impossibility of distinguishing, in this being, what takes on the
-weight [ of being] from that weight itself. 
-
-t it is not in view of eternity that escape is made. Eternity is
-just the intensification, or radicalization, of the fatality of that
-being, which is riveted to itself [lui-meme]. And there is a deep
-truth in the myth that says that eternity weighs heavily upon
-the immortal gods [see Rolland's
-
-
-Every civi-
-lization that accepts being-with the tragic despair it contains
-and the crimes it justifies-merits the name "barbarian" [
-
-These dyamics of riveted to the facts and the contradicitons of facticity and the dynamics of 
-"Thus, escape is the need to get out of oneself, that is, to break that most radical and unalterably binding of chains, the fact that the I [moil is oneself[soi-meme}, the chains of the I to the self [du moi a soi]. It is being itself or the "one-self" from which escape flees"
-Not in reaction ot the void of death of nothingnes sor nighinilms
-"On the contrary, is it nothing else than the mark of a certain civilization, firmly established in the fait accompli of being and incapable of getting out of it? ? And, in these conditions, is excendence possible, and how would it be accomplished?" 
-"ex" adopting the from Heidegger's argument that 
-us in a manner totally different than does
-
-the lie or dishonesty. The fault consists not in the lack of pro-
-priety but almost in the very fact of having a body, of being
-there [see 
-
-positing, position
-It is that through which all powers and all properties are posited. The escape we envisage should look to us like the inner structure of this fact of self-positing [le fait de se poser]. We will attempt to discover escape in a state of affairs where the fact of self-positing is laid bare, freed from any
-consideration of natures, qualities, or powe
-
-This problem is dictated by all that is revolting in the positing of being.
-Is the positing [position] contained in all theoretical thought not distinct from the assertion of being?
-Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the af-
-firmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. 
-. Nausea carries its center of attraction within itself. And the ground of this position consists in impotence before its own reality, which nevertheless constitutes that reality itself.
-
-
-These metaphorics
 
 
 /====================================/
@@ -409,9 +158,6 @@ A: Verb: FAIRE
 Western culture as proposing ways to detach the the present moment from the inevitabliitey of the past, separation and freedom.
 
 3. fact of self-positing
-
-
-
 
 
 
@@ -465,25 +211,6 @@ situation where we can give to an instant a name, and conceive it as a substanti
 
 
 
-Introduces new ideas the superlative and the excess the ex-cendence
-The ground of this
-theme is constituted-if one will pardon the neologism-by
-the need for excendence. 4 Thus, to the need for escape, being
-appears not only as an obstacle that free thought would have to surmount, nor even as the rigidity that, by inviting us to rou-
-tine, demands an effort toward originality; rather it appears as
-an imprisonment from which one must get out
-surpass superlative relationship to oneself
-If, like a process that is far from closing up on itself, pleasure appears in a constant surpassing of oneself, it breaks just at the moment where it seems to get out absolutely. It
-
-weight, materiality
-in other words, the
-impossibility of distinguishing, in this being, what takes on the
-weight [ of being] from that weight itself.
-
-
-
-
-
 weight 
 gravity
 depth
@@ -491,35 +218,12 @@ lowness
 abasement 
 Language correlates the Cartesian subjectivity with the positionality of substance, and invokes both a search for "transcendence" and introduces its coordinate opposite loweness by explaining Heidegger's Dasein ("being there") as "l'être ici-bas" (the being here-below, which intends to refer to the world of Dasien but invokesthe lowness the depth or the an inversion of height..
 
-Thereby, nausea posits itself not only as some-
-thing absolute, but as the very act of self-positing: it is the af-
-firmation itself of being.
-
-The elementary truth that there is bein~a
-being that has value and weight-is revealed at a depth that
-measures its brutality and its seriousness. The pleasant game of
-life ceases to be just a game. It is not that the sufferings with
-which life threatens us render it displeasing; rather it is because
-the ground of suffering consists of the impossibility of inter-
-rupting it, and of an acute feeling of being held fast [rive1
-
-Poverty is not a vice, but it is shameful because, like the
-beggar's rags, it shows up the nakedness of an existence inca-
-pable of hiding itself.
-
-nakedness as a process of self-manifestation
-What shame discovers [decouvre] is the be-
-ing who uncovers himself [se decouvre].
-
 mastery and weight, 
 materiality consists in the mastery the existent exercises on existence, but also in the weight of existence on the existent.
 
 What is essential is an instant is its stance. Yet this stop harbors an event.
 
 imprisons it in an identification. The present, free with respect to the past, but a captive of itself,
-
-
-
 
 POSITING action
 Thereby, nausea posits itself not only as something absolute, but as the very act of self-positing: it is the affirmation itself of being. It refers only to itself, is closed to all the rest, without windows onto other things. N
@@ -1877,7 +1581,13 @@ See [Exceptional Examples](#exceptional-examples) below
 
 
 UNUSED NOTES
+
 ============
+
+negation
+ Ontologism in its broadest meaning remained the fundamental dogma of all thought. Despite all its subtlety, it remained prisoner of an elementary and simple principle, according to which one could think and feel only that which exists or is supposed to exist. A principle more imperious than that of non-contradiction, since here nothingness itself-to the degree that thinking encounters it-gets clothed with existence, and so we must without restriction state, against Parmenides, that non-being is.
+
+
 
 "concept" is already conception
 "copula" is already copulation 
