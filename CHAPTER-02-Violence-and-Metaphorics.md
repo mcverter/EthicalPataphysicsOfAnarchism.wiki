@@ -116,7 +116,7 @@ The maxims of Levinas, ethical proclamations such as "The Other is the Most High
 
 The apparent signification that Levinas's terminology would obtain in a synchronic system of logic because they are always/already perverted by the historical materiality that betrays the diachronous dimension of the words themselves. A chasm obtains not merely between knowledge and the object of knowledge but also between words and their thematic meaning because the themes and meanings are already weighed down by their concrete gravity. We are born into a dialogical universe of language, a house already furnished by terms that have been used by other speakers and writers, such that each word always/already freighted down within a sedimentary accretion of associations, relations, implications and significations. What speaks through language is not, as Heidegger would have it, the pervasiveness of Being in which man exists, but the dead weight of the living history of other users of language. When I speak or write, my sentences are born into a context where words already have a meaning due to this historical materiality. Within the work of Levinas, this diachronic dimension can be read on at least three axes: (1) within the history of philosophy, (2) over the course of Levinas's publishing history, (3) along the spatial distance that separates the diachronous writing and reading of words within each synchronically-published text. Levinas displays the first type of diachrony by elocuting his argument through the technical vocabulary from past philosophers, either by straightforwardly adopting their terminology such as Plato's "kath auto" or by perverting their meanings through translation, as when he substitutes the generous "there is" of ontology implicit in Heidegger's German *es gibt* by translating it into the impersonal French of an *il y a* and transposes the semantics of giving onto the third-person public realm. When Levinas proclaims "ethics is first philosophy", Levinas invokes dialogues not only with the traditions of *protē philosophia* in Aristotle and *prima philosophia* in Descartes, but also the terminology of "priority" and the "primordial" within Heidegger.
 
-Over the course of time, Levinas's terminology develops genealogically, with later works reappropriating and thematizing terms which had been given minor significance or mentioned in passing. Richard Cohen explains how Levinas's writings from the 40s both derive concepts from Heidegger and anticipate the thematics of Totality and Infinity by remarking "the earliest published text containing what is perhaps the nascent kernel of Levinas' thought —— hidden within the husks of Heideggerian ontology" This analysis not only commits itself to the most traditional Heideggerean language of the "hidden", but also resorts to the metaphor of the kernel and the husk, an opposition between what the center of life and the dead periphery, the acorn whose skin must dissolve in order to develop itself into the great oak tree. But the units of language are not concepts orbiting around a central abstraction but concrete metaphorics, the sedimentation of generated histories. Each writing and rewriting is a relation to death of a life that immediately becomes a new life. Whether I apprehend words in text or hear them spoken, I understand them as already dead husks woven together with dead husks in an established tapestries of signification. But behind each dead word glimmers the mystery the living speaker or writer whose past vitality produced it; even though each term of a terminology assumes a termination, its representation furnishes a shedded skin that bears witness to a life. With each succeeding generation of language and thought, a new layer of skins is added to this metaphorical sedimentation. I encounter this historical gravity not only when I engage in dialogue with another person who communicates in a general language used by others, but also when I consider the history of my own writing. I encounter even my own words as the end-products of a living effort, and expropriate them like a thief for my present productions. Whether I read writing from myself or from someone else, I encounter them as dead material that I can rearticulate into a new life, only for that expression to immediately die into a set of terms that can be usurped by a new set of writers and commentators, some of whom may be myself.
+Over the course of time, Levinas's terminology develops genealogically, with later works reappropriating and thematizing terms which had been given minor significance or mentioned in passing. Richard Cohen explains how Levinas's writings from the 40s both derive concepts from Heidegger and anticipate the thematics of Totality and Infinity by remarking "the earliest published text containing what is perhaps the nascent kernel of Levinas' thought — hidden within the husks of Heideggerian ontology" This analysis not only commits itself to the most traditional Heideggerean language of the "hidden", but also resorts to the metaphor of the kernel and the husk, an opposition between what the center of life and the dead periphery, the acorn whose skin must dissolve in order to develop itself into the great oak tree. But the units of language are not concepts orbiting around a central abstraction but concrete metaphorics, the sedimentation of generated histories. Each writing and rewriting is a relation to death of a life that immediately becomes a new life. Whether I apprehend words in text or hear them spoken, I understand them as already dead husks woven together with dead husks in an established tapestries of signification. But behind each dead word glimmers the mystery the living speaker or writer whose past vitality produced it; even though each term of a terminology assumes a termination, its representation furnishes a shedded skin that bears witness to a life. With each succeeding generation of language and thought, a new layer of skins is added to this metaphorical sedimentation. I encounter this historical gravity not only when I engage in dialogue with another person who communicates in a general language used by others, but also when I consider the history of my own writing. I encounter even my own words as the end-products of a living effort, and expropriate them like a thief for my present productions. Whether I read writing from myself or from someone else, I encounter them as dead material that I can rearticulate into a new life, only for that expression to immediately die into a set of terms that can be usurped by a new set of writers and commentators, some of whom may be myself.
 
 Even though a given work is published synchronically in a singular work where the terms are stuck in their constellated relationships with each other, the space between each term manifests diachronously under the keyboard of the writer and the visual processing by the reader. These intervals measure their periodic frequency and resonate them in relation to their neighboring terms. Derrida recounts these rhythms “_Totality and Infinity_ proceeds with the infinite insistence of waves on a beach: return and repetition, always, of the same wave against the same shore, in which, however, as each return recapitulates itself, it also infinitely renews and enriches itself.” (WD 312, n7) That is, Levinas’s writing, both across the span of his works and within a single text, can be understood as a process of reiterative rewriting, as rhythmically repeating harmonic motifs. Articulated through these families of metaphorics, such as those of having and doing; those of orality (vomiting, eating, breathing, laughing, speaking); those of familiarity (orphan, widow, witches, sister soul of incest and substitution, fraternity, paternity, maternity, "relationship" in general); those of dimensionality (standing, position, depth, weight, height) -- and with it erection and virility; and so on, each term is rearticulated next to a new neighboring term into a new constellation of many terms, and each of these constellations are articulated within even wider constellations.
 
@@ -126,9 +126,12 @@ Already in his very earliest published works, Levinas displays extraordinary att
 
 In his 1932 article, Levinas presents Heidegger's ontology as the radical, groundbreaking solution the central problem of modern philosophy, particularly neo-Kantianism, by demonstrating that it does not pose its questions correctly.  However, Levinas then reappropriates much of the terminology he uses in his exposition of this deprecated problematic to critique ontology after 1932, as the Heidegger committed his rebellious thinking to the rise of Hitler, and continues to employ these metaphorics prominently throughout his writing.  According to this earlier analysis, the error in idealism can be understood by interrogating its model of knowledge, in that it posits a yawning chasm between the knowing subject and the known object.  Levinas begins his critique by declaring, "The concept of the subject, understood as a substance having a specific position in the entire domain of being, presents us with difficulties of two kinds." (MHO, 12)  This statement presents us with two motifs that will resonate throughout his later works: (1) the *separate position* of subjectivity and by refraction, of the other person and the public sphere of others (2) the motif of *substance* is used in a myriad of ways.  The root "stance" often stands in for the motif of separated postitionality.  The prefix "sub" is often adjoined to movements that indicate the subversive aspect of subjectivity, most significantly when it is is rejoined to the etymological root of "stance", +STA+ to stand, in the term "substitution."  In his later work, the metaphoric of substance takes on a grammatical gravity as he thematizes the relationship between the substantive and verbal, *Le Dit* and *Le Dire*. Levinas already recognizes this linguistic relations between metaphor and morphology in his 1932 article, asking whether, after we admit the essential temporality of existence, "can that [idealist] subject be called a substance and can it have being except in a purely nominal sense?"  Whether Levinas does this deliberately or simply out of linguistic habit, Levinas introduces the recurrent metaphoric of *birth* into this exposition, "The problem of correspondence between thing and thought presupposes a free activity of thought and its isolation in relation to the object. It is precisely this presupposition which renders their harmony and even their contact problematic. 'How does the subject take leave of itself to attain the object?' is what the problem of knowledge, in the last analysis, boils down to. Its true source is thus the concept of 'subject' as elaborated by modern philosophy. The cogito presided over the subject's birth."  Already there is an ambiguity in this last line: does Levinas mean only the "birth" the subject as a concept or does it already anticipate the Levinas's later conception of separated subjectivity as an exceptional genesis, what he already refers to as an "original" aspect (MHO 12)? As is already evident in Levinas's analysis, the problematic which most concerns him is that of the ecstatic, "the very paradox of existence and of time" (MHO 22), the question of how the subject can transcend itself and how this transcendence occurs through temporality.
 
-Often times one of Levinas's thematics will taken on a myriad of linguistic forms, transmuting from a verbality to a nominative to a suffix to a prefix, each of which accrues additional layers of semantic sedimentation as it becomes layered together with other motifs from correlated thematic families. One such example are the thematics that emerge as Levinas discovers a _having_ and a _doing_ behind _being_, the French verb "avoir" and "faire" behind "etre".  These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.  Heidegger transforms he German word *Fakt* into the term *Faktizitat* as a way of drawing attention to the way one ordinarily speaks about "the fact that" our everyday existence is a certain definite way.  In Being and Time, Heidegger argues that thes apparently inert facts are produced by a temporal dynamic in which the possibilities of the past have been projected as the current moment we find ourselves thrown into.  Levinas articlates Heidegger's analysis by writing "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." In this exposition, Levinas correlates two motifs with facticity that accrue layers of meaning as he piles material upon them in his later work: (1) the relationship of "riveted" or "imposed" (2) the "stance" of separation.  In Heidegger's ontology, we are in a sense trapped in our deepest being, unable to extract ourselves. In his 1934 essay "Quelques réflexions sur la philosophie de l'hitlérisme" written for a Catholic journal shorty after Pope Pius had signed *concordats* with the Nazi regime, Levinas expresses this idea of "the fact", "le fait" in French, a  as the "fait accomplit": "The fait accompli, swept along by a fleeing present, forever evades man's control, but weighs heavily on his destiny. True freedom, the true beginning would require a true present, which, always at the peak of a destiny, forever recommences that destiny."  Here introduces several motifs alongside the the terminology of facts:  the weight of the facts of fate, and the idea of re-starting, of beginning anew.  Within this article, Levinas details remarks that Jewish response to this brutality of facts is through expression of radical powerlessness as "remorse", a word that will take on additional significations as Levinas develops his metaphorics of eating and other modes of orality.  In a 1935 issue of *Paix et Droit*, the journal of the *Alliance Israelite Universelle*, Levinas reflects upon the gravity of being rivited fate into a fatality, the possibility of death under Hitler: "The pathetic destiny of being Jewish becomes a fatality. One can no longer flee it. The Jew is ineluctably riveted to his Judaism. ..., Hitlerism discovers all the gravity of the fact of being Jewish"
+Often times one of Levinas's thematics will taken on a myriad of linguistic forms, transmuting from a verbality to a nominative to a suffix to a prefix, each of which accrues additional layers of semantic sedimentation as it becomes layered together with other motifs from correlated thematic families. One such example are the thematics that emerge as Levinas discovers a _having_ and a _doing_ behind _being_, the French verb "avoir" and "faire" behind "etre".  These importance of what already can be detected in the Levinas's conception of facticity in his 1932 article when he explicates Heidegger's capacity for the problematic of facticity which is so and so.  Heidegger transforms he German word *Fakt* into the term *Faktizitat* as a way of drawing attention to the way one ordinarily speaks about "the fact that" our everyday existence is a certain definite way.  In Being and Time, Heidegger argues that thes apparently inert facts are produced by a temporal dynamic in which the possibilities of the past have been projected as the current moment we find ourselves thrown into.  Levinas articlates Heidegger's analysis by writing "the fact that Dasein is riveted to its possibilities, that its "right-there" is imposed upon it." "We do not stand before the fact--we are this fact." In this exposition, Levinas correlates two motifs with facticity that accrue layers of meaning as he piles material upon them in his later work: (1) "being-riveted" and "being-imposed" in contrast to (2) a "standing before" in a stance of separation.  In Heidegger's ontology, we are in a sense trapped in our deepest being, unable to extract ourselves. In his 1934 essay "Quelques réflexions sur la philosophie de l'hitlérisme" written for a Catholic journal shorty after Pope Pius had signed *concordats* with the Nazi regime, Levinas expresses this idea of "the fact", "le fait" in French, a  as the "fait accomplit": "The fait accompli, swept along by a fleeing present, forever evades man's control, but weighs heavily on his destiny. True freedom, the true beginning would require a true present, which, always at the peak of a destiny, forever recommences that destiny."  Here introduces several motifs alongside the the terminology of facts:  the weight of the facts of fate, and the idea of re-starting, of beginning anew.  Within this article, Levinas details remarks that Jewish response to this brutality of facts is through expression of radical powerlessness as "remorse", a word that will take on additional significations as Levinas develops his metaphorics of eating and other modes of orality.  In a 1935 issue of *Paix et Droit*, the journal of the *Alliance Israelite Universelle*, Levinas reflects upon the gravity of being rivited fate into a fatality, the possibility of death under Hitler: "The pathetic destiny of being Jewish becomes a fatality. One can no longer flee it. The Jew is ineluctably riveted to his Judaism. ..., Hitlerism discovers all the gravity of the fact of being Jewish"
 
-In his 1935 article "De L'evasion" published in Recherches Philosophiques, Levinas rearticulates his previous metaphorics of stance and position, birth, nominal facts (*le fait*) and verbal doing (*faire*), and being riveted by gravity.  In his introduction to this essay, Jacques Rolland proposes that the task incumbent upon readers of Levinas is to "read in an early text the inscription of a future writing -- if only *en creux* (in hollow) -- of a book 'to come'" (OE 3, translation modified).  Whether Rolland himself intends his metaphor of the hollow to remind us of the womb, it seems clear that Levinas's writing proceeds "genealogically", a metaphor which John Llewlyn's reminded us can be taken in a variety of senses: (1) metaphorics of the family (2) the generation of these and other figures as ethical-phenomenological events, (3) situaton of his work as an event within an inheritance of philosophy including of Nietzsche and of the concept of generality, (4) the way his writing develops from one publication to another. (ELGE: 1)  How should we characterize the historical development of Levinas's texts?  THe metaphorics from the agricultural domain, such as the husks that conceal the kernel or the acorn that anticipates the tree, seem already committed to the concepts of potentiality and possibility in such a way that, a logic of production which Levinas compares to the operation of a machine in which "one can just as well say that the result is the final cause, or the effect, of the first movement." (TI 167)  Instead, Levinas's discussion of an "anterioir posterioiry" can the way that the heritae of the genoalogical past can be appropriated by the rebirth of a present moment.  "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "  The sequential model of history as a series of cause-and-effects in inverted in the event of the event of anterior posterioiry, in which the present momemnt assumes the past through retrospection. However the past generates the present, the generation of the present is also a separate moment unto itself, which generates its own tradition to account for its origination. When considering the trajectory of Levinas's work, we must therefore realize both that the each past work materializes a metaphorical and conceptual constellation that can furnishes raw material for new creation and also that each new creation creates a genealogy for itself retrospectively reassembling the past into a synchronic represeantation, from the perspective of its own position, in the moment of its creation.  
+In his 1935 article "De L'evasion" published in *Recherches Philosophiques*, Levinas rearticulates his previous metaphorics of stance and position, birth, nominal facts (*le fait*) and verbal doing (*faire*), and being riveted by gravity.  In his introduction to this essay, Jacques Rolland proposes that the task incumbent upon readers of Levinas is to "read in an early text the inscription of a future writing -- if only *en creux* (in hollow) -- of a book 'to come'" (OE 3, translation modified).  Whether Rolland himself intends his metaphor of the hollow to remind us of the womb, it seems clear that Levinas's writing proceeds "genealogically", a metaphor which John Llewlyn's reminded us can be taken in a variety of senses: (1) metaphorics of the family (2) the generation of these and other figures as ethical-phenomenological events, (3) situaton of his work as an event within an inheritance of philosophy including of Nietzsche and of the concept of generality, (4) the way his writing develops from one publication to another. (ELGE: 1)  How should we characterize the historical development of Levinas's texts?  THe metaphorics from the agricultural domain, such as the husks that conceal the kernel or the acorn that anticipates the tree, seem already committed to the concepts of potentiality and possibility in such a way that, a logic of production which Levinas compares to the operation of a machine in which "one can just as well say that the result is the final cause, or the effect, of the first movement." (TI 167)  Instead, Levinas's discussion of an "anterioir posteriority" can the way that the heritae of the genoalogical past can be appropriated by the rebirth of a present moment.  "The cause of being is thought or known by its effect as though it were poste­rior to its effect. We speak lightly of the possibility of this “as though,” which is taken to indicate an illusion. But this illusion is not unfounded; it constitutes a positive event. The posteriority of the anterior—an in­version logically absurd—is produced, one would say, only by memory or by thought. ... Every anteriority of the given is reducible to the instantaneity of thought and, simultaneous with it, arises in the present. "  The sequential model of history as a series of cause-and-effects in inverted in the event of the event of anterior posterioiry, in which the present momemnt assumes the past through retrospection. However the past generates the present, the generation of the present is also a separate moment unto itself, which generates its own tradition to account for its origination. When considering the trajectory of Levinas's work, we must therefore realize both that the each past work materializes a metaphorical and conceptual constellation that can furnishes raw material for new creation and also that each new creation creates a genealogy for itself retrospectively reassembling the past into a synchronic represeantation, from the perspective of its own position, in the moment of its creation.  He declares that traditional philosphy revolted against the ontological primacy of Being because 
+
+In contrast to his 1932 philosohpical article whcih dramatically endorsed the well-deserved spell-binding popularity of Heidegger's disciplined genius, the urgency of getting out of the ontological element expressed by his 1935 article "De L'evasion" echoes the tone of "Reflectoins on the PHilosophy of Hitlerism" which implored its readers to affirm the humanity of man over the Germanic assertion of a will-to-power that exerts a force that remains attached to the one who exerts it and subordinates those subject to it, that universalizes through war and conquest.  The introductory sentence Its introductory section frames this "revolt" against the against the ontological conception of the facts, referring to it in the first sentence as the "brutal fact of being that assaults [human] freedom" and warning in the last paragraph about a the dangers of a "certain civilization, firmly established in the *fait accompli* of being and incapable of getting out of it."  Levinas draws on the literary notion of the escape the from literary world for the way that it the individual no longer belongs to himself but is swept up by the universal order, rivited by the elementary truth that there is being (*il y a l'etre*), in all its brutality and gravity.  Rather than committing to this ontological "fact of being", a genitive phrase that indicates both the fact that there being dominates and that being is manifested as facts, Levinas echoes his previous metaphorics of the idealist subject "standing before the facts" in his analysis of "the fact of self-positing" which also resembles the escape from oneself.  The event of self-positing, felt most nakedly in states like shame and nauseau, reveals that the "me", the first-person, is riveted not to the universal  of being, but to the third person of the "self." The "me" who is the subject of experience is also experienced as a thing posited in the world, a naked materiality, "almost in the very fact of having a body, of being-there." By using the phrase "being-there", Levinas obviously means to parody Heidegger's effort to replace human subjectivity with *Dasein*, "being-there" in German. Levinas thus indicates that the location where humans exist is not determined by facts revealed the destiny of Being but rather by the establishment of the position of a nakedly material self. Therefore, gravity and death are not imposed by elemental destiny but, as a "kind of dead weight" that the human experiences as an enchainment to himself.  
+
 
 
 /=== end draft ===/
@@ -136,47 +139,126 @@ In his 1935 article "De L'evasion" published in Recherches Philosophiques, Levin
 
 
 
-/* transition here to On Escape */
-Maybe start with Rolland
-rolland  "To philosophize: Is this to decipher a hidden writing in a
-palimpsest?" 1 The task incumbent on us is perhaps the inverse
-of this. It should consist of reading in an early text the inscrip-
-tion of a future writing-if only obliquely [en creux]-of a
-book "to come,
+negation
+ Ontologism in its broadest meaning remained the fundamental dogma of all thought. Despite all its subtlety, it remained prisoner of an elementary and simple principle, according to which one could think and feel only that which exists or is supposed to exist. A principle more imperious than that of non-contradiction, since here nothingness itself-to the degree that thinking encounters it-gets clothed with existence, and so we must without restriction state, against Parmenides, that non-being is.
 
-Anterior Posterity
+
+Every civi-
+lization that accepts being-with the tragic despair it contains
+and the crimes it justifies-merits the name "barbarian" [
 
 
 
 
+In On Evasion, Levinas discusses a lot of diferent facts:
+
+? On the contrary, is it nothing else than the
+mark of a ?
+
+Consequently, the only path open for us to satisfy ideal-
+ism's legitimate demands without nevertheless entering into its
+erring wa
 
 
- A movement altogether characteristic ofLevinasian writing,
-which will appear above all in his great works and, no doubt most
-powerfully, in OB. This is a revolving movement that Silvano Pet-
-rosino defines in the following way: "Levinas's text repeats itself,
-but it is precisely in this repetition that it must be read. In this rep-
-etition, the writing does not progress, it deepens." See Silvano Pet-
-rosino and J. Rolland, La verite nomade (Paris: Editions la Decou-
-verte, 1984).
+In escape the I flees itself, not in opposition
+to the infinity of what it is not or of what it will not become,
+but rather due to the very fact that it is or that it becomes. I
 
+The escape we envisage should look
+to us like the inner structure of this fact of self-posmments/frpb1o/earth_mage_negative_speed/]
+
+On the contrary, need will allow us to discover,
+not a limitation of that being that desires to surpass its limits in
+order to enrich and fulfill itself, but rather the purity of the fact
+of being, which already looks like an escape.
+
+The fault consists not in the lack of pro-
+priety but almost in the very fact of having a body, of being
+there [see Roll
+
+
+self-positing
+=============
+ Thereby, nausea posits itself not only as some-
+thing absolute, but as the very act of self-positing: it is the af-
+firmation itself of being. It refers only to itself, is closed to all
+the rest, without windows onto other things.
+
+Therefore, one might say,
+nausea reveals to us the presence of being in all its impotence,
+which constitutes this presence as such. It is the impotence of
+pure being, in all its nakedness. Therefore, ultimately, nausea
+also appears as a fact of consciousness that is "exceptional
+
+
+Every civi-
+lization that accepts being-with the tragic despair it contains
+and the crimes it justifies-merits the name "barbarian" [
+
+need for excendence
+==================
+. The ground of this
+theme is constituted-if one will pardon the neologism-by
+the need for excendence. 4
+
+surpass  superlative relationship to oneself
+ If, like a process that is far
+from closing up on itself, pleasure appears in a constant sur-
+passing of oneself, it breaks just at the moment where it seems
+to get out absolutely. It d
+
+self-vomiting
+
+There is in nausea a refusal to remain there, an effort to get
+out. 
+
+il y a l'etre  being held, weight
+=============
+a kind of dead weight in the
+depths of our being,
+
+ or, in other words, the
+impossibility of distinguishing, in this being, what takes on the
+weight [ of being] from that weight itself. 
+
+
+esperate:
+in any case, it is so for any attempt to act or to think. And this
+despair, this fact of being riveted, constitutes all the anxiety of
+nausea. In nausea-which amounts to an impossibility of be-
+ing what one is-we are at the same time riveted to ourselves,
+enclosed in a tight circle that smothers.
+
+
+
+ in no way fixes its ends in ad-
+vance but creates them instead. Does the created being not be-
+54
+ On Escape
+come a burden, qua event inscribed in a destiny, for its creator?
+It is precisely from all that is weighty in being that escaping sets
+forth
+
+
+ In the iden-
+tity of the I [mot], the identity of being reveals its nature as en-
+chainment, for it appears in the form of suffering and invites us
+to escape. Thus, escape is the need to get out of oneself, that is,
+to break that most radical and unalterably binding of chains, the
+fact that the I [moil is oneself[soi-meme}
+
+it shows up the nakedness of an existence inca-
+pable of hiding itself. 
+
+
+g, for her
+body appears to her with that exteriority to self that serves as a
+form of cover.
+
+
+end
 
 self-positing is a faire, a doing 
-
- On the other hand, it seemed interesting
-to us to multiply the references to Levinas's later work, to show
-how he was able later on to take up, develop, modify, or simply
-abandon certain of the analyses and intuitions here. I
-
-What nausea manifests, ultimately, is being as the
-there is [ii ya} of the there is being [ii ya de ntre], when there is
-nothing yet [quand ii n'y a pas encore] or
-
-. Some-
-thing that is neither a subject, nor a substantive. T
-
-All this meditation on being riveted and on
-the escape whose need it elicits is also a meditation on the body,
 
 
  Rather, it expresses the sufficiency of the fact of being,
@@ -193,9 +275,10 @@ things their toy-like uselessness heralds the precise instant at
 which infancy comes to an end, and defines the very notion of
 seriousness. W
 
- Does the created being not be-
 54
  On Escape
+
+ Does the created being not be-
 come a burden, qua event inscribed in a destiny, for its creator?
 
 n. The ground of this
@@ -223,7 +306,9 @@ de se poser]
 
  On the contrary, need will allow us to discover,
 not a limitation of that being that desires to surpass its limits in
-order to enrich and fulfill itself, but rather the p. 
+order to enrich and fulfill itself, but rather the he purity of the fact
+of being, which already looks like an escape.
+ 
 
 We note in the phenomenon of malaise a different
 and perhaps superior demand: a kind of dead weight in the
