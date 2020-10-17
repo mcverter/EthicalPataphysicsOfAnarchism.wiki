@@ -110,6 +110,10 @@ Throughout his writing , Levinas shows a great deal of attention to his language
 
 Above all, the positive relationships between each pole does not immediately turn into violence, war, and murder.  For this reason when Richard Cohen reduces Levinas's work to a slogan, arguing that "battle cry would be 'Against evil, for the good!'"  Do these polemics express Levinas's metaphorics or does it instead borrow from Hegel's discussion of the struggle-unto-death? Doesn't Nietzsche already warn about how the nobleman's distinction between "good" and "bad" degenerated into the man of *ressentiment*'s distinction between "good" and "evil"?
 
+A case example of negation and positive.  In both cries War and murder. In the other contempt.  
+
+
+
 For this reason, claiming as does Cohen that "the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (EHG 183) or to reduce his thought to the maxim "The Other is the Most High" occludes many of the relativistic dynamics within Levinas's wordplay. The phrase "central claim" should already give readers pause, as the idea of centrality seems incongruous with a philosopher who discusses "decentering" or "denucleation" at length. The center of Levinas's text is often hard to pinpoint, and to identify one point as being more central often results in an image distorted by weight of that particular constellation of terms. Terms do become more prominent in Levinas's text but this is a function of frequency of usage, their periodicity of appearance, and resonances with other terms. When one reads a proclamation such as "The Other is Most High", one must immediately understand that the dimension of height is already in relation to the dimensional depth of gravitational weight and that the superlative excess of "most" both animates this dynamic and is also related to the terminology of abasement.
 
 The maxims of Levinas, ethical proclamations such as "The Other is the Most High" and "Ethics is First philosophy", must be understood in terms of the myriad relationships they imply. As explained above the first as somehow superior to the secondary but these apparent opposites are already in a complex relationship of mutual refraction. Beyond this, ordinality does not work according the the rules of mathematical logic : zero does not follow one or one follow two or two follow three in a simple sequence, where each successive term can be deduced by adding an increment to it, but each of these numeric transitions is already a specific ethical relationship. The difference between zero and one is the birth of a subjective first person from nothingness; the difference between one and two is the dyadic relationship with a second person, the difference between two and three is the introduction of the third person into this intimacy and with him the multiplicity of generality.
@@ -134,10 +138,44 @@ In contrast to his 1932 philosohpical article whcih dramatically endorsed the we
 
 In addition to reappropriating the metaphorics attributed previously to Heidegger's facticity and idealist subjectivity in his analysis of the self-positing of the me as self, Levinas's analysis of escape both echoes Heidegger and will resound in his future metaphorics.  Levinas takes from Heidegger his redesicovery of *becoming* as "our first model of being", but his articulation of temporality as a unity of ecstasis, which Heidegger derives from the Greek *EKSTASTIS*, meaning literally outside (EK) standiing (STASIS)   "Temporality is not, prior to this, an entity which first emerges from itself; its essence is a process of temporalizing in the unity of the ecstases."  In contrast, Levinas's discussions of various modes of escape describe precisely the way I can take leave of my self, of how emergence from self takes place.  Levinas expresses this becoming from out of oneself through the prefixes "ex" and "sur", calling the need to get out of oneself a "need for excendence" which is manifested also in pleasure as "a constant surpassing of oneself." This trajectory of this evasion is charted through his usage of the prefix "re", as needs are "reborn", expressed by a "refusal", the "refusal to remain there", in the "there" where the facts are, the *Da* of Heidegger's *Dasein*, the *y* of the French *il y a* as in  *il y a de l'etre* there is being" (OE); to remain in bondage to the facts of being-there and by the "revolt" for human freedom, the same "revolt" that was announced in the first line as the philisiphical "revolt ... against the idea of being."  Although Levinas employs the metaphors of creation, rebirth, and infancy within this article, written from the despair of naked powerlessness to escape the very present possiblity of brutality, the only affirmation Levinas articluates is the being "revolted from the inside", as the embodied mailaise of nauseau that precedes vomiting, an mode of purging from oneself through one's orality. 
 
+Levinas's articles from the 40s represent a transition 
+
+A discontinuity and continuity with Levinas's two major works of the 1940s, *From Existence to the Existent* and *Time and the Other*  which extend and transform the metaphorics from his previous work.  Levinas explains that in his first purlibcaiton Existnece and Existents "the product of studeis begun during the wayr and written down for the most part in captivity"
+
+
+(faire -- doing)
+(avoir -- having)
+(birth/death/creation/resurrection)
+(stance -distance)
+(substantive)
+
+
+
+
+
+
+
 
 /=== end draft ===/
+During the out
 
+Notes from Short History of Existentialism
+====================
+Levinas answers why death instead of life 
 self-positing is a faire, a doing 
+
+existentialism think existence as event
+the pure fact of existing which is the event, not a producing or an acting
+articulation of the event of being
+being is transitive
+there are no longer any copulas.  copulas express the event of being
+potentially pases into act is the end of the potentiality
+death is the possibiity of impossiblity 
+relate with death instead
+in order that power must constitute being 
+that being may inevitably be event
+other than act or finality of gol 
+detacjes the notion of ossiblity from act
 
 
 /====================================/
@@ -1210,6 +1248,10 @@ END CHRONOLOGY
 
 
 # Of Woman Born
+"for it hath cow'd my better
+part of man!. . . I'll not fight with thee."
+
+
 
 Be bloody, bold, and resolute. Laugh to scorn
 The power of man, for none of woman born
