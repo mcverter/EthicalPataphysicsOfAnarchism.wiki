@@ -140,15 +140,331 @@ In addition to reappropriating the metaphorics attributed previously to Heidegge
 
 Levinas's articles from the 40s represent a transition 
 
-A discontinuity and continuity with Levinas's two major works of the 1940s, *From Existence to the Existent* and *Time and the Other*  which extend and transform the metaphorics from his previous work.  Levinas explains that in his first purlibcaiton Existnece and Existents "the product of studeis begun during the wayr and written down for the most part in captivity"
+A discontinuity and continuity with Levinas's two major works of the 1940s, *From Existence to the Existent* and *Time and the Other*  which extend and transform the metaphorics from his previous work.  Levinas explains that in his first purlibcaiton Existnece and Existents "the product of studeis begun during the wayr and written down for the most part in captivity", unable to consider philosohical works published between 1940 and 1945.   A continuation of metaphors and meditations. One of the interesting things that has come out is that Levinas's prison notebooks which are spread his years as a prisoner of war in the Germans.   levinas already anticipates the porblematic of having in his prison writing when he describes the "problem of ownership" and "​the phenomenon of possession.”  How does the problamitc of having something occur when a person is said to "have" something -- neither the present-at-hand object in space lying independnetly in front of oneself or the ready-to-hand itemes which offer themselves, but how are things related to oneself as ownership.  Heidegger alreayd indicates this problems when he articulates "Eigenlichtkeit" authenticity (own-most) as "*Jemeinigkeit" (mine-ness).  But how does the object present itself as related to me in the first place, either as an object of contemplation or a tool which presents itself for manipulation and by what is the relationship of "mine" possible, by what reflexivity of self-relation make the idea of "mine" possible .  
 
 
-(faire -- doing)
-(avoir -- having)
+
+
+ in presence-at-hand; in subsistence; in validity; in Dasein; in the 'there is' .1 I
+In 1947, Heidegger will formally thematize this more specifically as "es gibt" there is, a giving a thematic of exchange that giving will work into the contrast with heidegger and the dynamics of the gift in his own work
+
+Il y a already has this principle of "having" in it.  The impersonality of this phrase is already in the Levinas commentary comparing it to impersonal phrasings of states "It is raining" (il pleut).  The "y" there is a parody of Heidegger's assertion that the there is where Dasein finds itself in the present with its fact possiblities laid out in front of itself, estatically projectingitself toward the future.  There is a place related to an it not to Being.  The avoir.  It has you there.  Present at hand.  You are there.
+The notion of possession and having is at work thoughout From Existence to the Existent.   
+Unlike a game, where things do not have possession with themeslves.  
+
+In his analysis of fatigue and action, Levinas states "To clarify the connection we have caught sight of between being and action when we found a "one has to be" at the bottom of the "one has to do," and when the beginning of an action seemed to contain the fundamental structure of existence doubling up into being and having and
+succumbing under the burden of its having"  The problem of starting from oneself is a problem of having first The riveting described before to being is now a
+
+
+
+
+The return of the present to itself is the affirmation of the already riveted to itself, already
+doubled up with a self.
+
+The trouble one feels before the beloved does not only precede what we
+call, in economic terms, possession, but is felt in the possession too. In the random agitation of
+caresses there is the admission that access is impossible, violence fails, possession is refused.
+
+ is
+being as an impersonal field, a field without proprietor or master, where negation, annihilation
+and nothingness are events like affirmation, creation and subsistence, but impersonal events. 
+
+
+Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
+encumbering, but is a condition: consciousness is here. Th
+
+The act of taking position
+does not transcend itself. This effort which does not transcend itself constitutes the
+present or the "I". To the notion of existence, where the emphasis is put on the first
+syllable, we are opposing the notion of a being whose very advent is a folding back upon
+itself, a being which, contrary 
+
+
+
+(identity)
+id-entity:  entity of the id c. 1600, "sameness, oneness, state of being the same," from Middle French identité (14c.), from Medieval Latin identitatem (nominative identitas) "sameness," ultimately from Latin idem (neuter) "the same" (see idem). [For discussion of Latin formation, see entry in OED.] Earlier form of the word in English was idemptitie (1560s), from Medieval Latin idemptitas. Term identity crisis first recorded 1954. Identity theft attested from 1995. Identity politics is attested by 1987.
+
+
+first person, postion of instant
+. But at the same time the personal
+form of the cogito, the "I" of the "I think," imposes that certainty. The cogito is not a
+meditation on the essence of thought, but the inward relationship between the ego and its
+act, the unique relationship of the “I” with a verb in the first person form. 
+
+This self-reference of the present instant is possible through a stance taken at a site. 
+
 (birth/death/creation/resurrection)
-(stance -distance)
+
+. It is not a continual birth,
+understood as a distinct operation by which an existent takes over its existence, apart
+from what it may do to conserve it. To see the
+
+We must then try to grasp that event of birth in phenomena which are prior to reflection.
+
+a movement which thus expresses the peculiar relationship one has
+with existence — birth as a relationship — must not be confused with a judgment.
+
+The present is an ignorance
+of history. In it the infinity of time or of eternity is interrupted and starts up again. The
+present is then a situation in being where there is not only being in general, but there is a
+being, a subject. Because the present refers only to itself, starts with itself, it refracts the
+future.
+
+ The instant in which existence is both born and dies is followed by an
+instant in which existence is born, which inherits its legacy.
+
+The theory of continuous creation in Descartes and Malebranche refers, on the
+phenomenal level, to the incapacity of an instant to join up itself with the following
+instant
+
+. Each instant is a beginning, a birth. Keeping to the strictly
+phenomenal level and leaving aside the transcendent relationship that Malebranche
+perceives in the instant, it remains that of itself an instant is a relationship, a conquest,
+although this relationship does not refer to any future or past, nor to any being or event
+situated in that past or future. An instant qua beginning and birth is a relationship sui
+generis, a relationship with and initiation into Being.
+
+
+esurrection of the
+"I." We believe that the "I" does not enter identical and unforgiven — a mere, avatar —
+into the following instant, where it would undergo new experience whose newness will
+not free it from its bond with itself — but that its death in the empty interval will have
+been the condition for a new birth
+
+Time is not a succession of instants filing
+by before an I, but the response to the hope for the present
+
+ The dynamism of the "I" resides in the very presence of the
+present, in the exigency which this presence implies. This exigency does not concern
+perseverance in being, nor, properly speaking, the impossible destruction of this presence,
+but the unraveling of the knot which is tied in it, the definitive, which its evanescence
+does not undo. It is an exigency for a recommencement of being, and a hope in each
+recommencement of its non-definitiveness. The "I" is not a being that, as a residue of a
+past instant, attempts a new instant It is this exigency for the non-definitive. The
+"personality" of a being is its very need for time as for a miraculous fecundity in the
+instant itself, by
+
+
+the concrete present, pregnant with all its past, already leaps
+toward the future; it is before and after itself
+
+
+(reflexion )
+It does not purely and simply exist. Its movement of existence which might
+be pure and straightforward is bent and caught up in itself, showing that the verb to be is
+a reflexive verb: it is not just that one is, one is oneself
+
+f. What comes from the outside
+illuminated is comprehended, that is, comes from ourselves.
+Light makes possible, then, this enveloping of the exterior by the inward,
+
+
+that
+is, the nontransmutation of our exteriority into inwardness, which forms realize
+
+
+Behind the luminosity of
+forms, by which being already relate to our "inside," matter is the very fact of the there is
+
+The mind does not find itself faced with an apprehended exterior. The exterior
+— if one insists on the term — remains uncorrelated with an interior. 
+
+ but
+horror turns the subjectivity of the subject, his particularity qua entity, inside out. 
+
+(positive negative)
+ To shake hands with a friend is to express one's friendship for him, but it is to
+convey that friendship as something inexpressible, and indeed as something unfulfilled, a
+permanent desire. The very positivity of love lies in its negativity.
+
+ Consciousness, in its opposition to the unconscious, is not constituted by the
+opposition, but by this proximity, this communication with its contrary:
+
+
+The dialectic of time is the very
+dialectic of the relationship with the other, that is, a dialogue which in turn has to be
+studied in terms other than those of the dialectic of the solitary subject The dialectic of
+the social relationship will furnish us with a set of concepts of a new kind. And the
+nothingness necessary to time, which the subject cannot produce, comes from the social
+relationship
+
+57
+f bringing out the specific terms with which
+dialogue has to be conceived
+
+disruption of simple negativity 58
+. He is what I am not: he
+is the weak one whereas I am the strong one; he is the poor one, "the widow and the
+orphan." 
+
+. For the
+intermediary of a father is required in order that we enter into fraternity, and in order that
+I be myself the poor one, the weak and pitiful. And 
+
+ Or
+else the other is the stranger, the enemy and the powerful one. What is essential is that he
+has these qualities by virtue of his very alterity. 
+(macbeth murder death and rebirth)
+. "The times have been, that when the Brains were out,
+the man would dye, and there an end; But now they rise again ... and push us from our
+stools. This is more strange than such a murther is.
+(weight burden)
+Existence drags behind it a weight 
+
+consists in the mastery the existent exercises on existence, but also in the weight
+of existence on the existent.
+
+
+(substantive)
+Time does not flow like a river. But the present brings about the exceptional
+situation where we can give to an instant a name, and conceive it as a substantive. Not by
+an abuse of language, but in virtue of an ontological transmutation, an essential
+equivocation. 
+
+ld. We were
+concerned with determining the meaning of a much more general fact, that of the very
+apparition of an existent, a substantive in the heart of this impersonal existence, which,
+strictly speaking, we cannot give a name to, for it is a pure verb. A verb is not simply a
+
+name for an action like a noun is a name for a thing. The function of a verb does not
+consist in naming, but in producing language, that is, in bringing forth the seeds of poetry
+which overwhelm "existents" in their position and their very positivity
+
+Hypostasis, the apparition of a substantive,
+is not only the apparition of a new grammatical category; it signifies the suspension of
+the anonymous there is, the apparition of a private domain, of a noun.
+
+. An
+entity — that which is — is a subject of the verb to be, and thus exercises a mastery over
+the fatality of Being, which has become its attribute. Someone exists who assumes Being,
+which henceforth is his being
+
+(substance)
+ but originally is the impersonal,
+non-substantive event of the night and the there is. It is like a density of the void, like a
+murmur of silence. 
+
+Its evanescence is the ransom paid for
+its subjectivity, that is, for the transmutation, within the pure event of being, of an event
+into a substantive — a hypostasis.
+
+
+
+(stance -distance) having a place for oneself 
+This activity of
+inactivity is not a paradox; it is the act of positing oneself on ground, it is rest inasmuch
+as rest is not a pure negation but this very tension of a position, the bringing about of a
+here. 
+
+the upsurge of an existent into existence, a hypostasis
+
+Objects are destined for me; they are for me. Desire as a relationship with the world
+involves both a distance between me and the desirable, and consequently a time ahead of me, and
+also a possession of the desirable which is prior to the desire. This position of the desirable,
+before and after the desire, is the fact that it is given. And the fact of being given is the world.
+in its
+impersonality so as to then be able to analyze the notion of the present and of position, in which a
+being, a subject, an existent, arises in impersonal Being, though a hypostasis.
+
+Thought, which idealism has accustomed us to locate outside of space, is — essentially,
+and not as the result of a fall or degradation —
+
+40 standing
+ There is not only a consciousness of localization, but a
+localization of consciousness, which is not in turn reabsorbed into consciousness, into
+knowing. There is here something that stands out against knowing, that is a condition for
+knowing. T
+
+Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
+encumbering, but is a condition: consciousness is here. Th
+
+ A subject's immobility, its steadiness, is not the
+result of an invariable reference to some coordinates of ideal space, but of its stance, the
+event of its position, which refers only to itself and is the origin of fixity in general — the
+beginning of the very notion of beginning
+
+
+. It is not situated in a space given beforehand; it is the irruption in anonymous
+being of localization itself.
+
+
+The body has of course always been taken to be more than a chunk of matter. It
+
+What is essential is an instant is its stance. Yet this stop harbors an event.
+
+What is absolute in the relationship between existence and an existent, in an
+instant, consists in the mastery the existent exercises on existence, but also in the weight
+of existence on the existent.
+
+
+That is not to define the present by the present, but to
+catch sight of a relationship with itself in the present. The present refers only to itself, but
+this reference, which should have dazzled it with freedom, imprisons it in an
+identification. The present, free with respect to the past, but a captive of itself, breathes
+the gravity of being in which it is caugh
+
+Consciousness, position, the present, the "I," are not initially — although they are finally
+— existents. They are events by which the unnameable verb to be turns into substantives.
+They are hypostasis.
+
+. In the hypostasis of an instant — in which a
+subject's mastery, power, or virility are manifested as being in a world,
+
+to be absolutely master of being,
+
+The present instant constitutes a subject which is posited both as the master of time and
+as involved in time. The present is the beginning of a being. The expressions which
+constantly recurred in this exposition, such as "the fact of ...," "the event of ...," "the
+effecting of ...," aim to convey this transmutation of a verb into a substantive, and to
+express beings at the instant of their hypostasis, in which while still in movement they are
+already substances. Such expressions are consonant with a general method of dealing
+with states as events.   The true substantiality of a subject consists in its substantivity: in
+the fact that there is not only, anonymously, being in general, but there are beings capable
+of bearing names.
+
+adjective
+there arise players in
+existence, existents having being as an attribute — an exceptional attribute, to be sure,
+but an attribute.
+
+This impossibility for the ego to not be a
+self constitutes the underlying tragic element in the ego, the fact that it is riveted to its
+own being
+
+gy. Being me involves a bond' with
+oneself, an impossibility of undoing oneself. To be sure, a subject creates a distance from
+itself, but this stepping back is not a liberation.
+
+ The
+present introduces into existence the preeminence, the mastery and the very virility of the
+substantive. T
+
+They are not what is suggested by the notion of freedom. Whatever be the
+obstacles existence presents to an existent and however powerless it may be, an existent
+is master of its existence, as a subject is master of its attribute. In an instant an existent
+dominates existence.
+
+In position, in the relationship which it effects with a place, in the here, we will
+find the event by which existence in general, anonymous and inexorable, opens to leave
+room for a private domain, an inwardness
 (substantive)
 
+"I" would be an indestructible point, from which acts and thought emanate, without
+affecting it by their variations and their multiplicity. But can the multiplicity of accidents
+not fail to affect the identity of the substance? The relationship of the substance with the
+accidents are them-f selves so many modifications of that substance, such that the idea of
+substance is going to enter in an infinite regression. It is there that the concept of
+knowing makes it possible to maintain the identity of substance under the variation of
+accidents
+
+verbal and nominal to be and to have 
+But the idealist interpretation of the identity of the “I” makes use of the logical idea of
+identity, detached from the ontological event of the identification of an existent. For
+identity is something that belongs not to the verb to be, but to that which is, to a noun
+which has detached itself from the anonymous rustling of the there is. Identification is in
+fact the very positing of an entity in the heart of the anonymous and all-invading being.
+One can then not define a subject by identity, since identity covers over the event of the
+identification of the subject
 
 
 
