@@ -105,14 +105,9 @@ heavy spade with our naked and bleeding foot." (Levinas, Existence and Existents
 CENTRAL TOPIC
 /====================================/
 
-Throughout his writing , Levinas shows a great deal of attention to his language. Many translators and commentators have noted this prominent fact and have drawn out the many resonances of his terms, yet we still require more genealogical explorations of his works. Once we do this, we begin to appreciate the parameters of Levinas's text, the semantic and etymological relations among them, and the functional transformation of these relationships. Given that Levinas's writing so often resounds "paradoxically" to many commentators, given that one can so easilty juxtapose two sentences even within the same text that seem to imply the opposite, I must distinguish from the start Levinas's employment of logical relations from the mode in which they are used in what Levinas refers to as "formal logic" (Writing and Difference). First of all, negation already implies positive relationship, in which each term maintains its own specific gravity. Opposites don't cancel each other out.  For this reason, the negation of a negation is neither a tautology nor a direct reflection but rather a warped, inflected image produced by the light refracted by this gravitational excess, as positive as an electromagnetic polarity, unfied with it in a relativistic field theory. 
+Throughout his writing , Levinas shows a great deal of attention to his language. Many translators and commentators have noted this prominent fact and have drawn out the many resonances of his terms, yet we still require more genealogical explorations of his works. Once we do this, we begin to appreciate the parameters of Levinas's text, the semantic and etymological relations among them, and the functional transformation of these relationships. 
 
-
-Above all, the positive relationships between each pole does not immediately turn into violence, war, and murder.  For this reason when Richard Cohen reduces Levinas's work to a slogan, arguing that "battle cry would be 'Against evil, for the good!'"  Do these polemics express Levinas's metaphorics or does it instead borrow from Hegel's discussion of the struggle-unto-death? Doesn't Nietzsche already warn about how the nobleman's distinction between "good" and "bad" degenerated into the man of *ressentiment*'s distinction between "good" and "evil"?
-
-A case example of negation and positive.  In both cries War and murder. In the other contempt.  
-
-
+Given that Levinas's writing so often resounds "paradoxically" to many commentators, that one can so easily juxtapose two sentences even within the same text that seem to imply the opposite, we must distinguish from the start Levinas's employment of logical relations from the mode in which they are used in what he refers to as "formal logic" (Writing and Difference). First of all, negation already implies positive relationship, in which each term maintains its own specific gravity. Opposites don't cancel each other out.  For this reason, the negation of a negation is neither a tautology nor a direct reflection but rather a warped, inflected image produced by the light refracted by this gravitational excess, as positive as an electromagnetic polarity, unfied with it in a relativistic field theory. Given that apparent negations within Levinas's texts are made possible by a prior positivity, it seems inappropriate to reduce Levinas's work to a set of polemical polarities.  Most particularly, we must wonder whether Levinas would endorse any formulation of his thought as violence, such as Richard Cohen's assertion that Levinas's "battle cry would be 'Against evil, for the good!'" Do these polemics express Levinas's metaphorics?  They are perhaps reminiscent of Hegel's discussion of the struggle-unto-death, which tempts each member of a dialectical pole into the destruction of the other.   Moreover, Cohen's employment of the good/evil distinciton evokes not Levinas but rather Nietzsche's explanation of how the nobleman's distinction between "good" and "bad" degenerated into the man of *ressentiment*'s distinction between "good" and "evil."  Nietzsche's analysis already indicates that the way we create our oppositions are already determined by the way we understand the world. For Levinas, who argues that even before the other person appears as an enemy or an oppressor, he only occupies that status because of the positivity of his otherness. 
 
 For this reason, claiming as does Cohen that "the central claim in Levinas is that the face of the other is manifested in and manifests a moral height” (EHG 183) or to reduce his thought to the maxim "The Other is the Most High" occludes many of the relativistic dynamics within Levinas's wordplay. The phrase "central claim" should already give readers pause, as the idea of centrality seems incongruous with a philosopher who discusses "decentering" or "denucleation" at length. The center of Levinas's text is often hard to pinpoint, and to identify one point as being more central often results in an image distorted by weight of that particular constellation of terms. Terms do become more prominent in Levinas's text but this is a function of frequency of usage, their periodicity of appearance, and resonances with other terms. When one reads a proclamation such as "The Other is Most High", one must immediately understand that the dimension of height is already in relation to the dimensional depth of gravitational weight and that the superlative excess of "most" both animates this dynamic and is also related to the terminology of abasement.
 
@@ -126,7 +121,7 @@ Even though a given work is published synchronically in a singular work where th
 
 Beyond the accretion of sedimentary layers of historical usage that weighs down the position of every term thematized into a system, the gravity of the materiality itself remains always refractory to light. It is unclear how far back we must go to trace the birth of language and whether any origin myth could capture the miracle of its generation. Following the work of Sabina Spielrein, we could imagine a midwife for language in the materiality of maternity, as evidenced by the usage of the bilabial nasal consonant "m" throughout a variety of human languages. Spielrein invites us to notice how the nursing baby, at home enjoying nourishments, its mouth both eating and kissing, respires in a cry of hunger and a call of desire, utters a vocalization, babbling repeatedly *momommomomoomo*. Even with this explanation, materiality itself is still both too dense with mystery and too open to ready for appropriation: we can only ever conceptualize this matter through a form. In this context, it can be useful to trace semantic meanings of words through their formal characteristics. Derrida indicates this question in Levinas by remarking "everything which Levinas designates as ’formal logic’ is contested in its root. This root would not only be the root of our language, but the root of all western philosophy" (WD 91). Derrida’s hint suggests that the easiest place to begin looking at Levinas’s immanent wordplay would be in his etymological roots. For example, the Indo-European root +STA+ has a long tradition in philosophy, articulated already in the Greek term *hypoSTAsis*, which was transformed into Latin as *subSTAntia*. Whereas Heidegger considers this translation of philosophical terms to be one of the primordial stages in the forgetting of Being (BW 153), Levinas romances this root back into a French through a series of substitutions, reflecting on the "STAnce" of the me-as-self in *hypostasis*, an ethical-phenomenological event which is later rewritten as "subSTItution." Not only are "hypostasis" and "substitution" rooted in the same morpheme "sta", connoting standing, but also the prefixes are translations of the same semantic reference -- "hypo" and "sub" both connote a being underneath. Not only do we have to look at the prefixes but also the morphological qualities as a whole.
 
-Already in his very earliest published works, Levinas displays extraordinary attention to language. In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate Heidegger's *Zuhandenheit*, the way the world already offers itself for our manipulation, as *maniabilite*, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense." (19n17)Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the *logos* of language. Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). E&E "whether the ex is the principle root of the verb to exist."   Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident throughout Levinas's text, even before he begins to thematize language explicitly.
+Already in his very earliest published works, Levinas displays extraordinary attention to language. In his 1932 article that introduced Heidegger to the francophone world, Levinas explains his decision to translate Heidegger's *Zuhandenheit*, the way the world already offers itself for our manipulation, as *maniabilite*, because he wishes to take "this term" -- this term through which Heidegger expresses a terminal Being-towards-Death -- "in its etymological sense" to show how it is rooted in the idea of the "hand" (19n17) Levinas remorsefully laments that his translations of Heidegger's temporalization is "obliged to resort to barbarisms" (13n5) -- already within the attempt to substitute German words for their French equivalents, one encounters barbarism, units of non-language, the vocalizations of outsiders, that perhaps echo the babbling of a baby or the grunt of an animal, but not yet a human being initiated into the *logos* of language. Levinas explicitly thematizes this importance of linguistic morphemes in his short 1949 essay in Jean Wahl's "A Short History of Existentialism", noting that what Heidegger’s “being-in-the-world,” “being-for-death,” and “being-with-Others” add to our philosophical knowledge “is that these prepositions – ‘in’, ‘for’, and ‘with’ are in the root of the verb ‘to be’ (as ‘ex’ is in the root of the verb ‘to exist’)” (Wahl 50). E&E "whether the ex is the principle root of the verb to exist."   Therefore, we should assume that Levinas is always aware of roots, prefixes, and suffixes; of the nominal, verbal, prepositional, adjectival, and adverbial parts of speech; of the active, middle, and passive voices; of the nominative, vocative, dative, genitive, ablative, accusative and even locative cases. Whether conscious or unconscious, voluntary or involuntary, this attention to morphology and etymology whether conscious or unconscious, is evident throughout Levinas's text, even before he begins to thematize language explicitly.
 
 In his 1932 article, Levinas presents Heidegger's ontology as the radical, groundbreaking solution the central problem of modern philosophy, particularly neo-Kantianism, by demonstrating that it does not pose its questions correctly.  However, Levinas then reappropriates much of the terminology he uses in his exposition of this deprecated problematic to critique ontology after 1932, as the Heidegger committed his rebellious thinking to the rise of Hitler, and continues to employ these metaphorics prominently throughout his writing.  According to this earlier analysis, the error in idealism can be understood by interrogating its model of knowledge, in that it posits a yawning chasm between the knowing subject and the known object.  Levinas begins his critique by declaring, "The concept of the subject, understood as a substance having a specific position in the entire domain of being, presents us with difficulties of two kinds." (MHO, 12)  This statement presents us with two motifs that will resonate throughout his later works: (1) the *separate position* of subjectivity and by refraction, of the other person and the public sphere of others (2) the motif of *substance* is used in a myriad of ways.  The root "stance" often stands in for the motif of separated postitionality.  The prefix "sub" is often adjoined to movements that indicate the subversive aspect of subjectivity, most significantly when it is is rejoined to the etymological root of "stance", +STA+ to stand, in the term "substitution."  In his later work, the metaphoric of substance takes on a grammatical gravity as he thematizes the relationship between the substantive and verbal, *Le Dit* and *Le Dire*. Levinas already recognizes this linguistic relations between metaphor and morphology in his 1932 article, asking whether, after we admit the essential temporality of existence, "can that [idealist] subject be called a substance and can it have being except in a purely nominal sense?"  Whether Levinas does this deliberately or simply out of linguistic habit, Levinas introduces the recurrent metaphoric of *birth* into this exposition, "The problem of correspondence between thing and thought presupposes a free activity of thought and its isolation in relation to the object. It is precisely this presupposition which renders their harmony and even their contact problematic. 'How does the subject take leave of itself to attain the object?' is what the problem of knowledge, in the last analysis, boils down to. Its true source is thus the concept of 'subject' as elaborated by modern philosophy. The cogito presided over the subject's birth."  Already there is an ambiguity in this last line: does Levinas mean only the "birth" the subject as a concept or does it already anticipate the Levinas's later conception of separated subjectivity as an exceptional genesis, what he already refers to as an "original" aspect (MHO 12)? As is already evident in Levinas's analysis, the problematic which most concerns him is that of the ecstatic, "the very paradox of existence and of time" (MHO 22), the question of how the subject can transcend itself and how this transcendence occurs through temporality.
 
@@ -138,353 +133,15 @@ In contrast to his 1932 philosohpical article whcih dramatically endorsed the we
 
 In addition to reappropriating the metaphorics attributed previously to Heidegger's facticity and idealist subjectivity in his analysis of the self-positing of the me as self, Levinas's analysis of escape both echoes Heidegger and will resound in his future metaphorics.  Levinas takes from Heidegger his redesicovery of *becoming* as "our first model of being", but his articulation of temporality as a unity of ecstasis, which Heidegger derives from the Greek *EKSTASTIS*, meaning literally outside (EK) standiing (STASIS)   "Temporality is not, prior to this, an entity which first emerges from itself; its essence is a process of temporalizing in the unity of the ecstases."  In contrast, Levinas's discussions of various modes of escape describe precisely the way I can take leave of my self, of how emergence from self takes place.  Levinas expresses this becoming from out of oneself through the prefixes "ex" and "sur", calling the need to get out of oneself a "need for excendence" which is manifested also in pleasure as "a constant surpassing of oneself." This trajectory of this evasion is charted through his usage of the prefix "re", as needs are "reborn", expressed by a "refusal", the "refusal to remain there", in the "there" where the facts are, the *Da* of Heidegger's *Dasein*, the *y* of the French *il y a* as in  *il y a de l'etre* there is being" (OE); to remain in bondage to the facts of being-there and by the "revolt" for human freedom, the same "revolt" that was announced in the first line as the philisiphical "revolt ... against the idea of being."  Although Levinas employs the metaphors of creation, rebirth, and infancy within this article, written from the despair of naked powerlessness to escape the very present possiblity of brutality, the only affirmation Levinas articluates is the being "revolted from the inside", as the embodied mailaise of nauseau that precedes vomiting, an mode of purging from oneself through one's orality. 
 
-Levinas's articles from the 40s represent a transition 
+Levinas's post-war publications demostrate both a continuity and a discontinuity with his prievious works, extending and transforming the metaphorics he had started to develop in writings such as "De L'Evasion", deepening the terminology he was starting to develop in them.  In particular, he distances himself from Heidegger's ontology by reappropriating the tropes from the idealist tradition that Heidegger had deprecated as "inauthentic."  In his first published work, titled "Existence and Existents" in English but perhaps more faithfully translated as "From Existnce to the Existent", he explains that much of the work evolved from studies he had begun before the war and continued during his captivity in a Nazi labor camp.  Within his prison notebooks, Levinas praises socialism for focusing on the root problematic of ownersip and possession.  Alongside the verbality of the verb of existence "to be", Levinas introduces the importance of having and doing. Starting in Existents and Extents explicitly thematizes the phrase "il y a", exitence even without  describing it as an impersonal field of forces, an undifferentiated sphere of existence which compels participation.  Each word within the phrase "il y a" seems significant.  Although "il y a" is best translated into English as "there is", a literal translation of each word would be rendered as "it has there".  Within the book, he draws attention to the "il", to the impersonality of the phrase, by comparing it to similar constructions such as "it is raining" (*il pleut*) or "it is warm" (*il fait chaud*).  As mentioned above, the word there (*y*), can be understood as a parody of Heidegger's notion that human being as "Dasein", the "here" (*Da*) where being (*Sein*) unfolds as the site of disclosure , demomonstrating that anonymous being occurs as a diffuse "there" which is nowhere and everywhere.  Lastly, the word "has" (*a*) indicates that the dynamic within anonymous and undifferentiated existence is not being but having; that being-in-general is a nameless sphere of being-possessed, not of possibiity. 
 
-Beginning Levinas's publications in the 40s demonstrate a certain continuity and discontinuity with his previous works, extendeing and transforming the metaphorics that he was starting to develop in works like "De L'evasion".  At the same time htey represent a reappropriation and deepening of these terms, a sharpening of his distinction between the metaphors of Heidegger and a reappropriation of the metaphors used by Heidegger's interlocutors, the Western metaphysical traditon.  He annou nces in the first published work "Existence and Existents", a transtion that unfortunately masquerades the dynamic described within the book of how an existent person emerges out of the anonymity of existence, that the work emerged out of studies that were written during the war in captivity.  One interesting passage that occupied Levinas during his captivity was an interest in his reconsideration of socialism as focusiong on the problem of ownership and possession.  Alongside the verbality of "to be", Levinas draws attention to the importance of "to have" as well as "to do".  In Existents and Existence Levinas thematizes explicitly the idea of the "il y a" as the impersonal field of forces without differentiation a feield of forces where one is forced to participate where there is no didtinction between anything. Each of the three words in this phrase can be understood as meaningful. Levinas explicitly discusses the "il" to draw out the impersonality of being, connecting the prensence of being as with the impersonality of a phrase of "it is raining", as if the process were taking place simply happening on its own.  The "y" translates as there, a direct parodying the place of the "there" in Heidegger's analysis, which Heidegger explains as the location in whihc Dasien projects its possiblities .  The verbality of "having" at the center of this phrase, The problem that something has an namelessness of possession, a field of forces.  Thus the fact that the world is presented to us is not just a noun but is the product of the verb to do, faire, it is an act. The beginning of action has to be the structure of starting from oneself and positing oneslef as a subjectivity.   From this impersonal existence occurs subjectivity, which is a mode of having.  As Levinas states "Consciousness "has" a base, it "has" a place. ... consciousness is here."   a dual movemnt is being articulated.  The having of someting that is belonging and a localization within the anonymous terrain of the consciousness, which is a place that can be called here.  This having is articulated as having a stance and as taking a poisiton within the anonoymity of spac.  Thus the present moment is understood as an initial moment as an instant that positions the subject in a position.   "This self-reference of the present instant is possible through a stance taken at a site. "  The having is articulated as takeing a positin and havinga  a stance within being.  Given a stance iwthin being, the slef can make a distance between itself and the rest of being and so it is not submerged by the impersonality of being. A tjing that is having.  As before Leivnas indicates this as an event of linguistic production, as the production of a substantive, a first person subject who can relate the world to himself.  This allows it a place of operations where it can exert mastery and control over the world by taking a stance within this anonyomous flux, positing a definite position for iteslf, which is also the present moment of an instant.  a "In the hypostasis of an instant — in which asubject's mastery, power, or virility are manifested as being in a world,.  It is the master of position and its place."  , it is able to subsume the world bakc to itself by viewing it against the light of generality. Even in this the only things that can be subsumed are the formal qualities are refractory to light, but the materialit of it is still refractory to light, as is shown in abstract images that announce their own materiality, their own aesthetic excess of the formaity so that one would be overwhelmed by the pure excess. It posits an subjectivity and inward relationship and the positing of an I in a first person form.  However, in doing so, the self effects a doubling with itslef, as both a self and as a thing.  It is burdened with itslf, as a thing that it is riveted to, a burden and a weight it has to contend to.  It is a doubling up with itself, which "folding back on itself" or  a movmeent of inversion or reverseion . event of identification -- the subject position is replicated by its idem, it self-sameness.  a reflexive procedure.   The verb to be is a reflextion -- one not only is but one is oneself.  The process of existing in the world is an inversion, such that the outsdie world as represenetiaton seems to be coming into inwardness.  However, it is important to realize that even in this point of inversion, the self is limited in its impact.  The 
+The existent person emerges from this impersonal existence in a dynamic of having and locating through an event that he calls "hyposasis".  From this impersonal existence emerges the existent through an event of having a "here" for itself: "Consciousness 'has' a base, it 'has' a place. ... consciousness is here."  This having is a doing, "the work of identity".  Levinas calls this event *hypostasis*, literally "standing beneath", both reappropriating a theological synonym for "substance" and implicitly critiquing Heidegger's model of human existence as "estastic", literally "standing out of".  Levinas empahsizes the importance of this moment of hypostasis is produced "through a stance taken at a site", an event that situates a person in a particular place and a particular moment of time, the present instant. This event is also a linguistic transformation, the establishment of a substantive, a noun. Within the verbality of exitence, a subject positions himself within a stance as the substantial first-person subject of the verb "to be" within the field of anonymity. By doing so the self can effect a distance between himself and the rest of existence, thereby overcoming the anonymity of participation and allowing him to establish his mastery over the verbal flow of being.  Starting from the beginning of one's position, On can start from oness own position in being as  and can exert a virile power over it by referring it back to himself.
 
-Levinas also clarifies in this article an idea which was only notional in his preivous analysis: tht of birth.  In his discussion with Wahl, he indicates the problem with Heidegger's analysis of death:  death for Heidegger represents of denying the finality to all activity, because only death the final finality has any meaning.  A void of a nothingness nothings, the sphere of the "there is" that invades everything without being possessed by everything.  Even nothingness still exists, meaning no particular thing just a drift of a field of forces, a nameless dynamic. But Levinas will insist a few times that negation is not the primary motivator of the dynamic of becoming but rather positivity.  The shaking of a hand leaves something unfulfilled but it is that very desire which always pushes one forward to fulfill it more.  The absence of the relationship is a product of the positivity and a feature of it  Rather than focusing his philsophy around the impending possiblity of deaht, Levinas presents hypostasis as a birth.  For Levinas, hypostasis is the moment of birth in whihc the subject arises as the master and sole proprietor of the world around them, it is the birth sui generis, look around the world as its own for its own apppropriateion, and can reconstitute the past as the past for its own present.  As a birth"event of birth in phenomena which are prior to reflection."  The present is starting with oneself from oneself as the commencement of being.  The instant is not only an instant of birth, but the entirety of temporality can be understood as aprocess of birth,d eath and rebirth  "The instant in which existence is both born and dies is followed by an
-instant in which existence is born, which inherits its legacy."  Each moment is a resurrection of the past but in a way that each birth is novel and seems to come for itslelf,  THe discontinuity of death that punctuates the end of each moment allows for the rebirth as an extent to each new moment.  THe possiblities are not ineveitable impositions of the there of being but are already distant from oneself and can be viewed from a distance.  Although he mentions that the primary model for relating to the future are "paternity", the futural momeent of rebirth is related to the son and to the father.  An idea of femininity as part of the process of being.  However, he already uses the term "pregnant" in this sphere saying "the concrete present, pregnant with all its past, already leaps
-toward the future"  
+Levinas describes this process as a movement of "inversion", as the appropriation of the external world such that it seems to be coming from the internality of consciousness.  However, even this domination is not total: consciousness can only internalize the world in their formal aspects, but this sense of self can get lost in the materiality of sensation produced by aesthetic experience or in extreme psychological states such as insomnia.  The process of hyostasis is not only an inversive one but also a reflective one.   As before, Levinas explains that, in positing oneself as a subject, one is doubled up as in the self-sameness of identity as a thing.  He explains that "My being doubles with a hav­ing; I am encumbered by myself."  This mastery that is produced by establishing a stance within being occurs as a materiality, the gravity of the self that one has and to wihch to which one is riveted.  One not only exists but is occupied by the concrete fact of being oneself and the physical burden of having a body.  
 
-The social relationship whcih is something that disrupts the simle binary logic of opostion. The negation that would give power to death is instead the subject of a prior poistivity of the social realationship.  THe dynamics of freindship and love are examples of this:  there is always an excess towards this relationship.  the negativity is reflected that there is always an excess in the relationship of desire towards the other person,  a friendship is imperfectly unable to tell the other person everything that there was in the desire form them.  The negativity is deriviatve of the excess positivity in this relationship.  Besides this, there are other clues that disrupt the simple story.  First of all the preganncy invoved in the past leaving twoareds the future.  The other thing is that the mastery and virility is only part of the story of self-idenity.  Although in hupsostasis the self emerges as the absolute mater of being that is not all of it.   
-The other is not just the "stranger" but also the enemy and the powerful one. ". He is what I am not. Intersubjective space is initially asymmetrical" The alterity is the essence of him not just as the stranger.  but also as the powerful one.  Even more telling, Levinas tells us that . The other as other is not only an alter ego. He is what I am not: he
-is the weak one whereas I am the strong one; he is the poor one, "the widow and the
-orphan."  However at anothe rpoint in time he also tells us that the "we enter into fraternity, and in order that
-I be myself the poor one, the weak and pitiful"
+Within these articles, Levinas develops the trope of rebirth that seemed only embryonic in his earlier work.  By thematizing life rather than death as the basis for the temporality of becoming, he obviously intends to parody the notion of esctatic existence of Being-Towards-Death, an idea, he had previously explianed, that allowed Heidegger to detach the idea of an action's potentiality from a goal which complete and nullify it, thereby ensuring that "power may necessarily constitute being." The self-positing of the instant hypostasis constitutes a birth for the first-subjectivity, a birth which is experienced as a *sui generis* event in which I can begin from myself.  The birthing of self in hyostasis is produced within the becoming of creaion and recreation, a process of birth death and rebirth.  He seems to suggest that reversion to the negation of the *il y a* functions as the death that punctuates the end of each instant of birth, a separation that makes possible a rebirth in a new instant. His description of death foreshadows the possibility of birth by describing the suffering that foreshadows death as a reduction to an "infantile" state.  His citations from Shakespeare's MacBeth also seem to demonstrate this relationships: once MacBeth realizes the MacDuff can murder him because he was "not of woman born," he declares that this knowledge "hath cowed my better part of man"; the fear of death not only robs Macbeth of his virility but metaphorically transforms him into a cow, something animal and feminine and possibly maternal. As Levinas transitions from his analysis of death to his description of rebirth, he describes the concept of "feminity", a difference of gender that disrupts the unity of being itself, opening up the erotic relationship that remains refractory to the power, posession and knowledge of virile subjectivity.  Here it is important to make two notes about this concept of femininty in preparation for our analysis before.  First, Levinas's description of the erotic relationship as something that fundamentally can't be reabsorbed by consciousness echoes his description of the aesthetic relationship that leads the subject into ecstasy from his inability to assimilate bare materiality into the formal structures of thought.  Secondly, Levinas describes "feminity" as a "mode of being" or as a type of alterity that is distinct both from the alterity of death and the alterity of another subjectivity, but doesn't directly ascribe this attribute to female persons.  However, the erotic relationship with the feminine does result in relationship betweeen persons, "paternity", the birth of a future subjectivity that recommences the subjectivity of the present yet is independent from it.  
 
-
-
-
-  THe .  Levinas explains in an interview iwth Jean Wahl that Heidegger turns to death because it does not present the finality of the act.  A place where action itself makes sense and not referred to death.  Instead, Levinas 
-
-
-THis stanc is also a distance, a space away from the anonymous flux of being, a way of steping out from it. Here is taking a stance with relation to being to things It is an action, a doing.   The facts that we are thrown into it but actually a type of doing.   THis apparitionis the subjectivity the appearance of a first-person relationship iwth the verbality of being. Event of its position of self reference.  It is an irrupiton of self as space in the anoynymous being .  in general, but there are beings capable
-of bearing names.
-a   This reresents a mastery and a virilty towards the exitence the exitence, a reference of the world back to itself and its subjectivity,  the light of anonymity can become the light of generality.
-resent, only with referenceto itself,  free from time, but a captive in itself In the hypostasis of an instant — in which a
-subject's mastery, power, or virility are manifested as being in a world,.  It is the master of position and its place.   Ontological event of idetnifictation.  The noun that has detached itself from being.  Positing itsel fin the heart of anonymous being 
-
-
-
-
-
-Doubling up of being and having in order to start an aciton.  
-
-In his analysis of fatigue and action, Levinas states "To clarify the connection we have caught sight of between being and action when we found a "one has to be" at the bottom of the "one has to do," and when the beginning of an action seemed to contain the fundamental structure of existence doubling up into being and having and
-succumbing under the burden of its having"  The problem of starting from oneself is a problem of having first The riveting described before to being is now a
-
-
-The return of the present to itself is the affirmation of the already riveted to itself, already
-doubled up with a self.
-
-The trouble one feels before the beloved does not only precede what we
-call, in economic terms, possession, but is felt in the possession too. In the random agitation of
-caresses there is the admission that access is impossible, violence fails, possession is refused.
-
- is
-being as an impersonal field, a field without proprietor or master, where negation, annihilation
-and nothingness are events like affirmation, creation and subsistence, but impersonal events. 
-
-
- Th
-
-The act of taking position
-does not transcend itself. This effort which does not transcend itself constitutes the
-present or the "I". To the notion of existence, where the emphasis is put on the first
-syllable, we are opposing the notion of a being whose very advent is a folding back upon
-itself, a being which, contrary 
-
-
-
-(identity)
-id-entity:  entity of the id c. 1600, "sameness, oneness, state of being the same," from Middle French identité (14c.), from Medieval Latin identitatem (nominative identitas) "sameness," ultimately from Latin idem (neuter) "the same" (see idem). [For discussion of Latin formation, see entry in OED.] Earlier form of the word in English was idemptitie (1560s), from Medieval Latin idemptitas. Term identity crisis first recorded 1954. Identity theft attested from 1995. Identity politics is attested by 1987.
-
-
-first person, postion of instant
-. But at the same time the personal
-form of the cogito, the "I" of the "I think," imposes that certainty. The cogito is not a
-meditation on the essence of thought, but the inward relationship between the ego and its
-act, the unique relationship of the “I” with a verb in the first person form. 
-
-This self-reference of the present instant is possible through a stance taken at a site. 
-
-(birth/death/creation/resurrection)
-
-. It is not a continual birth,
-understood as a distinct operation by which an existent takes over its existence, apart
-from what it may do to conserve it. To see the
-
-We must then try to grasp that event of birth in phenomena which are prior to reflection.
-
-a movement which thus expresses the peculiar relationship one has
-with existence — birth as a relationship — must not be confused with a judgment.
-
-The present is an ignorance
-of history. In it the infinity of time or of eternity is interrupted and starts up again. The
-present is then a situation in being where there is not only being in general, but there is a
-being, a subject. Because the present refers only to itself, starts with itself, it refracts the
-future.
-
-
-
-The theory of continuous creation in Descartes and Malebranche refers, on the
-phenomenal level, to the incapacity of an instant to join up itself with the following
-instant
-
-. Each instant is a beginning, a birth. Keeping to the strictly
-phenomenal level and leaving aside the transcendent relationship that Malebranche
-perceives in the instant, it remains that of itself an instant is a relationship, a conquest,
-although this relationship does not refer to any future or past, nor to any being or event
-situated in that past or future. An instant qua beginning and birth is a relationship sui
-generis, a relationship with and initiation into Being.
-
-
-esurrection of the
-"I." We believe that the "I" does not enter identical and unforgiven — a mere, avatar —
-into the following instant, where it would undergo new experience whose newness will
-not free it from its bond with itself — but that its death in the empty interval will have
-been the condition for a new birth
-
-Time is not a succession of instants filing
-by before an I, but the response to the hope for the present
-
- The dynamism of the "I" resides in the very presence of the
-present, in the exigency which this presence implies. This exigency does not concern
-perseverance in being, nor, properly speaking, the impossible destruction of this presence,
-but the unraveling of the knot which is tied in it, the definitive, which its evanescence
-does not undo. It is an exigency for a recommencement of being, and a hope in each
-recommencement of its non-definitiveness. The "I" is not a being that, as a residue of a
-past instant, attempts a new instant It is this exigency for the non-definitive. The
-"personality" of a being is its very need for time as for a miraculous fecundity in the
-instant itself, by
-
-
-the concrete present, pregnant with all its past, already leaps
-toward the future; it is before and after itself
-
-
-(reflexion )
-It does not purely and simply exist. Its movement of existence which might
-be pure and straightforward is bent and caught up in itself, showing that the verb to be is
-a reflexive verb: it is not just that one is, one is oneself
-
-f. What comes from the outside
-illuminated is comprehended, that is, comes from ourselves.
-Light makes possible, then, this enveloping of the exterior by the inward,
-
-
-that
-is, the nontransmutation of our exteriority into inwardness, which forms realize
-
-
-Behind the luminosity of
-forms, by which being already relate to our "inside," matter is the very fact of the there is
-
-The mind does not find itself faced with an apprehended exterior. The exterior
-— if one insists on the term — remains uncorrelated with an interior. 
-
- but
-horror turns the subjectivity of the subject, his particularity qua entity, inside out. 
-
-(positive negative)
- To shake hands with a friend is to express one's friendship for him, but it is to
-convey that friendship as something inexpressible, and indeed as something unfulfilled, a
-permanent desire. The very positivity of love lies in its negativity.
-
- Consciousness, in its opposition to the unconscious, is not constituted by the
-opposition, but by this proximity, this communication with its contrary:
-
-
-The dialectic of time is the very
-dialectic of the relationship with the other, that is, a dialogue which in turn has to be
-studied in terms other than those of the dialectic of the solitary subject The dialectic of
-the social relationship will furnish us with a set of concepts of a new kind. And the
-nothingness necessary to time, which the subject cannot produce, comes from the social
-relationship
-
-57
-f bringing out the specific terms with which
-dialogue has to be conceived
-
-disruption of simple negativity 58
-. He is what I am not: he
-is the weak one whereas I am the strong one; he is the poor one, "the widow and the
-orphan." 
-
-. For the
-intermediary of a father is required in order that we enter into fraternity, and in order that
-I be myself the poor one, the weak and pitiful. And 
-
- Or
-else the other is the stranger, the enemy and the powerful one. What is essential is that he
-has these qualities by virtue of his very alterity. 
-(macbeth murder death and rebirth)
-. "The times have been, that when the Brains were out,
-the man would dye, and there an end; But now they rise again ... and push us from our
-stools. This is more strange than such a murther is.
-(weight burden)
-Existence drags behind it a weight 
-
-consists in the mastery the existent exercises on existence, but also in the weight
-of existence on the existent.
-
-
-(substantive)
-Time does not flow like a river. But the present brings about the exceptional
-situation where we can give to an instant a name, and conceive it as a substantive. Not by
-an abuse of language, but in virtue of an ontological transmutation, an essential
-equivocation. 
-
-ld. We were
-concerned with determining the meaning of a much more general fact, that of the very
-apparition of an existent, a substantive in the heart of this impersonal existence, which,
-strictly speaking, we cannot give a name to, for it is a pure verb. A verb is not simply a
-
-name for an action like a noun is a name for a thing. The function of a verb does not
-consist in naming, but in producing language, that is, in bringing forth the seeds of poetry
-which overwhelm "existents" in their position and their very positivity
-
-Hypostasis, the apparition of a substantive,
-is not only the apparition of a new grammatical category; it signifies the suspension of
-the anonymous there is, the apparition of a private domain, of a noun.
-
-. An
-entity — that which is — is a subject of the verb to be, and thus exercises a mastery over
-the fatality of Being, which has become its attribute. Someone exists who assumes Being,
-which henceforth is his being
-
-(substance)
- but originally is the impersonal,
-non-substantive event of the night and the there is. It is like a density of the void, like a
-murmur of silence. 
-
-Its evanescence is the ransom paid for
-its subjectivity, that is, for the transmutation, within the pure event of being, of an event
-into a substantive — a hypostasis.
-
-
-
-(stance -distance) having a place for oneself 
-This activity of
-inactivity is not a paradox; it is the act of positing oneself on ground, it is rest inasmuch
-as rest is not a pure negation but this very tension of a position, the bringing about of a
-here. 
-
-the upsurge of an existent into existence, a hypostasis
-
-Objects are destined for me; they are for me. Desire as a relationship with the world
-involves both a distance between me and the desirable, and consequently a time ahead of me, and
-also a possession of the desirable which is prior to the desire. This position of the desirable,
-before and after the desire, is the fact that it is given. And the fact of being given is the world.
-in its
-impersonality so as to then be able to analyze the notion of the present and of position, in which a
-being, a subject, an existent, arises in impersonal Being, though a hypostasis.
-
-Thought, which idealism has accustomed us to locate outside of space, is — essentially,
-and not as the result of a fall or degradation —
-
-40 standing
- There is not only a consciousness of localization, but a
-localization of consciousness, which is not in turn reabsorbed into consciousness, into
-knowing. There is here something that stands out against knowing, that is a condition for
-knowing. T
-
-Consciousness "has" a base, it "has" a place. This is the only sort of having that is not
-encumbering, but is a condition: consciousness is here. Th
-
- A subject's immobility, its steadiness, is not the
-result of an invariable reference to some coordinates of ideal space, but of its stance, the
-event of its position, which refers only to itself and is the origin of fixity in general — the
-beginning of the very notion of beginning
-
-
-. It is not situated in a space given beforehand; it is the irruption in anonymous
-being of localization itself.
-
-
-The body has of course always been taken to be more than a chunk of matter. It
-
-What is essential is an instant is its stance. Yet this stop harbors an event.
-
-What is absolute in the relationship between existence and an existent, in an
-instant, consists in the mastery the existent exercises on existence, but also in the weight
-of existence on the existent.
-
-
-That is not to define the present by the present, but to
-catch sight of a relationship with itself in the present. The present refers only to itself, but
-this reference, which should have dazzled it with freedom, imprisons it in an
-identification. The present, free with respect to the past, but a captive of itself, breathes
-the gravity of being in which it is caugh
-
-Consciousness, position, the present, the "I," are not initially — although they are finally
-— existents. They are events by which the unnameable verb to be turns into substantives.
-They are hypostasis.
-
-. In the hypostasis of an instant — in which a
-subject's mastery, power, or virility are manifested as being in a world,
-
-to be absolutely master of being,
-
-The present instant constitutes a subject which is posited both as the master of time and
-as involved in time. The present is the beginning of a being. The expressions which
-constantly recurred in this exposition, such as "the fact of ...," "the event of ...," "the
-effecting of ...," aim to convey this transmutation of a verb into a substantive, and to
-express beings at the instant of their hypostasis, in which while still in movement they are
-already substances. Such expressions are consonant with a general method of dealing
-with states as events.   The true substantiality of a subject consists in its substantivity: in
-the fact that there is not only, anonymously, being in general, but there are beings capable
-of bearing names.
-
-adjective
-there arise players in
-existence, existents having being as an attribute — an exceptional attribute, to be sure,
-but an attribute.
-
-This impossibility for the ego to not be a
-self constitutes the underlying tragic element in the ego, the fact that it is riveted to its
-own being
-
-gy. Being me involves a bond' with
-oneself, an impossibility of undoing oneself. To be sure, a subject creates a distance from
-itself, but this stepping back is not a liberation.
-
- The
-present introduces into existence the preeminence, the mastery and the very virility of the
-substantive. T
-
-They are not what is suggested by the notion of freedom. Whatever be the
-obstacles existence presents to an existent and however powerless it may be, an existent
-is master of its existence, as a subject is master of its attribute. In an instant an existent
-dominates existence.
-
-In position, in the relationship which it effects with a place, in the here, we will
-find the event by which existence in general, anonymous and inexorable, opens to leave
-room for a private domain, an inwardness
-(substantive)
-
-"I" would be an indestructible point, from which acts and thought emanate, without
-affecting it by their variations and their multiplicity. But can the multiplicity of accidents
-not fail to affect the identity of the substance? The relationship of the substance with the
-accidents are them-f selves so many modifications of that substance, such that the idea of
-substance is going to enter in an infinite regression. It is there that the concept of
-knowing makes it possible to maintain the identity of substance under the variation of
-accidents
-
-verbal and nominal to be and to have 
-But the idealist interpretation of the identity of the “I” makes use of the logical idea of
-identity, detached from the ontological event of the identification of an existent. For
-identity is something that belongs not to the verb to be, but to that which is, to a noun
-which has detached itself from the anonymous rustling of the there is. Identification is in
-fact the very positing of an entity in the heart of the anonymous and all-invading being.
-One can then not define a subject by identity, since identity covers over the event of the
-identification of the subject
-
-
-
-
-
-
+Along with making birth rather than death the dynamic fundamental to temporality, Levinas similarly demonstrates that that positivity is more fundamental than negation.  Although he describes the *il y a* as a negation of any particular being, it is not an absolute absence but still the positivity of bare undifferentiated existence.  Besides this, he articulates negation several times as something produced by the positivity of the social relationship.  For example, he explains that the positivity of desire and eros, is expressed in and through negativity.  When one expresses one's friendship or love for another perosn, one also expresses that this expression is somehow inadequate to express this connection, thereby motivating the desire to further express one's friendship or love.  Within the social relationship, the negative impossibility of total communion motivates positivity of connection.  Not only friendship but the positive otherness of any relationship is what gives rise to the negativity within it.   "He is what I am not: he is the weak one whereas I am the strong one; he is the poor one, 'the widow and the orphan.'"  The manifestation of the other as someone with opposing qualities presupposes his positive manifestation in the first place.  The metaphors used in this quote seem to echo Levinas's previous analysis of hypostasis as an event which allows allows the subject to exert power over the world, and seems to anticipate his future descriptions of the Other as essentially destitute.  However, Levinas further indicates within the text that this orientation between self and other is a dynamic one that is subject to various inversions.  He continues his description of positive negation by noting that the other can also appear as the "enemy and the powerful one," indicating that even relations of animosity are founded upon a positivie relationship.  Even more interesting, Levinas explains that the structures of paternity and fraternity are necessary that "I be myself the poor one, the weak and pitiful"
 
 /=== end draft ===/
 During the out
@@ -493,20 +150,6 @@ Notes from Short History of Existentialism
 ====================
 Levinas answers why death instead of life 
 self-positing is a faire, a doing 
-
-existentialism think existence as event
-the pure fact of existing which is the event, not a producing or an acting
-articulation of the event of being
-being is transitive
-there are no longer any copulas.  copulas express the event of being
-potentially pases into act is the end of the potentiality
-death is the possibiity of impossiblity 
-relate with death instead
-in order that power must constitute being 
-that being may inevitably be event
-other than act or finality of gol 
-detacjes the notion of ossiblity from act
-
 
 /====================================/
 BEGIN TOPICS
